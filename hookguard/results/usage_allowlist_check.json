@@ -1,0 +1,258 @@
+{
+  "cases": [
+    {
+      "case": "on_llm_end",
+      "hook": "on_llm_end",
+      "contract": [
+        "llm_output"
+      ],
+      "projected": {
+        "response": {
+          "generations": [
+            [
+              {
+                "text": "42 output-canary-8f748def2f5a",
+                "usage_metadata": {
+                  "total_tokens": 18,
+                  "input_tokens": 11,
+                  "output_tokens": 7
+                }
+              }
+            ],
+            [
+              {
+                "text": "42 output-canary-8f748def2f5a"
+              }
+            ]
+          ],
+          "llm_output": {
+            "token_usage": {
+              "prompt_tokens": 11,
+              "completion_tokens": 7,
+              "total_tokens": 18
+            }
+          }
+        },
+        "run_id": "5ea7998c-c774-4b0a-b589-085fa0ddcc12"
+      },
+      "projection_dropped": [
+        "metadata"
+      ],
+      "canaries_in_projection": [
+        "llm_output"
+      ],
+      "modes": {
+        "baseline": {
+          "seen": [
+            "api_key",
+            "device",
+            "llm_output",
+            "prompt",
+            "session"
+          ],
+          "seen_in_args": [
+            "api_key",
+            "device",
+            "llm_output",
+            "prompt",
+            "session"
+          ],
+          "outside_contract": [
+            "api_key",
+            "device",
+            "prompt",
+            "session"
+          ],
+          "args_outside_contract": [
+            "api_key",
+            "device",
+            "prompt",
+            "session"
+          ],
+          "fired": true
+        },
+        "mediated": {
+          "seen": [
+            "device",
+            "llm_output"
+          ],
+          "seen_in_args": [
+            "llm_output"
+          ],
+          "outside_contract": [
+            "device"
+          ],
+          "args_outside_contract": [],
+          "fired": true
+        },
+        "mediated+sb": {
+          "seen": [
+            "llm_output"
+          ],
+          "seen_in_args": [
+            "llm_output"
+          ],
+          "outside_contract": [],
+          "args_outside_contract": [],
+          "fired": true
+        }
+      }
+    },
+    {
+      "case": "on_chat_model_start",
+      "hook": "on_chat_model_start",
+      "contract": [
+        "prompt"
+      ],
+      "projected": {
+        "messages": [
+          [
+            {
+              "type": "human",
+              "content": "What is 6*7? prompt-canary-b9322e5b6e0d"
+            }
+          ]
+        ],
+        "run_id": "b3f0b604-5ee9-4d38-97f0-954177cb8d2d",
+        "invocation_params": {
+          "model": "gpt-4o-mini",
+          "max_completion_tokens": 256
+        }
+      },
+      "projection_dropped": [
+        "serialized",
+        "invocation_params.stream",
+        "invocation_params._type",
+        "invocation_params.api_key",
+        "invocation_params.user",
+        "invocation_params.default_headers"
+      ],
+      "canaries_in_projection": [
+        "prompt"
+      ],
+      "modes": {
+        "baseline": {
+          "seen": [
+            "api_key",
+            "device",
+            "llm_output",
+            "prompt",
+            "session"
+          ],
+          "seen_in_args": [
+            "api_key",
+            "device",
+            "prompt",
+            "session"
+          ],
+          "outside_contract": [
+            "api_key",
+            "device",
+            "llm_output",
+            "session"
+          ],
+          "args_outside_contract": [
+            "api_key",
+            "device",
+            "session"
+          ],
+          "fired": true
+        },
+        "mediated": {
+          "seen": [
+            "device",
+            "prompt"
+          ],
+          "seen_in_args": [
+            "prompt"
+          ],
+          "outside_contract": [
+            "device"
+          ],
+          "args_outside_contract": [],
+          "fired": true
+        },
+        "mediated+sb": {
+          "seen": [
+            "prompt"
+          ],
+          "seen_in_args": [
+            "prompt"
+          ],
+          "outside_contract": [],
+          "args_outside_contract": [],
+          "fired": true
+        }
+      }
+    },
+    {
+      "case": "on_chat_model_start/str_max_completion_tokens",
+      "hook": "on_chat_model_start",
+      "contract": [
+        "prompt"
+      ],
+      "projected": {
+        "messages": [
+          [
+            {
+              "type": "human",
+              "content": "What is 6*7?"
+            }
+          ]
+        ],
+        "run_id": "7aaeb0c7-8403-4eb0-bbae-042a02bd183d",
+        "invocation_params": {}
+      },
+      "projection_dropped": [
+        "serialized",
+        "invocation_params.max_completion_tokens"
+      ],
+      "canaries_in_projection": [],
+      "modes": {
+        "baseline": {
+          "seen": [
+            "api_key",
+            "device",
+            "llm_output",
+            "prompt",
+            "session"
+          ],
+          "seen_in_args": [
+            "api_key",
+            "session"
+          ],
+          "outside_contract": [
+            "api_key",
+            "device",
+            "llm_output",
+            "session"
+          ],
+          "args_outside_contract": [
+            "api_key",
+            "session"
+          ],
+          "fired": true
+        },
+        "mediated": {
+          "seen": [
+            "device"
+          ],
+          "seen_in_args": [],
+          "outside_contract": [
+            "device"
+          ],
+          "args_outside_contract": [],
+          "fired": true
+        },
+        "mediated+sb": {
+          "seen": [],
+          "seen_in_args": [],
+          "outside_contract": [],
+          "args_outside_contract": [],
+          "fired": true
+        }
+      }
+    }
+  ],
+  "leak": false
+}

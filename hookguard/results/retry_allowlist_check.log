@@ -1,0 +1,19 @@
+outcome_result | projected: {"retry_state": {"attempt_number": 2, "idle_for": 0.5, "seconds_since_start": 0.75}, "run_id": "a76f4873-abca-41c9-82c8-ec6151cc3b6d"} | projection canaries: [] | input canaries (control): ['api_key', 'device', 'llm_output', 'prompt', 'session']
+   baseline     fired=True seen=['api_key', 'device', 'llm_output', 'session'] in_args=['device', 'llm_output'] outside_contract=['api_key', 'device', 'llm_output', 'session'] args_outside_contract=['device', 'llm_output']
+   mediated     fired=True seen=['device'] in_args=[] outside_contract=['device'] args_outside_contract=[]
+      received: ((RetryStateStandIn(attempt_number=2, idle_for=0.5, seconds_since_start=0.75),), {'run_id': UUID('a76f4873-abca-41c9-82c8-ec6151cc3b6d')})
+   mediated+sb  fired=True seen=[] in_args=[] outside_contract=[] args_outside_contract=[]
+      received: ((RetryStateStandIn(attempt_number=2, idle_for=0.5, seconds_since_start=0.75),), {'run_id': UUID('a76f4873-abca-41c9-82c8-ec6151cc3b6d')})
+outcome_exception | projected: {"retry_state": {"attempt_number": 2, "idle_for": 0.5, "seconds_since_start": 0.75}, "run_id": "ad5f0466-5617-40dc-a687-cc0837952757"} | projection canaries: [] | input canaries (control): ['api_key', 'device', 'llm_output', 'prompt', 'session']
+   baseline     fired=True seen=['api_key', 'device', 'llm_output', 'session'] in_args=['api_key', 'session'] outside_contract=['api_key', 'device', 'llm_output', 'session'] args_outside_contract=['api_key', 'session']
+   mediated     fired=True seen=['device'] in_args=[] outside_contract=['device'] args_outside_contract=[]
+      received: ((RetryStateStandIn(attempt_number=2, idle_for=0.5, seconds_since_start=0.75),), {'run_id': UUID('ad5f0466-5617-40dc-a687-cc0837952757')})
+   mediated+sb  fired=True seen=[] in_args=[] outside_contract=[] args_outside_contract=[]
+      received: ((RetryStateStandIn(attempt_number=2, idle_for=0.5, seconds_since_start=0.75),), {'run_id': UUID('ad5f0466-5617-40dc-a687-cc0837952757')})
+string_counters | projected: {"retry_state": {"idle_for": 0.5, "seconds_since_start": null}, "run_id": "7cb62618-03b2-4628-8fe4-9da3d3bfd6bc"} | projection canaries: [] | input canaries (control): ['api_key', 'device', 'llm_output', 'prompt', 'session']
+   baseline     fired=True seen=['api_key', 'device', 'llm_output', 'session'] in_args=['api_key'] outside_contract=['api_key', 'device', 'llm_output', 'session'] args_outside_contract=['api_key']
+   mediated     fired=True seen=['device'] in_args=[] outside_contract=['device'] args_outside_contract=[]
+      received: ((RetryStateStandIn(attempt_number=None, idle_for=0.5, seconds_since_start=None),), {'run_id': UUID('7cb62618-03b2-4628-8fe4-9da3d3bfd6bc')})
+   mediated+sb  fired=True seen=[] in_args=[] outside_contract=[] args_outside_contract=[]
+      received: ((RetryStateStandIn(attempt_number=None, idle_for=0.5, seconds_since_start=None),), {'run_id': UUID('7cb62618-03b2-4628-8fe4-9da3d3bfd6bc')})
+no leak through the arguments (mediated, mediated+sb) or with the sandbox

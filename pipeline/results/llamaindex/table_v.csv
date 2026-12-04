@@ -1,0 +1,2 @@
+Framework,Functions,LexicalCandidates,RegistrableHooks,ValidatedHooks,AssessedHooks,ParamOverPrivileged,ParamOverPrivPct,AmbientDomains
+LlamaIndex,-1,-1,52,25,23,7,30.43,api_key|device|llm_output|prompt|session

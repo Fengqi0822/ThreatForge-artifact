@@ -1,0 +1,4 @@
+Framework,Hook,ParamObserved,Allowed,ParamGap,ParamOverPrivileged,HasContract,IsBaseAggregator
+SemanticKernel,filter:auto_function_invocation,prompt,llm_output,prompt,True,True,False
+SemanticKernel,filter:function_invocation,llm_output|prompt,llm_output|prompt,,False,True,False
+SemanticKernel,filter:prompt_rendering,prompt,prompt,,False,True,False

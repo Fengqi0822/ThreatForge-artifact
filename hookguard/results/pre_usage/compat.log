@@ -1,0 +1,143 @@
+{
+  "recorder": {
+    "sandbox": "macos",
+    "events_direct": 66,
+    "events_mediated": 66,
+    "worker_errors": [],
+    "per_hook": {
+      "on_chain_start": {
+        "direct_events": 8,
+        "mediated_events": 8,
+        "fields_stripped": [
+          "metadata",
+          "run_type"
+        ]
+      },
+      "on_chain_end": {
+        "direct_events": 7,
+        "mediated_events": 7,
+        "fields_stripped": []
+      },
+      "on_llm_start": {
+        "direct_events": 2,
+        "mediated_events": 2,
+        "fields_stripped": [
+          "batch_size",
+          "metadata",
+          "options"
+        ]
+      },
+      "on_llm_end": {
+        "direct_events": 3,
+        "mediated_events": 3,
+        "fields_stripped": []
+      },
+      "on_chat_model_start": {
+        "direct_events": 2,
+        "mediated_events": 2,
+        "fields_stripped": [
+          "batch_size",
+          "metadata",
+          "options"
+        ]
+      },
+      "on_llm_new_token": {
+        "direct_events": 29,
+        "mediated_events": 29,
+        "fields_stripped": [
+          "chunk"
+        ]
+      },
+      "on_llm_error": {
+        "direct_events": 1,
+        "mediated_events": 1,
+        "fields_stripped": [
+          "response"
+        ]
+      },
+      "on_chain_error": {
+        "direct_events": 1,
+        "mediated_events": 1,
+        "fields_stripped": []
+      },
+      "on_tool_start": {
+        "direct_events": 2,
+        "mediated_events": 2,
+        "fields_stripped": [
+          "color",
+          "inputs",
+          "metadata"
+        ]
+      },
+      "on_tool_end": {
+        "direct_events": 1,
+        "mediated_events": 1,
+        "fields_stripped": [
+          "color"
+        ]
+      },
+      "on_tool_error": {
+        "direct_events": 1,
+        "mediated_events": 1,
+        "fields_stripped": []
+      },
+      "on_retriever_start": {
+        "direct_events": 2,
+        "mediated_events": 2,
+        "fields_stripped": [
+          "metadata"
+        ]
+      },
+      "on_retriever_end": {
+        "direct_events": 1,
+        "mediated_events": 1,
+        "fields_stripped": []
+      },
+      "on_retriever_error": {
+        "direct_events": 1,
+        "mediated_events": 1,
+        "fields_stripped": []
+      },
+      "on_custom_event": {
+        "direct_events": 1,
+        "mediated_events": 1,
+        "fields_stripped": [
+          "data",
+          "metadata"
+        ]
+      },
+      "on_agent_action": {
+        "direct_events": 1,
+        "mediated_events": 1,
+        "fields_stripped": []
+      },
+      "on_text": {
+        "direct_events": 1,
+        "mediated_events": 1,
+        "fields_stripped": []
+      },
+      "on_retry": {
+        "direct_events": 1,
+        "mediated_events": 1,
+        "fields_stripped": [
+          "retry_state"
+        ]
+      },
+      "on_agent_finish": {
+        "direct_events": 1,
+        "mediated_events": 1,
+        "fields_stripped": []
+      }
+    }
+  },
+  "langchain_core.tracers.stdout:ConsoleCallbackHandler": {
+    "sandbox": "macos",
+    "events": 62,
+    "errors": 1,
+    "error_samples": [
+      "AttributeError: 'NoneType' object has no attribute 'idle_for'"
+    ]
+  }
+}
+
+wrote <REPO_ROOT>/hookguard/results/compat.json

@@ -1,0 +1,19 @@
+{
+ "LlamaIndex": {
+  "public": 6124,
+  "extension_points": 455,
+  "triggers_raw": 56,
+  "triggers_dedup": 28,
+  "distinct_names": 8,
+  "names": [
+   "on_end",
+   "on_event_end",
+   "on_event_start",
+   "on_llm_end",
+   "on_llm_error",
+   "on_llm_new_token",
+   "on_ready",
+   "on_start"
+  ]
+ }
+}

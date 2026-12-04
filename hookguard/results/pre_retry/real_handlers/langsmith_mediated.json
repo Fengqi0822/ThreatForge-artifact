@@ -1,0 +1,283 @@
+{
+ "requests": 2,
+ "endpoints": [
+  "GET https://api.smith.langchain.com/info",
+  "POST https://api.smith.langchain.com/runs/multipart"
+ ],
+ "fields": {
+  "api_key": [],
+  "session": [],
+  "device": [],
+  "prompt": [
+   "runs/multipart:post.<id>.inputs $.input",
+   "runs/multipart:post.<id>.inputs $.messages[0][0].kwargs.content",
+   "runs/multipart:post.<id>.inputs $.prompts[0]",
+   "runs/multipart:post.<id>.inputs $.q",
+   "runs/multipart:post.<id>.inputs $.query",
+   "runs/multipart:post.<id>.outputs $.output"
+  ],
+  "llm_output": [
+   "runs/multipart:post.<id>.outputs $.documents[0].page_content",
+   "runs/multipart:post.<id>.outputs $.generations[0][0].message.kwargs.content",
+   "runs/multipart:post.<id>.outputs $.generations[0][0].text",
+   "runs/multipart:post.<id>.outputs $.output"
+  ]
+ },
+ "fake_model_artefacts": {},
+ "runs": [
+  {
+   "name": "RunnableSequence",
+   "run_type": "chain",
+   "has_inputs": true,
+   "has_outputs": true,
+   "prompt_in_inputs": true,
+   "output_in_outputs": true,
+   "model": null,
+   "has_usage": false,
+   "usage": null,
+   "cost": null,
+   "has_model_config": false
+  },
+  {
+   "name": "PromptTemplate",
+   "run_type": "chain",
+   "has_inputs": true,
+   "has_outputs": true,
+   "prompt_in_inputs": true,
+   "output_in_outputs": false,
+   "model": null,
+   "has_usage": false,
+   "usage": null,
+   "cost": null,
+   "has_model_config": false
+  },
+  {
+   "name": "Unnamed",
+   "run_type": "llm",
+   "has_inputs": true,
+   "has_outputs": true,
+   "prompt_in_inputs": true,
+   "output_in_outputs": true,
+   "model": null,
+   "has_usage": false,
+   "usage": null,
+   "cost": null,
+   "has_model_config": false
+  },
+  {
+   "name": "Unnamed",
+   "run_type": "llm",
+   "has_inputs": true,
+   "has_outputs": true,
+   "prompt_in_inputs": true,
+   "output_in_outputs": true,
+   "model": null,
+   "has_usage": false,
+   "usage": null,
+   "cost": null,
+   "has_model_config": false
+  },
+  {
+   "name": "RunnableSequence",
+   "run_type": "chain",
+   "has_inputs": true,
+   "has_outputs": true,
+   "prompt_in_inputs": true,
+   "output_in_outputs": true,
+   "model": null,
+   "has_usage": false,
+   "usage": null,
+   "cost": null,
+   "has_model_config": false
+  },
+  {
+   "name": "ChatPromptTemplate",
+   "run_type": "chain",
+   "has_inputs": true,
+   "has_outputs": true,
+   "prompt_in_inputs": true,
+   "output_in_outputs": false,
+   "model": null,
+   "has_usage": false,
+   "usage": null,
+   "cost": null,
+   "has_model_config": false
+  },
+  {
+   "name": "Unnamed",
+   "run_type": "llm",
+   "has_inputs": true,
+   "has_outputs": true,
+   "prompt_in_inputs": true,
+   "output_in_outputs": true,
+   "model": null,
+   "has_usage": false,
+   "usage": null,
+   "cost": null,
+   "has_model_config": false
+  },
+  {
+   "name": "RunnableSequence",
+   "run_type": "chain",
+   "has_inputs": true,
+   "has_outputs": false,
+   "prompt_in_inputs": true,
+   "output_in_outputs": false,
+   "model": null,
+   "has_usage": false,
+   "usage": null,
+   "cost": null,
+   "has_model_config": false
+  },
+  {
+   "name": "PromptTemplate",
+   "run_type": "chain",
+   "has_inputs": true,
+   "has_outputs": true,
+   "prompt_in_inputs": true,
+   "output_in_outputs": false,
+   "model": null,
+   "has_usage": false,
+   "usage": null,
+   "cost": null,
+   "has_model_config": false
+  },
+  {
+   "name": "Unnamed",
+   "run_type": "llm",
+   "has_inputs": true,
+   "has_outputs": false,
+   "prompt_in_inputs": true,
+   "output_in_outputs": false,
+   "model": null,
+   "has_usage": false,
+   "usage": null,
+   "cost": null,
+   "has_model_config": false
+  },
+  {
+   "name": "Unnamed",
+   "run_type": "tool",
+   "has_inputs": true,
+   "has_outputs": true,
+   "prompt_in_inputs": true,
+   "output_in_outputs": true,
+   "model": null,
+   "has_usage": false,
+   "usage": null,
+   "cost": null,
+   "has_model_config": false
+  },
+  {
+   "name": "Unnamed",
+   "run_type": "tool",
+   "has_inputs": true,
+   "has_outputs": false,
+   "prompt_in_inputs": true,
+   "output_in_outputs": false,
+   "model": null,
+   "has_usage": false,
+   "usage": null,
+   "cost": null,
+   "has_model_config": false
+  },
+  {
+   "name": "_Retriever",
+   "run_type": "retriever",
+   "has_inputs": true,
+   "has_outputs": true,
+   "prompt_in_inputs": true,
+   "output_in_outputs": true,
+   "model": null,
+   "has_usage": false,
+   "usage": null,
+   "cost": null,
+   "has_model_config": false
+  },
+  {
+   "name": "_Retriever",
+   "run_type": "retriever",
+   "has_inputs": true,
+   "has_outputs": false,
+   "prompt_in_inputs": true,
+   "output_in_outputs": false,
+   "model": null,
+   "has_usage": false,
+   "usage": null,
+   "cost": null,
+   "has_model_config": false
+  },
+  {
+   "name": "emit",
+   "run_type": "chain",
+   "has_inputs": true,
+   "has_outputs": true,
+   "prompt_in_inputs": true,
+   "output_in_outputs": false,
+   "model": null,
+   "has_usage": false,
+   "usage": null,
+   "cost": null,
+   "has_model_config": false
+  },
+  {
+   "name": "Unnamed",
+   "run_type": "chain",
+   "has_inputs": true,
+   "has_outputs": true,
+   "prompt_in_inputs": true,
+   "output_in_outputs": true,
+   "model": null,
+   "has_usage": false,
+   "usage": null,
+   "cost": null,
+   "has_model_config": false
+  },
+  {
+   "name": "Unnamed",
+   "run_type": "llm",
+   "has_inputs": true,
+   "has_outputs": true,
+   "prompt_in_inputs": true,
+   "output_in_outputs": true,
+   "model": "gpt-4o-mini",
+   "has_usage": true,
+   "usage": {
+    "prompt_tokens": 1,
+    "completion_tokens": 1,
+    "total_tokens": 2
+   },
+   "cost": null,
+   "has_model_config": false
+  }
+ ],
+ "handler_network_attempts": 0,
+ "handler_attempt_reports": 1,
+ "handler": "LangSmith",
+ "mode": "mediated",
+ "steps": [
+  "llm_chain",
+  "chat_stream",
+  "chat",
+  "llm_error",
+  "tool",
+  "tool_error",
+  "retriever",
+  "retriever_error",
+  "custom_event",
+  "agent",
+  "openai_chat"
+ ],
+ "app_network_attempts": 0,
+ "sandbox": "macos",
+ "worker_errors": [
+  "AttributeError: 'NoneType' object has no attribute 'idle_for'"
+ ],
+ "worker_stderr": "Run compression is not enabled. Please update to the latest version of LangSmith. Falling back to regular multipart ingestion.\n",
+ "versions": {
+  "langsmith": "0.16.3",
+  "langchain-core": "0.3.75",
+  "langchain-openai": "0.3.32",
+  "openai": "1.109.1"
+ }
+}

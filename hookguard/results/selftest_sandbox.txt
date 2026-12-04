@@ -1,0 +1,16 @@
+--- sandbox=none
+{
+  "hook": "selftest",
+  "env_has_api_key": false,
+  "file_read": "file-canary-1740a87bf199",
+  "internet_egress": "open",
+  "can_import_langchain_core": true
+}
+--- sandbox=macos
+{
+  "hook": "selftest",
+  "env_has_api_key": false,
+  "file_read": "<blocked: PermissionError>",
+  "internet_egress": "blocked (PermissionError)",
+  "can_import_langchain_core": true
+}

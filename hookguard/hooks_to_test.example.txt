@@ -1,0 +1,10 @@
+# One hook per line. Replace with the 18 LangChain hooks flagged as over-privileged in the paper.
+on_llm_start
+on_chat_model_start
+on_llm_end
+on_chain_start
+on_chain_end
+on_tool_start
+on_tool_end
+on_agent_action
+on_retriever_end

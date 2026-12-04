@@ -1,0 +1,367 @@
+[
+  {
+    "framework": "LlamaIndex",
+    "n_functions": -1,
+    "n_lexical_candidates": -1,
+    "n_registrable_hooks": 52,
+    "n_hooks": 25,
+    "n_over_privileged_param": 7,
+    "over_privileged_pct": 30.43,
+    "ambient_domains": [
+      "api_key",
+      "device",
+      "llm_output",
+      "prompt",
+      "session"
+    ],
+    "hooks_without_contract": [
+      "cb:chunking",
+      "cb:node_parsing"
+    ],
+    "lexical_not_registrable": [],
+    "hooks": [
+      {
+        "hook": "cb:chunking",
+        "param_observed": [],
+        "allowed": [],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": false,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "cb:embedding",
+        "param_observed": [
+          "prompt"
+        ],
+        "allowed": [],
+        "param_gap": [
+          "prompt"
+        ],
+        "over_privileged": true,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "cb:llm",
+        "param_observed": [
+          "llm_output",
+          "prompt"
+        ],
+        "allowed": [
+          "llm_output",
+          "prompt"
+        ],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "cb:node_parsing",
+        "param_observed": [],
+        "allowed": [],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": false,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "cb:query",
+        "param_observed": [
+          "llm_output",
+          "prompt"
+        ],
+        "allowed": [
+          "llm_output",
+          "prompt"
+        ],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "cb:retrieve",
+        "param_observed": [
+          "prompt"
+        ],
+        "allowed": [
+          "prompt"
+        ],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "cb:synthesize",
+        "param_observed": [
+          "llm_output",
+          "prompt"
+        ],
+        "allowed": [
+          "llm_output"
+        ],
+        "param_gap": [
+          "prompt"
+        ],
+        "over_privileged": true,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "cb:templating",
+        "param_observed": [
+          "prompt"
+        ],
+        "allowed": [
+          "prompt"
+        ],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "ev:EmbeddingEndEvent",
+        "param_observed": [
+          "prompt"
+        ],
+        "allowed": [],
+        "param_gap": [
+          "prompt"
+        ],
+        "over_privileged": true,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "ev:EmbeddingStartEvent",
+        "param_observed": [],
+        "allowed": [],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "ev:GetResponseEndEvent",
+        "param_observed": [],
+        "allowed": [
+          "llm_output"
+        ],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "ev:GetResponseStartEvent",
+        "param_observed": [
+          "prompt"
+        ],
+        "allowed": [
+          "llm_output"
+        ],
+        "param_gap": [
+          "prompt"
+        ],
+        "over_privileged": true,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "ev:LLMCompletionEndEvent",
+        "param_observed": [
+          "llm_output",
+          "prompt"
+        ],
+        "allowed": [
+          "llm_output",
+          "prompt"
+        ],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "ev:LLMCompletionStartEvent",
+        "param_observed": [
+          "prompt"
+        ],
+        "allowed": [
+          "llm_output",
+          "prompt"
+        ],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "ev:LLMPredictEndEvent",
+        "param_observed": [
+          "llm_output"
+        ],
+        "allowed": [
+          "llm_output",
+          "prompt"
+        ],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "ev:LLMPredictStartEvent",
+        "param_observed": [
+          "prompt"
+        ],
+        "allowed": [
+          "llm_output",
+          "prompt"
+        ],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "ev:QueryEndEvent",
+        "param_observed": [
+          "llm_output",
+          "prompt"
+        ],
+        "allowed": [
+          "llm_output",
+          "prompt"
+        ],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "ev:QueryStartEvent",
+        "param_observed": [
+          "prompt"
+        ],
+        "allowed": [
+          "llm_output",
+          "prompt"
+        ],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "ev:RetrievalEndEvent",
+        "param_observed": [
+          "prompt"
+        ],
+        "allowed": [
+          "prompt"
+        ],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "ev:RetrievalStartEvent",
+        "param_observed": [
+          "prompt"
+        ],
+        "allowed": [
+          "prompt"
+        ],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "ev:SynthesizeEndEvent",
+        "param_observed": [
+          "llm_output",
+          "prompt"
+        ],
+        "allowed": [
+          "llm_output"
+        ],
+        "param_gap": [
+          "prompt"
+        ],
+        "over_privileged": true,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "ev:SynthesizeStartEvent",
+        "param_observed": [
+          "prompt"
+        ],
+        "allowed": [
+          "llm_output"
+        ],
+        "param_gap": [
+          "prompt"
+        ],
+        "over_privileged": true,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "span:drop",
+        "param_observed": [
+          "prompt"
+        ],
+        "allowed": [],
+        "param_gap": [
+          "prompt"
+        ],
+        "over_privileged": true,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "span:enter",
+        "param_observed": [
+          "prompt"
+        ],
+        "allowed": [
+          "prompt"
+        ],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "span:exit",
+        "param_observed": [
+          "llm_output",
+          "prompt"
+        ],
+        "allowed": [
+          "llm_output",
+          "prompt"
+        ],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      }
+    ],
+    "notes": [
+      "snapshot absent: function count skipped",
+      "snapshot absent: lexical cross-check skipped",
+      "registrable but never fired: cb:agent_step, cb:exception, cb:function_call, cb:reranking, cb:sub_question, cb:tree, ev:AgentChatWithStepEndEvent, ev:AgentChatWithStepStartEvent, ev:AgentRunStepEndEvent, ev:AgentRunStepStartEvent, ev:AgentToolCallEvent, ev:ExceptionEvent, ev:LLMChatEndEvent, ev:LLMChatInProgressEvent, ev:LLMChatStartEvent, ev:LLMCompletionInProgressEvent, ev:LLMStructuredPredictEndEvent, ev:LLMStructuredPredictInProgressEvent, ev:LLMStructuredPredictStartEvent, ev:ReRankEndEvent, ev:ReRankStartEvent, ev:SparseEmbeddingEndEvent, ev:SparseEmbeddingStartEvent, ev:StreamChatDeltaReceivedEvent, ev:StreamChatEndEvent, ev:StreamChatErrorEvent, ev:StreamChatStartEvent",
+      "unassessed (no contract, excluded from over-privilege): 2"
+    ],
+    "n_assessed_hooks": 23
+  }
+]

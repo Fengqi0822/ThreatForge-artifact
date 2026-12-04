@@ -1,0 +1,5 @@
+Framework,Hook,ParamObserved,Allowed,ParamGap,ParamOverPrivileged,HasContract,IsBaseAggregator
+AutoGPT,fsync:on_created,device,device,,False,True,False
+AutoGPT,proto:after_execute,llm_output,llm_output,,False,True,False
+AutoGPT,proto:after_parse,prompt,prompt,,False,True,False
+AutoGPT,proto:execution_failure,,,,False,True,False

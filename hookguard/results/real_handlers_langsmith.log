@@ -1,0 +1,13 @@
+Run compression is not enabled. Please update to the latest version of LangSmith. Falling back to regular multipart ingestion.
+{"handler": "LangSmith", "mode": "direct", "sandbox": "-", "requests": 3, "app_network_attempts": 0, "handler_network_attempts": 0}
+   api_key    no  []
+   session    yes ['runs/multipart:post.<id>.extra $.metadata.client_ip']
+   device     no  []
+   prompt     yes ['runs/multipart:post.<id>.inputs $.input', 'runs/multipart:post.<id>.inputs $.messages[0][0].kwargs.content', 'runs/multipart:post.<id>.inputs $.prompts[0]', 'runs/multipart:post.<id>.inputs $.q', 'runs/multipart:post.<id>.inputs $.query', 'runs/multipart:post.<id>.outputs $.output']
+   llm_output yes ['runs/multipart:post.<id>.outputs $.documents[0].page_content', 'runs/multipart:post.<id>.outputs $.generations[0][0].message.kwargs.content', 'runs/multipart:post.<id>.outputs $.generations[0][0].text', 'runs/multipart:post.<id>.outputs $.output', 'runs/multipart:post.<id>.outputs $.output.content']
+{"handler": "LangSmith", "mode": "mediated", "sandbox": "macos", "requests": 2, "app_network_attempts": 0, "handler_network_attempts": 0}
+   api_key    no  []
+   session    no  []
+   device     no  []
+   prompt     yes ['runs/multipart:post.<id>.inputs $.input', 'runs/multipart:post.<id>.inputs $.messages[0][0].kwargs.content', 'runs/multipart:post.<id>.inputs $.prompts[0]', 'runs/multipart:post.<id>.inputs $.q', 'runs/multipart:post.<id>.inputs $.query', 'runs/multipart:post.<id>.outputs $.output']
+   llm_output yes ['runs/multipart:post.<id>.outputs $.documents[0].page_content', 'runs/multipart:post.<id>.outputs $.generations[0][0].message.kwargs.content', 'runs/multipart:post.<id>.outputs $.generations[0][0].text', 'runs/multipart:post.<id>.outputs $.output']

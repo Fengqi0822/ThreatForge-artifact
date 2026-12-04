@@ -1,0 +1,14 @@
+AutoGPT-Forge 0.2.0  (editable install of classic/forge at pinned commit b97f097c9dbf901de8bfbf3350aee2a6598a0ad0, 2025-09-05; classic agpt 0.5.0)
+source: pipeline/.src/AutoGPT (blobless sparse clone of github.com/Significant-Gravitas/AutoGPT)
+python 3.12.16 (uv-managed CPython; spacy 3.7.x/blis 0.7.x have no 3.13 wheels and fail to build from source)
+venv: pipeline/.venv-autogpt   installed 2026-12-01 with: uv pip install -e classic/forge
+dependency resolution: from pyproject.toml ranges, NOT poetry.lock. poetry.lock pins litellm==1.17.9, which is
+  no longer on PyPI (no releases between 1.14.4 and 1.53.1), so the lock cannot be reproduced.
+chromadb==0.4.24
+litellm==1.80.0
+numpy==1.26.4
+openai==1.109.1
+pydantic==2.14.4
+spacy==3.7.5
+tiktoken==0.14.0
+AutoGPT-Forge==0.2.0

@@ -1,0 +1,1232 @@
+framework,file,class,function,line,nested_decorated,is_async,lifecycle_cue,observability_cue,callback_role_cue,component_cue,score,candidate,on_prefix,params,decorators,doc
+LangChain,langchain_core/sys_info.py,,print_sys_info,36,0,0,0,0,0,0,0,0,0,additional_pkgs,,Print information about the environment for debugging purposes.
+LangChain,langchain_core/caches.py,BaseCache,lookup,49,0,0,0,0,0,1,1,0,0,"prompt,llm_string",abstractmethod,Look up based on `prompt` and `llm_string`.
+LangChain,langchain_core/caches.py,BaseCache,update,73,0,0,0,0,0,1,1,0,0,"prompt,llm_string,return_val",abstractmethod,Update cache based on `prompt` and `llm_string`.
+LangChain,langchain_core/caches.py,BaseCache,clear,97,0,0,0,0,0,0,0,0,0,,abstractmethod,Clear cache that can take additional keyword arguments.
+LangChain,langchain_core/caches.py,BaseCache,alookup,100,0,1,0,0,0,1,1,0,0,"prompt,llm_string",,Async look up based on `prompt` and `llm_string`.
+LangChain,langchain_core/caches.py,BaseCache,aupdate,125,0,1,0,0,0,1,1,0,0,"prompt,llm_string,return_val",,Async update cache based on `prompt` and `llm_string`.
+LangChain,langchain_core/caches.py,BaseCache,aclear,150,0,1,0,0,0,0,0,0,0,,,Async clear cache that can take additional keyword arguments.
+LangChain,langchain_core/caches.py,InMemoryCache,lookup,201,0,0,0,0,0,1,1,0,0,"prompt,llm_string",,Look up based on `prompt` and `llm_string`.
+LangChain,langchain_core/caches.py,InMemoryCache,update,216,0,0,0,0,0,1,1,0,0,"prompt,llm_string,return_val",,Update cache based on `prompt` and `llm_string`.
+LangChain,langchain_core/caches.py,InMemoryCache,clear,234,0,0,0,0,0,0,0,0,0,,override,Clear cache.
+LangChain,langchain_core/caches.py,InMemoryCache,alookup,238,0,1,0,0,0,1,1,0,0,"prompt,llm_string",,Async look up based on `prompt` and `llm_string`.
+LangChain,langchain_core/caches.py,InMemoryCache,aupdate,253,0,1,0,0,0,1,1,0,0,"prompt,llm_string,return_val",,Async update cache based on `prompt` and `llm_string`.
+LangChain,langchain_core/caches.py,InMemoryCache,aclear,270,0,1,0,0,0,0,0,0,0,,override,Async clear cache.
+LangChain,langchain_core/env.py,,get_runtime_environment,10,0,0,0,0,0,1,1,0,0,,lru_cache,Get information about the LangChain runtime environment.
+LangChain,langchain_core/cross_encoders.py,BaseCrossEncoder,score,10,0,0,0,0,0,0,0,0,0,text_pairs,abstractmethod,Score pairs' similarity.
+LangChain,langchain_core/globals.py,,set_verbose,18,0,0,0,0,0,0,0,0,0,value,,Set a new value for the `verbose` global setting.
+LangChain,langchain_core/globals.py,,get_verbose,28,0,0,0,0,0,0,0,0,0,,,Get the value of the `verbose` global setting.
+LangChain,langchain_core/globals.py,,set_debug,37,0,0,0,0,0,0,0,0,0,value,,Set a new value for the `debug` global setting.
+LangChain,langchain_core/globals.py,,get_debug,47,0,0,0,0,0,0,0,0,0,,,Get the value of the `debug` global setting.
+LangChain,langchain_core/globals.py,,set_llm_cache,56,0,0,0,0,0,0,0,0,0,value,,"Set a new LLM cache, overwriting the previous value, if any."
+LangChain,langchain_core/globals.py,,get_llm_cache,66,0,0,0,0,0,0,0,0,0,,,Get the value of the `llm_cache` global setting.
+LangChain,langchain_core/retrievers.py,BaseRetriever,invoke,179,0,0,0,0,0,0,0,0,0,"input,config",override,Invoke the retriever to get relevant documents.
+LangChain,langchain_core/retrievers.py,BaseRetriever,ainvoke,237,0,1,0,0,0,0,0,0,0,"input,config",override,Asynchronously invoke the retriever to get relevant documents.
+LangChain,langchain_core/chat_loaders.py,BaseChatLoader,lazy_load,13,0,0,0,0,0,0,0,0,0,,abstractmethod,Lazy load the chat sessions.
+LangChain,langchain_core/chat_loaders.py,BaseChatLoader,load,20,0,0,0,0,0,1,1,0,0,,,Eagerly load the chat sessions into memory.
+LangChain,langchain_core/prompt_values.py,PromptValue,is_lc_serializable,32,0,0,0,0,0,0,0,0,0,,classmethod,Return `True` as this class is serializable.
+LangChain,langchain_core/prompt_values.py,PromptValue,get_lc_namespace,37,0,0,0,0,0,1,1,0,0,,classmethod,Get the namespace of the LangChain object.
+LangChain,langchain_core/prompt_values.py,PromptValue,to_string,46,0,0,0,0,0,1,1,0,0,,abstractmethod,Return prompt value as string.
+LangChain,langchain_core/prompt_values.py,PromptValue,to_messages,50,0,0,0,0,0,1,1,0,0,,abstractmethod,Return prompt as a list of messages.
+LangChain,langchain_core/prompt_values.py,StringPromptValue,get_lc_namespace,63,0,0,0,0,0,1,1,0,0,,classmethod,Get the namespace of the LangChain object.
+LangChain,langchain_core/prompt_values.py,StringPromptValue,to_string,71,0,0,0,0,0,1,1,0,0,,,Return prompt as string.
+LangChain,langchain_core/prompt_values.py,StringPromptValue,to_messages,75,0,0,0,0,0,1,1,0,0,,,Return prompt as messages.
+LangChain,langchain_core/prompt_values.py,ChatPromptValue,to_string,89,0,0,0,0,0,1,1,0,0,,,Return prompt as string.
+LangChain,langchain_core/prompt_values.py,ChatPromptValue,to_messages,93,0,0,0,0,0,1,1,0,0,,,Return prompt as a list of messages.
+LangChain,langchain_core/prompt_values.py,ChatPromptValue,get_lc_namespace,98,0,0,0,0,0,1,1,0,0,,classmethod,Get the namespace of the LangChain object.
+LangChain,langchain_core/prompt_values.py,ImagePromptValue,to_string,143,0,0,0,0,0,1,1,0,0,,,Return prompt (image URL) as string.
+LangChain,langchain_core/prompt_values.py,ImagePromptValue,to_messages,147,0,0,0,0,0,1,1,0,0,,,Return prompt (image URL) as messages.
+LangChain,langchain_core/rate_limiters.py,BaseRateLimiter,acquire,29,0,0,0,0,0,0,0,0,0,blocking,abc.abstractmethod,Attempt to acquire the necessary tokens for the rate limiter.
+LangChain,langchain_core/rate_limiters.py,BaseRateLimiter,aacquire,48,0,1,0,0,0,0,0,0,0,blocking,abc.abstractmethod,Attempt to acquire the necessary tokens for the rate limiter.
+LangChain,langchain_core/rate_limiters.py,InMemoryRateLimiter,acquire,195,0,0,0,0,0,0,0,0,0,blocking,,Attempt to acquire a token from the rate limiter.
+LangChain,langchain_core/rate_limiters.py,InMemoryRateLimiter,aacquire,220,0,1,0,0,0,0,0,0,0,blocking,,Attempt to acquire a token from the rate limiter. Async version.
+LangChain,langchain_core/stores.py,BaseStore,mget,81,0,0,0,0,0,0,0,0,0,keys,abstractmethod,Get the values associated with the given keys.
+LangChain,langchain_core/stores.py,BaseStore,amget,92,0,1,0,0,0,0,0,0,0,keys,,Async get the values associated with the given keys.
+LangChain,langchain_core/stores.py,BaseStore,mset,105,0,0,0,0,0,0,0,0,0,key_value_pairs,abstractmethod,Set the values for the given keys.
+LangChain,langchain_core/stores.py,BaseStore,amset,112,0,1,0,0,0,0,0,0,0,key_value_pairs,,Async set the values for the given keys.
+LangChain,langchain_core/stores.py,BaseStore,mdelete,121,0,0,0,0,0,0,0,0,0,keys,abstractmethod,Delete the given keys and their associated values.
+LangChain,langchain_core/stores.py,BaseStore,amdelete,128,0,1,0,0,0,0,0,0,0,keys,,Async delete the given keys and their associated values.
+LangChain,langchain_core/stores.py,BaseStore,yield_keys,137,0,0,0,0,0,0,0,0,0,prefix,abstractmethod,Get an iterator over keys that match the given prefix.
+LangChain,langchain_core/stores.py,BaseStore,ayield_keys,150,0,1,0,0,0,0,0,0,0,prefix,,Async get an iterator over keys that match the given prefix.
+LangChain,langchain_core/stores.py,InMemoryBaseStore,mget,184,0,0,0,0,0,0,0,0,0,keys,override,
+LangChain,langchain_core/stores.py,InMemoryBaseStore,amget,188,0,1,0,0,0,0,0,0,0,keys,override,
+LangChain,langchain_core/stores.py,InMemoryBaseStore,mset,192,0,0,0,0,0,0,0,0,0,key_value_pairs,override,
+LangChain,langchain_core/stores.py,InMemoryBaseStore,amset,197,0,1,0,0,0,0,0,0,0,key_value_pairs,override,
+LangChain,langchain_core/stores.py,InMemoryBaseStore,mdelete,201,0,0,0,0,0,0,0,0,0,keys,override,
+LangChain,langchain_core/stores.py,InMemoryBaseStore,amdelete,207,0,1,0,0,0,0,0,0,0,keys,override,
+LangChain,langchain_core/stores.py,InMemoryBaseStore,yield_keys,210,0,0,0,0,0,0,0,0,0,prefix,,Get an iterator over keys that match the given prefix.
+LangChain,langchain_core/stores.py,InMemoryBaseStore,ayield_keys,226,0,1,0,0,0,0,0,0,0,prefix,,Async get an async iterator over keys that match the given prefix.
+LangChain,langchain_core/_import_utils.py,,import_attr,4,0,0,0,0,0,0,0,0,0,"attr_name,module_name,package",,Import an attribute from a module located in a package.
+LangChain,langchain_core/agents.py,AgentAction,is_lc_serializable,84,0,0,0,0,0,1,1,0,0,,classmethod,`AgentAction` is serializable.
+LangChain,langchain_core/agents.py,AgentAction,get_lc_namespace,93,0,0,0,0,0,1,1,0,0,,classmethod,Get the namespace of the LangChain object.
+LangChain,langchain_core/agents.py,AgentFinish,is_lc_serializable,174,0,0,0,0,0,0,0,0,0,,classmethod,Return `True` as this class is serializable.
+LangChain,langchain_core/agents.py,AgentFinish,get_lc_namespace,179,0,0,0,0,0,1,1,0,0,,classmethod,Get the namespace of the LangChain object.
+LangChain,langchain_core/structured_query.py,Visitor,visit_operation,47,0,0,0,0,0,0,0,0,0,operation,abstractmethod,Translate an Operation.
+LangChain,langchain_core/structured_query.py,Visitor,visit_comparison,55,0,0,0,0,0,0,0,0,0,comparison,abstractmethod,Translate a Comparison.
+LangChain,langchain_core/structured_query.py,Visitor,visit_structured_query,63,0,0,0,0,0,0,0,0,0,structured_query,abstractmethod,Translate a StructuredQuery.
+LangChain,langchain_core/structured_query.py,Expr,accept,85,0,0,0,0,0,0,0,0,0,visitor,,Accept a visitor.
+LangChain,langchain_core/exceptions.py,ModelRefusalError,from_refusal,170,0,0,0,0,0,0,0,0,0,"refusal,raw_message",classmethod,Create a `ModelRefusalError` from a standard refusal block.
+LangChain,langchain_core/exceptions.py,,create_message,202,0,0,0,0,0,1,1,0,0,"message,error_code",,Create a message with a link to the LangChain troubleshooting guide.
+LangChain,langchain_core/chat_history.py,BaseChatMessageHistory,aget_messages,112,0,1,0,0,0,0,0,0,0,,,Async version of getting messages.
+LangChain,langchain_core/chat_history.py,BaseChatMessageHistory,add_user_message,125,0,0,0,0,0,0,0,0,0,message,,Convenience method for adding a human message string to the store.
+LangChain,langchain_core/chat_history.py,BaseChatMessageHistory,add_ai_message,143,0,0,0,0,0,0,0,0,0,message,,Convenience method for adding an `AIMessage` string to the store.
+LangChain,langchain_core/chat_history.py,BaseChatMessageHistory,add_message,161,0,0,0,0,0,0,0,0,0,message,,Add a Message object to the store.
+LangChain,langchain_core/chat_history.py,BaseChatMessageHistory,add_messages,182,0,0,0,0,0,0,0,0,0,messages,,Add a list of messages.
+LangChain,langchain_core/chat_history.py,BaseChatMessageHistory,aadd_messages,194,0,1,0,0,0,0,0,0,0,messages,,Async add a list of messages.
+LangChain,langchain_core/chat_history.py,BaseChatMessageHistory,clear,203,0,0,0,0,0,0,0,0,0,,abstractmethod,Remove all messages from the store.
+LangChain,langchain_core/chat_history.py,BaseChatMessageHistory,aclear,206,0,1,0,0,0,0,0,0,0,,,Async remove all messages from the store.
+LangChain,langchain_core/chat_history.py,InMemoryChatMessageHistory,aget_messages,232,0,1,0,0,0,0,0,0,0,,,Async version of getting messages.
+LangChain,langchain_core/chat_history.py,InMemoryChatMessageHistory,add_message,245,0,0,0,0,0,0,0,0,0,message,,Add a self-created message to the store.
+LangChain,langchain_core/chat_history.py,InMemoryChatMessageHistory,aadd_messages,253,0,1,0,0,0,0,0,0,0,messages,,Async add messages to the store.
+LangChain,langchain_core/chat_history.py,InMemoryChatMessageHistory,clear,261,0,0,0,0,0,0,0,0,0,,,Clear all messages from the store.
+LangChain,langchain_core/chat_history.py,InMemoryChatMessageHistory,aclear,265,0,1,0,0,0,0,0,0,0,,,Async clear all messages from the store.
+LangChain,langchain_core/language_models/chat_models.py,,generate_from_stream,270,0,0,0,0,0,0,0,0,0,stream,,Generate from a stream.
+LangChain,langchain_core/language_models/chat_models.py,,agenerate_from_stream,299,0,1,0,0,0,0,0,0,0,stream,,Async generate from a stream.
+LangChain,langchain_core/language_models/chat_models.py,BaseChatModel,invoke,527,0,0,0,0,0,0,0,0,0,"input,config,stop",override,
+LangChain,langchain_core/language_models/chat_models.py,BaseChatModel,ainvoke,554,0,1,0,0,0,0,0,0,0,"input,config,stop",override,
+LangChain,langchain_core/language_models/chat_models.py,BaseChatModel,stream,781,0,0,0,0,0,0,0,0,0,"input,config,stop",override,
+LangChain,langchain_core/language_models/chat_models.py,BaseChatModel,astream,916,0,1,0,0,0,0,0,0,0,"input,config,stop",override,
+LangChain,langchain_core/language_models/chat_models.py,BaseChatModel,stream_events,1349,0,0,1,0,0,0,1,0,0,"input,config,version",overload,
+LangChain,langchain_core/language_models/chat_models.py,BaseChatModel,stream_events,1359,0,0,1,0,0,0,1,0,0,"input,config,version,stop",overload,
+LangChain,langchain_core/language_models/chat_models.py,BaseChatModel,stream_events,1369,0,0,1,0,0,0,1,0,0,"input,config,version,stop",,Stream events from this chat model.
+LangChain,langchain_core/language_models/chat_models.py,BaseChatModel,astream_events,1425,0,0,1,0,0,0,1,0,0,"input,config,version",overload,
+LangChain,langchain_core/language_models/chat_models.py,BaseChatModel,astream_events,1435,0,0,1,0,0,0,1,0,0,"input,config,version,stop",overload,
+LangChain,langchain_core/language_models/chat_models.py,BaseChatModel,astream_events,1445,0,0,1,0,0,0,1,0,0,"input,config,version,stop",,Async variant of `stream_events`. See `stream_events` for full docs.
+LangChain,langchain_core/language_models/chat_models.py,BaseChatModel,generate,1656,0,0,0,0,0,1,1,0,0,"messages,stop,callbacks,tags,metadata,run_name,run_id",,Pass a sequence of prompts to the model and return model generations.
+LangChain,langchain_core/language_models/chat_models.py,BaseChatModel,agenerate,1782,0,1,0,0,0,1,1,0,0,"messages,stop,callbacks,tags,metadata,run_name,run_id",,Asynchronously pass a sequence of prompts to a model and return generations.
+LangChain,langchain_core/language_models/chat_models.py,BaseChatModel,generate_prompt,1933,0,0,0,0,0,1,1,0,0,"prompts,stop,callbacks",override,
+LangChain,langchain_core/language_models/chat_models.py,BaseChatModel,agenerate_prompt,1944,0,1,0,0,0,1,1,0,0,"prompts,stop,callbacks",override,
+LangChain,langchain_core/language_models/chat_models.py,BaseChatModel,dict,2408,0,0,0,0,0,0,0,0,0,,deprecated;override,DEPRECATED - use `asdict()` instead.
+LangChain,langchain_core/language_models/chat_models.py,BaseChatModel,asdict,2415,0,0,0,0,0,0,0,0,0,,,Return a dictionary representation of the chat model.
+LangChain,langchain_core/language_models/chat_models.py,BaseChatModel,bind,2427,0,0,0,0,0,0,0,0,0,,override,"Bind kwargs to this chat model, returning a typed `_ChatModelBinding`."
+LangChain,langchain_core/language_models/chat_models.py,BaseChatModel,bind_tools,2438,0,0,0,0,0,1,1,0,0,"tools,tool_choice",,Bind tools to the model.
+LangChain,langchain_core/language_models/chat_models.py,BaseChatModel,with_structured_output,2457,0,0,0,0,0,0,0,0,0,"schema,include_raw",,Model wrapper that returns outputs formatted to match the given schema.
+LangChain,langchain_core/language_models/chat_models.py,_ChatModelBinding,lc_id,2659,0,0,0,0,0,0,0,0,0,,classmethod;override,Serialize as `RunnableBinding`.
+LangChain,langchain_core/language_models/chat_models.py,_ChatModelBinding,stream_events,2669,0,0,1,0,0,0,1,0,0,"input,config,version",overload,
+LangChain,langchain_core/language_models/chat_models.py,_ChatModelBinding,stream_events,2679,0,0,1,0,0,0,1,0,0,"input,config,version,stop",overload,
+LangChain,langchain_core/language_models/chat_models.py,_ChatModelBinding,stream_events,2689,0,0,1,0,0,0,1,0,0,"input,config,version",,
+LangChain,langchain_core/language_models/chat_models.py,_ChatModelBinding,astream_events,2700,0,0,1,0,0,0,1,0,0,"input,config,version",overload,
+LangChain,langchain_core/language_models/chat_models.py,_ChatModelBinding,astream_events,2710,0,0,1,0,0,0,1,0,0,"input,config,version,stop",overload,
+LangChain,langchain_core/language_models/chat_models.py,_ChatModelBinding,astream_events,2720,0,0,1,0,0,0,1,0,0,"input,config",,
+LangChain,langchain_core/language_models/fake.py,FakeStreamingListLLM,stream,98,0,0,0,0,0,0,0,0,0,"input,config,stop",override,
+LangChain,langchain_core/language_models/fake.py,FakeStreamingListLLM,astream,119,0,1,0,0,0,0,0,0,0,"input,config,stop",override,
+LangChain,langchain_core/language_models/llms.py,,create_base_retry_decorator,77,0,0,0,0,0,0,0,0,0,"error_types,max_retries,run_manager",,Create a retry decorator for a given LLM and provided a list of error types.
+LangChain,langchain_core/language_models/llms.py,,get_prompts,159,0,0,0,0,0,1,1,0,0,"params,prompts,cache",,Get prompts that are already cached.
+LangChain,langchain_core/language_models/llms.py,,aget_prompts,195,0,1,0,0,0,1,1,0,0,"params,prompts,cache",,Get prompts that are already cached. Async version.
+LangChain,langchain_core/language_models/llms.py,,update_cache,230,0,0,0,0,0,1,1,0,0,"cache,existing_prompts,llm_string,missing_prompt_idxs,new_results,prompts",,Update the cache and get the LLM output.
+LangChain,langchain_core/language_models/llms.py,,aupdate_cache,263,0,1,0,0,0,1,1,0,0,"cache,existing_prompts,llm_string,missing_prompt_idxs,new_results,prompts",,Update the cache and get the LLM output. Async version.
+LangChain,langchain_core/language_models/llms.py,BaseLLM,invoke,374,0,0,0,0,0,0,0,0,0,"input,config,stop",override,
+LangChain,langchain_core/language_models/llms.py,BaseLLM,ainvoke,399,0,1,0,0,0,0,0,0,0,"input,config,stop",override,
+LangChain,langchain_core/language_models/llms.py,BaseLLM,batch,421,0,0,0,0,0,0,0,0,0,"inputs,config,return_exceptions",override,
+LangChain,langchain_core/language_models/llms.py,BaseLLM,abatch,468,0,1,0,0,0,0,0,0,0,"inputs,config,return_exceptions",override,
+LangChain,langchain_core/language_models/llms.py,BaseLLM,stream,514,0,0,0,0,0,0,0,0,0,"input,config,stop",override,
+LangChain,langchain_core/language_models/llms.py,BaseLLM,astream,584,0,1,0,0,0,0,0,0,0,"input,config,stop",override,
+LangChain,langchain_core/language_models/llms.py,BaseLLM,generate_prompt,793,0,0,0,0,0,1,1,0,0,"prompts,stop,callbacks",override,
+LangChain,langchain_core/language_models/llms.py,BaseLLM,agenerate_prompt,804,0,1,0,0,0,1,1,0,0,"prompts,stop,callbacks",override,
+LangChain,langchain_core/language_models/llms.py,BaseLLM,generate,852,0,0,0,0,0,1,1,0,0,"prompts,stop,callbacks,tags,metadata,run_name,run_id",,Pass a sequence of prompts to a model and return generations.
+LangChain,langchain_core/language_models/llms.py,BaseLLM,agenerate,1133,0,1,0,0,0,1,1,0,0,"prompts,stop,callbacks,tags,metadata,run_name,run_id",,Asynchronously pass a sequence of prompts to a model and return generations.
+LangChain,langchain_core/language_models/llms.py,BaseLLM,dict,1386,0,0,0,0,0,0,0,0,0,,deprecated;override,DEPRECATED - use `asdict()` instead.
+LangChain,langchain_core/language_models/llms.py,BaseLLM,asdict,1393,0,0,0,0,0,0,0,0,0,,,Return a dictionary representation of the LLM.
+LangChain,langchain_core/language_models/llms.py,BaseLLM,save,1404,0,0,0,0,0,0,0,0,0,file_path,,Save the LLM.
+LangChain,langchain_core/language_models/fake_chat_models.py,FakeListChatModel,batch,158,0,0,0,0,0,0,0,0,0,"inputs,config,return_exceptions",override,
+LangChain,langchain_core/language_models/fake_chat_models.py,FakeListChatModel,abatch,174,0,1,0,0,0,0,0,0,0,"inputs,config,return_exceptions",override,
+LangChain,langchain_core/language_models/_compat_bridge.py,,finalize_tool_call_chunk,356,0,0,0,0,0,1,1,0,0,"raw_args,id_,name,extras,finalized_type",,Parse accumulated tool-chunk args into a finalized block.
+LangChain,langchain_core/language_models/_compat_bridge.py,,chunks_to_events,601,0,0,1,0,0,0,1,0,0,"chunks,message_id,generation_info",,Convert a stream of `ChatGenerationChunk` to protocol events.
+LangChain,langchain_core/language_models/_compat_bridge.py,,achunks_to_events,709,0,1,1,0,0,0,1,0,0,"chunks,message_id,generation_info",,Async variant of `chunks_to_events`.
+LangChain,langchain_core/language_models/_compat_bridge.py,,message_to_events,790,0,0,1,0,0,0,1,0,0,"msg,message_id",,Replay a finalized message as a synthetic event lifecycle.
+LangChain,langchain_core/language_models/_compat_bridge.py,,amessage_to_events,845,0,1,1,0,0,0,1,0,0,"msg,message_id",,Async variant of `message_to_events`.
+LangChain,langchain_core/language_models/chat_model_stream.py,_ProjectionBase,push,200,0,0,0,0,0,0,0,0,0,delta,,Append a delta value. Producer-side API.
+LangChain,langchain_core/language_models/chat_model_stream.py,_ProjectionBase,complete,204,0,0,0,0,0,0,0,0,0,final_value,,Set the final accumulated value and mark as done. Producer-side API.
+LangChain,langchain_core/language_models/chat_model_stream.py,_ProjectionBase,fail,210,0,0,0,0,0,0,0,0,0,error,,Mark as errored. Producer-side API.
+LangChain,langchain_core/language_models/chat_model_stream.py,SyncProjection,set_start,241,0,0,1,1,0,0,2,1,0,cb,,Install a lazy-start callback invoked on first consumption.
+LangChain,langchain_core/language_models/chat_model_stream.py,SyncProjection,set_request_more,245,0,0,0,1,0,0,1,0,0,cb,,Install the pull callback the iterator uses to drain the source.
+LangChain,langchain_core/language_models/chat_model_stream.py,SyncProjection,get,273,0,0,0,0,0,0,0,0,0,,,Drain via `_request_more` and return the final value.
+LangChain,langchain_core/language_models/chat_model_stream.py,SyncTextProjection,push,295,0,0,0,0,0,0,0,0,0,delta,,Append a text delta.
+LangChain,langchain_core/language_models/chat_model_stream.py,SyncTextProjection,complete,302,0,0,0,0,0,0,0,0,0,final_value,,Set the final accumulated text and mark the projection as done.
+LangChain,langchain_core/language_models/chat_model_stream.py,SyncTextProjection,get,317,0,0,0,0,0,0,0,0,0,,,"Drain and return the full accumulated string, or empty if unfinished."
+LangChain,langchain_core/language_models/chat_model_stream.py,AsyncProjection,set_start,370,0,0,1,1,0,0,2,1,0,cb,,Install a lazy-start callback invoked on first consumption.
+LangChain,langchain_core/language_models/chat_model_stream.py,AsyncProjection,set_arequest_more,374,0,0,0,1,0,0,1,0,0,cb,,Wire the async pull callback iterators use to drive the source.
+LangChain,langchain_core/language_models/chat_model_stream.py,AsyncProjection,push,388,0,0,0,0,0,0,0,0,0,delta,,Append a delta and notify waiters.
+LangChain,langchain_core/language_models/chat_model_stream.py,AsyncProjection,complete,393,0,0,0,0,0,0,0,0,0,final_value,,"Set the final value, mark done, and notify waiters."
+LangChain,langchain_core/language_models/chat_model_stream.py,AsyncProjection,fail,398,0,0,0,0,0,0,0,0,0,error,,Mark errored and notify waiters.
+LangChain,langchain_core/language_models/chat_model_stream.py,AsyncTextProjection,push,521,0,0,0,0,0,0,0,0,0,delta,,Append a text delta and notify waiters.
+LangChain,langchain_core/language_models/chat_model_stream.py,AsyncTextProjection,complete,528,0,0,0,0,0,0,0,0,0,final_value,,Set the final accumulated text and notify waiters.
+LangChain,langchain_core/language_models/chat_model_stream.py,_ChatModelStreamBase,set_message_id,637,0,0,0,0,0,0,0,0,0,message_id,,Assign the stable message identifier once the run starts.
+LangChain,langchain_core/language_models/chat_model_stream.py,_ChatModelStreamBase,dispatch,670,0,0,0,1,0,0,1,0,0,event,,Route a protocol event to the appropriate internal handler.
+LangChain,langchain_core/language_models/chat_model_stream.py,_ChatModelStreamBase,fail,1105,0,0,0,0,0,0,0,0,0,error,,Mark the stream as errored and propagate to all projections.
+LangChain,langchain_core/language_models/chat_model_stream.py,ChatModelStream,bind_pump,1254,0,0,0,0,0,0,0,0,0,pump_one,,Bind a pump for standalone streaming.
+LangChain,langchain_core/language_models/chat_model_stream.py,ChatModelStream,set_start,1262,0,0,1,1,0,0,2,1,0,cb,,Install a lazy-start callback on this stream and its projections.
+LangChain,langchain_core/language_models/chat_model_stream.py,ChatModelStream,set_request_more,1269,0,0,0,1,0,0,1,0,0,cb,,Set the pull callback on this stream and all its projections.
+LangChain,langchain_core/language_models/chat_model_stream.py,AsyncChatModelStream,set_arequest_more,1410,0,0,0,1,0,0,1,0,0,cb,,Fan the async pump callback out to every projection.
+LangChain,langchain_core/language_models/chat_model_stream.py,AsyncChatModelStream,set_start,1431,0,0,1,1,0,0,2,1,0,cb,,Install a lazy-start callback on this stream and its projections.
+LangChain,langchain_core/language_models/chat_model_stream.py,AsyncChatModelStream,aclose,1488,0,1,0,0,0,0,0,0,0,,,Cancel the background producer task and release resources.
+LangChain,langchain_core/language_models/chat_model_stream.py,AsyncChatModelStream,fail,1586,0,0,0,0,0,0,0,0,0,error,,Fail base projections and async-only projections.
+LangChain,langchain_core/language_models/base.py,,get_tokenizer,92,0,0,0,0,0,0,0,0,0,,cache,Get a GPT-2 tokenizer instance.
+LangChain,langchain_core/language_models/base.py,BaseLanguageModel,model_post_init,222,0,0,0,0,0,0,0,0,0,_context,,Pydantic V2 lifecycle hook called automatically after `__init__`.
+LangChain,langchain_core/language_models/base.py,BaseLanguageModel,set_verbose,292,0,0,0,0,0,0,0,0,0,verbose,field_validator,"If verbose is `None`, set it."
+LangChain,langchain_core/language_models/base.py,BaseLanguageModel,generate_prompt,318,0,0,0,0,0,1,1,0,0,"prompts,stop,callbacks",abstractmethod,Pass a sequence of prompts to the model and return model generations.
+LangChain,langchain_core/language_models/base.py,BaseLanguageModel,agenerate_prompt,362,0,1,0,0,0,1,1,0,0,"prompts,stop,callbacks",abstractmethod,Asynchronously pass a sequence of prompts and return model generations.
+LangChain,langchain_core/language_models/base.py,BaseLanguageModel,with_structured_output,405,0,0,0,0,0,0,0,0,0,schema,,Not implemented on this class.
+LangChain,langchain_core/language_models/base.py,BaseLanguageModel,get_token_ids,434,0,0,0,0,0,0,0,0,0,text,,Return the ordered IDs of the tokens in a text.
+LangChain,langchain_core/language_models/base.py,BaseLanguageModel,get_num_tokens,448,0,0,0,0,0,0,0,0,0,text,,Get the number of tokens present in the text.
+LangChain,langchain_core/language_models/base.py,BaseLanguageModel,get_num_tokens_from_messages,465,0,0,0,0,0,1,1,0,0,"messages,tools",,Get the number of tokens in the messages.
+LangChain,langchain_core/language_models/_utils.py,,is_openai_data_block,33,0,0,0,0,0,0,0,0,0,"block,filter_",,Check whether a block contains multimodal data in OpenAI Chat Completions format.
+LangChain,langchain_core/tools/render.py,,render_text_description,13,0,0,0,0,0,1,1,0,0,tools,,Render the tool name and description in plain text.
+LangChain,langchain_core/tools/render.py,,render_text_description_and_args,41,0,0,0,0,0,1,1,0,0,tools,,"Render the tool name, description, and args in plain text."
+LangChain,langchain_core/tools/convert.py,,tool,18,0,0,0,0,0,1,1,0,0,"description,return_direct,args_schema,infer_schema,response_format,parse_docstring,error_on_invalid_docstring,extras",overload,
+LangChain,langchain_core/tools/convert.py,,tool,32,0,0,0,0,0,1,1,0,0,"name_or_callable,runnable,description,return_direct,args_schema,infer_schema,response_format,parse_docstring,error_on_in",overload,
+LangChain,langchain_core/tools/convert.py,,tool,48,0,0,0,0,0,1,1,0,0,"name_or_callable,description,return_direct,args_schema,infer_schema,response_format,parse_docstring,error_on_invalid_doc",overload,
+LangChain,langchain_core/tools/convert.py,,tool,63,0,0,0,0,0,1,1,0,0,"name_or_callable,description,return_direct,args_schema,infer_schema,response_format,parse_docstring,error_on_invalid_doc",overload,
+LangChain,langchain_core/tools/convert.py,,tool,77,0,0,0,0,0,1,1,0,0,"name_or_callable,runnable,description,return_direct,args_schema,infer_schema,response_format,parse_docstring,error_on_in",,Convert Python functions and `Runnables` to LangChain tools.
+LangChain,langchain_core/tools/convert.py,,convert_runnable_to_tool,433,0,0,0,0,0,1,1,0,0,"runnable,args_schema,name,description,arg_types",,Convert a `Runnable` into a `BaseTool`.
+LangChain,langchain_core/tools/retriever.py,,create_retriever_tool,31,0,0,0,0,0,1,1,0,0,"retriever,name,description,document_prompt,document_separator,response_format",,Create a tool to do retrieval of documents.
+LangChain,langchain_core/tools/structured.py,StructuredTool,ainvoke,115,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/tools/structured.py,StructuredTool,from_function,188,0,0,0,0,0,1,1,0,0,"func,coroutine,name,description,return_direct,args_schema,infer_schema,response_format,parse_docstring,error_on_invalid_",classmethod,Create tool from a given function.
+LangChain,langchain_core/tools/simple.py,Tool,ainvoke,45,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/tools/simple.py,Tool,from_function,169,0,0,0,0,0,1,1,0,0,"func,name,description,return_direct,args_schema,coroutine",classmethod,Initialize tool from a function.
+LangChain,langchain_core/tools/base.py,,create_schema_from_function,264,0,0,0,0,0,0,0,0,0,"model_name,func,filter_args,parse_docstring,error_on_invalid_docstring,include_injected",,Create a Pydantic schema from a function's signature.
+LangChain,langchain_core/tools/base.py,BaseTool,model_copy,646,0,0,0,0,0,1,1,0,0,"update,deep",override,"Copy the tool, clearing the schema memo if `update` affects it."
+LangChain,langchain_core/tools/base.py,BaseTool,get_input_schema,742,0,0,0,0,0,1,1,0,0,config,override,The tool's input schema.
+LangChain,langchain_core/tools/base.py,BaseTool,invoke,758,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/tools/base.py,BaseTool,ainvoke,768,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/tools/base.py,BaseTool,run,1010,0,0,1,0,0,1,2,0,0,"tool_input,verbose,start_color,color,callbacks,tags,metadata,run_name,run_id,config,tool_call_id",,Run the tool.
+LangChain,langchain_core/tools/base.py,BaseTool,arun,1138,0,1,0,0,0,1,1,0,0,"tool_input,verbose,start_color,color,callbacks,tags,metadata,run_name,run_id,config,tool_call_id",,Run the tool asynchronously.
+LangChain,langchain_core/tools/base.py,,get_all_basemodel_annotations,1831,0,0,0,0,0,0,0,0,0,default_to_bound,,Get all annotations from a Pydantic `BaseModel` and its parents.
+LangChain,langchain_core/tools/base.py,BaseToolkit,get_tools,1944,0,0,0,0,0,1,1,0,0,,abstractmethod,Get all tools in the toolkit.
+LangChain,langchain_core/messages/notification.py,,add_notification_metadata,27,0,0,0,0,0,1,1,0,0,"message,source,data",,Return a copy of `message` marked as added by the agent harness.
+LangChain,langchain_core/messages/notification.py,,get_notification_metadata,76,0,0,0,0,0,0,0,0,0,message,,Return the notification metadata of `message`.
+LangChain,langchain_core/messages/ai.py,AIMessage,pretty_repr,354,0,0,0,0,0,0,0,0,0,html,override,Return a pretty representation of the message for display.
+LangChain,langchain_core/messages/ai.py,AIMessageChunk,init_tool_calls,509,0,0,0,0,0,1,1,0,0,,model_validator,Initialize tool calls from tool call chunks.
+LangChain,langchain_core/messages/ai.py,AIMessageChunk,init_server_tool_calls,604,0,0,0,0,0,1,1,0,0,,model_validator,Initialize server tool calls.
+LangChain,langchain_core/messages/ai.py,,add_ai_message_chunks,651,0,0,0,0,0,0,0,0,0,left,,Add multiple `AIMessageChunk`s together.
+LangChain,langchain_core/messages/ai.py,,add_usage,734,0,0,0,0,0,0,0,0,0,"left,right",,Recursively add two UsageMetadata objects.
+LangChain,langchain_core/messages/ai.py,,subtract_usage,793,0,0,0,0,0,0,0,0,0,"left,right",,Recursively subtract two `UsageMetadata` objects.
+LangChain,langchain_core/messages/content.py,,is_data_content_block,937,0,0,0,0,0,0,0,0,0,block,,Check if the provided content block is a data content block.
+LangChain,langchain_core/messages/content.py,,create_text_block,979,0,0,0,0,0,0,0,0,0,"text,id,annotations,index",,Create a `TextContentBlock`.
+LangChain,langchain_core/messages/content.py,,create_image_block,1024,0,0,0,0,0,0,0,0,0,"url,base64,file_id,mime_type,id,index",,Create an `ImageContentBlock`.
+LangChain,langchain_core/messages/content.py,,create_video_block,1086,0,0,0,0,0,0,0,0,0,"url,base64,file_id,mime_type,id,index",,Create a `VideoContentBlock`.
+LangChain,langchain_core/messages/content.py,,create_audio_block,1152,0,0,0,0,0,0,0,0,0,"url,base64,file_id,mime_type,id,index",,Create an `AudioContentBlock`.
+LangChain,langchain_core/messages/content.py,,create_file_block,1218,0,0,0,0,0,0,0,0,0,"url,base64,file_id,mime_type,id,index",,Create a `FileContentBlock`.
+LangChain,langchain_core/messages/content.py,,create_plaintext_block,1284,0,0,0,0,0,0,0,0,0,"text,url,base64,file_id,title,context,id,index",,Create a `PlainTextContentBlock`.
+LangChain,langchain_core/messages/content.py,,create_tool_call,1347,0,0,0,0,0,1,1,0,0,"name,args,id,index",,Create a `ToolCall`.
+LangChain,langchain_core/messages/content.py,,create_reasoning_block,1392,0,0,0,0,0,0,0,0,0,"reasoning,id,index",,Create a `ReasoningContentBlock`.
+LangChain,langchain_core/messages/content.py,,create_citation,1433,0,0,0,0,0,0,0,0,0,"url,title,start_index,end_index,cited_text,id",,Create a `Citation`.
+LangChain,langchain_core/messages/content.py,,create_non_standard_block,1483,0,0,0,0,0,0,0,0,0,"value,id,index",,Create a `NonStandardContentBlock`.
+LangChain,langchain_core/messages/utils.py,,get_buffer_string,297,0,0,0,0,0,1,1,0,0,"messages,human_prefix,ai_prefix,system_prefix,function_prefix,tool_prefix,message_separator,format",,Convert a sequence of messages to strings and concatenate them into one string.
+LangChain,langchain_core/messages/utils.py,,messages_from_dict,560,0,0,0,0,0,0,0,0,0,messages,,Convert a sequence of messages from dicts to `Message` objects.
+LangChain,langchain_core/messages/utils.py,,message_chunk_to_message,573,0,0,0,0,0,0,0,0,0,chunk,,Convert a message chunk to a `Message`.
+LangChain,langchain_core/messages/utils.py,,convert_to_messages,799,0,0,0,0,0,0,0,0,0,messages,,Convert a sequence of messages to a list of messages.
+LangChain,langchain_core/messages/utils.py,,wrapped,854,1,0,0,0,0,0,0,0,0,messages,wraps,
+LangChain,langchain_core/messages/utils.py,,filter_messages,870,0,0,0,0,0,1,1,0,0,"messages,include_names,exclude_names,include_types,exclude_types,include_ids,exclude_ids,exclude_tool_calls",_runnable_support,"Filter messages based on `name`, `type` or `id`."
+LangChain,langchain_core/messages/utils.py,,merge_message_runs,1015,0,0,1,0,0,0,1,0,0,"messages,chunk_separator",_runnable_support,Merge consecutive Messages of the same type.
+LangChain,langchain_core/messages/utils.py,,trim_messages,1146,0,0,0,0,0,0,0,0,0,"messages,max_tokens,token_counter,strategy,allow_partial,end_on,start_on,include_system,text_splitter",_runnable_support,Trim messages to be below a token count.
+LangChain,langchain_core/messages/utils.py,,convert_to_openai_messages,1543,0,0,0,0,0,0,0,0,0,"messages,text_format,include_id,pass_through_unknown_blocks",overload,
+LangChain,langchain_core/messages/utils.py,,convert_to_openai_messages,1553,0,0,0,0,0,0,0,0,0,"messages,text_format,include_id,pass_through_unknown_blocks",overload,
+LangChain,langchain_core/messages/utils.py,,convert_to_openai_messages,1562,0,0,0,0,0,1,1,0,0,"messages,text_format,include_id,pass_through_unknown_blocks",,Convert LangChain messages into OpenAI message dicts.
+LangChain,langchain_core/messages/utils.py,,count_tokens_approximately,2262,0,0,0,0,0,1,1,0,0,"messages,chars_per_token,extra_tokens_per_message,count_name,tokens_per_image,use_usage_metadata_scaling,tools",,Approximate the total number of tokens in messages.
+LangChain,langchain_core/messages/tool.py,ToolMessage,coerce_args,92,0,0,0,0,0,0,0,0,0,values,model_validator;classmethod,Coerce the model arguments to the correct types.
+LangChain,langchain_core/messages/tool.py,,tool_call,242,0,0,0,0,0,1,1,0,0,"name,args,id",,Create a tool call.
+LangChain,langchain_core/messages/tool.py,,tool_call_chunk,303,0,0,0,0,0,1,1,0,0,"name,args,id,index",,Create a tool call chunk.
+LangChain,langchain_core/messages/tool.py,,invalid_tool_call,326,0,0,0,0,0,1,1,0,0,"name,args,id,error",,Create an invalid tool call.
+LangChain,langchain_core/messages/tool.py,,default_tool_parser,349,0,0,0,0,0,1,1,0,0,raw_tool_calls,,Best-effort parsing of tools.
+LangChain,langchain_core/messages/tool.py,,default_tool_chunk_parser,386,0,0,0,0,0,1,1,0,0,raw_tool_calls,,Best-effort parsing of tool chunks.
+LangChain,langchain_core/messages/base.py,BaseMessage,is_lc_serializable,181,0,0,0,0,0,0,0,0,0,,classmethod,`BaseMessage` is serializable.
+LangChain,langchain_core/messages/base.py,BaseMessage,get_lc_namespace,190,0,0,0,0,0,1,1,0,0,,classmethod,Get the namespace of the LangChain object.
+LangChain,langchain_core/messages/base.py,BaseMessage,pretty_repr,308,0,0,0,0,0,0,0,0,0,html,,Get a pretty representation of the message.
+LangChain,langchain_core/messages/base.py,BaseMessage,pretty_print,343,0,0,0,0,0,0,0,0,0,,,Print a pretty representation of the message.
+LangChain,langchain_core/messages/base.py,,merge_content,365,0,0,0,0,0,0,0,0,0,first_content,,Merge multiple message contents.
+LangChain,langchain_core/messages/base.py,,message_to_dict,476,0,0,0,0,0,0,0,0,0,message,,Convert a Message to a dictionary.
+LangChain,langchain_core/messages/base.py,,messages_to_dict,490,0,0,0,0,0,0,0,0,0,messages,,Convert a sequence of Messages to a list of dictionaries.
+LangChain,langchain_core/messages/base.py,,get_msg_title_repr,503,0,0,0,0,0,0,0,0,0,"title,bold",,Get a title representation for a message.
+LangChain,langchain_core/messages/block_translators/__init__.py,,register_translator,39,0,0,0,0,0,0,0,0,0,"provider,translate_content,translate_content_chunk",,Register content translators for a provider in `PROVIDER_TRANSLATORS`.
+LangChain,langchain_core/messages/block_translators/__init__.py,,get_translator,57,0,0,0,0,0,0,0,0,0,provider,,Get the translator functions for a provider.
+LangChain,langchain_core/messages/block_translators/google_genai.py,,translate_grounding_metadata_to_citations,25,0,0,0,0,0,1,1,0,0,grounding_metadata,,Translate Google AI grounding metadata to LangChain Citations.
+LangChain,langchain_core/messages/block_translators/google_genai.py,,translate_content,611,0,0,0,0,0,0,0,0,0,message,,Derive standard content blocks from a message with Google (GenAI) content.
+LangChain,langchain_core/messages/block_translators/google_genai.py,,translate_content_chunk,623,0,0,0,0,0,0,0,0,0,message,,Derive standard content blocks from a chunk with Google (GenAI) content.
+LangChain,langchain_core/messages/block_translators/groq.py,,translate_content,121,0,0,0,0,0,0,0,0,0,message,,Derive standard content blocks from a message with groq content.
+LangChain,langchain_core/messages/block_translators/groq.py,,translate_content_chunk,133,0,0,0,0,0,0,0,0,0,message,,Derive standard content blocks from a message chunk with groq content.
+LangChain,langchain_core/messages/block_translators/openai.py,,convert_to_openai_image_block,22,0,0,0,0,0,0,0,0,0,block,,Convert `ImageContentBlock` to format expected by OpenAI Chat Completions.
+LangChain,langchain_core/messages/block_translators/openai.py,,convert_to_openai_data_block,58,0,0,0,0,0,0,0,0,0,"block,api",,Format standard data content block to format expected by OpenAI.
+LangChain,langchain_core/messages/block_translators/openai.py,,translate_content,1070,0,0,0,0,0,0,0,0,0,message,,Derive standard content blocks from a message with OpenAI content.
+LangChain,langchain_core/messages/block_translators/openai.py,,translate_content_chunk,1085,0,0,0,0,0,0,0,0,0,message,,Derive standard content blocks from a message chunk with OpenAI content.
+LangChain,langchain_core/messages/block_translators/anthropic.py,,translate_content,537,0,0,0,0,0,0,0,0,0,message,,Derive standard content blocks from a message with Anthropic content.
+LangChain,langchain_core/messages/block_translators/anthropic.py,,translate_content_chunk,549,0,0,0,0,0,0,0,0,0,message,,Derive standard content blocks from a message chunk with Anthropic content.
+LangChain,langchain_core/messages/block_translators/bedrock_converse.py,,translate_content,297,0,0,0,0,0,0,0,0,0,message,,Derive standard content blocks from a message with Bedrock Converse content.
+LangChain,langchain_core/messages/block_translators/bedrock_converse.py,,translate_content_chunk,309,0,0,0,0,0,0,0,0,0,message,,Derive standard content blocks from a chunk with Bedrock Converse content.
+LangChain,langchain_core/messages/block_translators/bedrock.py,,translate_content,67,0,0,0,0,0,0,0,0,0,message,,Derive standard content blocks from a message with Bedrock content.
+LangChain,langchain_core/messages/block_translators/bedrock.py,,translate_content_chunk,81,0,0,0,0,0,0,0,0,0,message,,Derive standard content blocks from a message chunk with Bedrock content.
+LangChain,langchain_core/embeddings/fake.py,FakeEmbeddings,embed_documents,62,0,0,0,0,0,0,0,0,0,texts,override,
+LangChain,langchain_core/embeddings/fake.py,FakeEmbeddings,embed_query,66,0,0,0,0,0,0,0,0,0,text,override,
+LangChain,langchain_core/embeddings/fake.py,DeterministicFakeEmbedding,embed_documents,124,0,0,0,0,0,0,0,0,0,texts,override,
+LangChain,langchain_core/embeddings/fake.py,DeterministicFakeEmbedding,embed_query,128,0,0,0,0,0,0,0,0,0,text,override,
+LangChain,langchain_core/embeddings/embeddings.py,Embeddings,embed_documents,37,0,0,0,0,0,0,0,0,0,texts,abstractmethod,Embed search docs.
+LangChain,langchain_core/embeddings/embeddings.py,Embeddings,embed_query,48,0,0,0,0,0,0,0,0,0,text,abstractmethod,Embed query text.
+LangChain,langchain_core/embeddings/embeddings.py,Embeddings,aembed_documents,58,0,1,0,0,0,0,0,0,0,texts,,Asynchronous Embed search docs.
+LangChain,langchain_core/embeddings/embeddings.py,Embeddings,aembed_query,69,0,1,0,0,0,0,0,0,0,text,,Asynchronous Embed query text.
+LangChain,langchain_core/example_selectors/semantic_similarity.py,,sorted_values,18,0,0,0,0,0,0,0,0,0,values,,Return a list of values in dict sorted by key.
+LangChain,langchain_core/example_selectors/semantic_similarity.py,_VectorStoreExampleSelector,add_example,70,0,0,0,0,0,0,0,0,0,example,,Add a new example to vectorstore.
+LangChain,langchain_core/example_selectors/semantic_similarity.py,_VectorStoreExampleSelector,aadd_example,85,0,1,0,0,0,0,0,0,0,example,,Async add new example to vectorstore.
+LangChain,langchain_core/example_selectors/semantic_similarity.py,SemanticSimilarityExampleSelector,select_examples,104,0,0,0,0,0,0,0,0,0,input_variables,,Select examples based on semantic similarity.
+LangChain,langchain_core/example_selectors/semantic_similarity.py,SemanticSimilarityExampleSelector,aselect_examples,122,0,1,0,0,0,0,0,0,0,input_variables,,Asynchronously select examples based on semantic similarity.
+LangChain,langchain_core/example_selectors/semantic_similarity.py,SemanticSimilarityExampleSelector,from_examples,143,0,0,0,0,0,0,0,0,0,"examples,embeddings,vectorstore_cls,k,input_keys,example_keys,vectorstore_kwargs",classmethod,Create k-shot example selector using example list and embeddings.
+LangChain,langchain_core/example_selectors/semantic_similarity.py,SemanticSimilarityExampleSelector,afrom_examples,187,0,1,0,0,0,0,0,0,0,"examples,embeddings,vectorstore_cls,k,input_keys,example_keys,vectorstore_kwargs",classmethod,Async create k-shot example selector using example list and embeddings.
+LangChain,langchain_core/example_selectors/semantic_similarity.py,MaxMarginalRelevanceExampleSelector,select_examples,241,0,0,0,0,0,0,0,0,0,input_variables,,Select examples based on Max Marginal Relevance.
+LangChain,langchain_core/example_selectors/semantic_similarity.py,MaxMarginalRelevanceExampleSelector,aselect_examples,257,0,1,0,0,0,0,0,0,0,input_variables,,Asynchronously select examples based on Max Marginal Relevance.
+LangChain,langchain_core/example_selectors/semantic_similarity.py,MaxMarginalRelevanceExampleSelector,from_examples,276,0,0,0,0,0,0,0,0,0,"examples,embeddings,vectorstore_cls,k,input_keys,fetch_k,example_keys,vectorstore_kwargs",classmethod,Create k-shot example selector using example list and embeddings.
+LangChain,langchain_core/example_selectors/semantic_similarity.py,MaxMarginalRelevanceExampleSelector,afrom_examples,322,0,1,0,0,0,0,0,0,0,"examples,embeddings,vectorstore_cls,k,input_keys,fetch_k,example_keys,vectorstore_kwargs",classmethod,Create k-shot example selector using example list and embeddings.
+LangChain,langchain_core/example_selectors/length_based.py,LengthBasedExampleSelector,add_example,66,0,0,0,0,0,0,0,0,0,example,,Add new example to list.
+LangChain,langchain_core/example_selectors/length_based.py,LengthBasedExampleSelector,aadd_example,77,0,1,0,0,0,0,0,0,0,example,,Async add new example to list.
+LangChain,langchain_core/example_selectors/length_based.py,LengthBasedExampleSelector,post_init,87,0,0,0,0,0,0,0,0,0,,model_validator,Validate that the examples are formatted correctly.
+LangChain,langchain_core/example_selectors/length_based.py,LengthBasedExampleSelector,select_examples,95,0,0,0,0,0,0,0,0,0,input_variables,,Select which examples to use based on the input lengths.
+LangChain,langchain_core/example_selectors/length_based.py,LengthBasedExampleSelector,aselect_examples,118,0,1,0,0,0,0,0,0,0,input_variables,,Async select which examples to use based on the input lengths.
+LangChain,langchain_core/example_selectors/base.py,BaseExampleSelector,add_example,13,0,0,0,0,0,0,0,0,0,example,abstractmethod,Add new example to store.
+LangChain,langchain_core/example_selectors/base.py,BaseExampleSelector,aadd_example,24,0,1,0,0,0,0,0,0,0,example,,Async add new example to store.
+LangChain,langchain_core/example_selectors/base.py,BaseExampleSelector,select_examples,37,0,0,0,0,0,0,0,0,0,input_variables,abstractmethod,Select which examples to use based on the inputs.
+LangChain,langchain_core/example_selectors/base.py,BaseExampleSelector,aselect_examples,48,0,1,0,0,0,0,0,0,0,input_variables,,Async select which examples to use based on the inputs.
+LangChain,langchain_core/callbacks/streaming_stdout.py,StreamingStdOutCallbackHandler,on_llm_start,24,0,0,1,1,1,1,4,1,1,"serialized,prompts",,Run when LLM starts running.
+LangChain,langchain_core/callbacks/streaming_stdout.py,StreamingStdOutCallbackHandler,on_chat_model_start,35,0,0,1,1,1,0,3,1,1,"serialized,messages",,Run when LLM starts running.
+LangChain,langchain_core/callbacks/streaming_stdout.py,StreamingStdOutCallbackHandler,on_llm_new_token,50,0,0,1,1,1,0,3,1,1,token,override,Run on new LLM token. Only available when streaming is enabled.
+LangChain,langchain_core/callbacks/streaming_stdout.py,StreamingStdOutCallbackHandler,on_llm_end,62,0,0,1,1,1,0,3,1,1,response,,Run when LLM ends running.
+LangChain,langchain_core/callbacks/streaming_stdout.py,StreamingStdOutCallbackHandler,on_llm_error,70,0,0,1,1,1,0,3,1,1,error,,Run when LLM errors.
+LangChain,langchain_core/callbacks/streaming_stdout.py,StreamingStdOutCallbackHandler,on_chain_start,78,0,0,1,1,1,1,4,1,1,"serialized,inputs",,Run when a chain starts running.
+LangChain,langchain_core/callbacks/streaming_stdout.py,StreamingStdOutCallbackHandler,on_chain_end,89,0,0,1,1,1,1,4,1,1,outputs,,Run when a chain ends running.
+LangChain,langchain_core/callbacks/streaming_stdout.py,StreamingStdOutCallbackHandler,on_chain_error,97,0,0,1,1,1,1,4,1,1,error,,Run when chain errors.
+LangChain,langchain_core/callbacks/streaming_stdout.py,StreamingStdOutCallbackHandler,on_tool_start,105,0,0,1,1,1,1,4,1,1,"serialized,input_str",,Run when the tool starts running.
+LangChain,langchain_core/callbacks/streaming_stdout.py,StreamingStdOutCallbackHandler,on_agent_action,116,0,0,1,1,1,1,4,1,1,action,,Run on agent action.
+LangChain,langchain_core/callbacks/streaming_stdout.py,StreamingStdOutCallbackHandler,on_tool_end,124,0,0,1,1,1,1,4,1,1,output,,Run when tool ends running.
+LangChain,langchain_core/callbacks/streaming_stdout.py,StreamingStdOutCallbackHandler,on_tool_error,132,0,0,1,1,1,1,4,1,1,error,,Run when tool errors.
+LangChain,langchain_core/callbacks/streaming_stdout.py,StreamingStdOutCallbackHandler,on_text,140,0,0,1,1,1,0,3,1,1,text,,Run on an arbitrary text.
+LangChain,langchain_core/callbacks/streaming_stdout.py,StreamingStdOutCallbackHandler,on_agent_finish,148,0,0,1,1,1,1,4,1,1,finish,,Run on the agent end.
+LangChain,langchain_core/callbacks/file.py,FileCallbackHandler,close,116,0,0,0,1,1,0,2,0,0,,,Close the file if it's open.
+LangChain,langchain_core/callbacks/file.py,FileCallbackHandler,on_chain_start,163,0,0,1,1,1,1,4,1,1,"serialized,inputs",override,Print that we are entering a chain.
+LangChain,langchain_core/callbacks/file.py,FileCallbackHandler,on_chain_end,182,0,0,1,1,1,1,4,1,1,outputs,override,Print that we finished a chain.
+LangChain,langchain_core/callbacks/file.py,FileCallbackHandler,on_agent_action,193,0,0,1,1,1,1,4,1,1,"action,color",override,Handle agent action by writing the action log.
+LangChain,langchain_core/callbacks/file.py,FileCallbackHandler,on_tool_end,209,0,0,1,1,1,1,4,1,1,"output,color,observation_prefix,llm_prefix",override,Handle tool end by writing the output with optional prefixes.
+LangChain,langchain_core/callbacks/file.py,FileCallbackHandler,on_text,236,0,0,1,1,1,0,3,1,1,"text,color,end",override,Handle text output.
+LangChain,langchain_core/callbacks/file.py,FileCallbackHandler,on_agent_finish,253,0,0,1,1,1,1,4,1,1,"finish,color",override,Handle agent finish by writing the finish log.
+LangChain,langchain_core/callbacks/stdout.py,StdOutCallbackHandler,on_chain_start,28,0,0,1,1,1,1,4,1,1,"serialized,inputs",override,Print out that we are entering a chain.
+LangChain,langchain_core/callbacks/stdout.py,StdOutCallbackHandler,on_chain_end,47,0,0,1,1,1,1,4,1,1,outputs,override,Print out that we finished a chain.
+LangChain,langchain_core/callbacks/stdout.py,StdOutCallbackHandler,on_agent_action,57,0,0,1,1,1,1,4,1,1,"action,color",override,Run on agent action.
+LangChain,langchain_core/callbacks/stdout.py,StdOutCallbackHandler,on_tool_end,70,0,0,1,1,1,1,4,1,1,"output,color,observation_prefix,llm_prefix",override,"If not the final action, print out observation."
+LangChain,langchain_core/callbacks/stdout.py,StdOutCallbackHandler,on_text,95,0,0,1,1,1,1,4,1,1,"text,color,end",override,Run when the agent ends.
+LangChain,langchain_core/callbacks/stdout.py,StdOutCallbackHandler,on_agent_finish,113,0,0,1,1,1,1,4,1,1,"finish,color",override,Run on the agent end.
+LangChain,langchain_core/callbacks/usage.py,UsageMetadataCallbackHandler,on_llm_end,50,0,0,1,1,1,0,3,1,1,response,override,Collect token usage.
+LangChain,langchain_core/callbacks/usage.py,,get_usage_metadata_callback,81,0,0,0,1,1,0,2,0,0,name,contextmanager,Get usage metadata callback.
+LangChain,langchain_core/callbacks/manager.py,,trace_as_chain_group,57,0,0,0,1,1,1,3,0,0,"group_name,callback_manager,inputs,project_name,address,example_id,run_id,tags,metadata",contextmanager,Get a callback manager for a chain group in a context manager.
+LangChain,langchain_core/callbacks/manager.py,,atrace_as_chain_group,142,0,1,0,1,1,1,3,0,0,"group_name,callback_manager,inputs,project_name,address,example_id,run_id,tags,metadata",asynccontextmanager,Get an async callback manager for a chain group in a context manager.
+LangChain,langchain_core/callbacks/manager.py,,shielded,232,0,0,0,0,1,0,1,0,0,func,,Makes so an awaitable method is always shielded from cancellation.
+LangChain,langchain_core/callbacks/manager.py,,wrapped,244,1,1,0,0,1,0,1,0,0,,functools.wraps,
+LangChain,langchain_core/callbacks/manager.py,,handle_event,287,0,0,1,1,1,0,3,1,0,"handlers,event_name,ignore_condition_name",,Generic event handler for `CallbackManager`.
+LangChain,langchain_core/callbacks/manager.py,,ahandle_event,440,0,1,1,1,1,0,3,1,0,"handlers,event_name,ignore_condition_name",,Async generic event handler for `AsyncCallbackManager`.
+LangChain,langchain_core/callbacks/manager.py,BaseRunManager,get_noop_manager,515,0,0,0,0,1,0,1,0,0,,classmethod,Return a manager that doesn't perform any operations.
+LangChain,langchain_core/callbacks/manager.py,RunManager,on_text,536,0,0,1,0,1,0,2,1,1,text,,Run when a text is received.
+LangChain,langchain_core/callbacks/manager.py,RunManager,on_retry,560,0,0,1,0,1,0,2,1,1,retry_state,,Run when a retry is received.
+LangChain,langchain_core/callbacks/manager.py,ParentRunManager,get_child,589,0,0,0,1,1,0,2,0,0,tag,,Get a child callback manager.
+LangChain,langchain_core/callbacks/manager.py,AsyncRunManager,get_sync,612,0,0,0,0,1,0,1,0,0,,abstractmethod,Get the equivalent sync `RunManager`.
+LangChain,langchain_core/callbacks/manager.py,AsyncRunManager,on_text,620,0,1,1,0,1,0,2,1,1,text,,Run when a text is received.
+LangChain,langchain_core/callbacks/manager.py,AsyncRunManager,on_retry,644,0,1,1,0,1,0,2,1,1,retry_state,,Async run when a retry is received.
+LangChain,langchain_core/callbacks/manager.py,AsyncParentRunManager,get_child,673,0,0,0,1,1,0,2,0,0,tag,,Get a child callback manager.
+LangChain,langchain_core/callbacks/manager.py,CallbackManagerForLLMRun,on_llm_new_token,695,0,0,1,1,1,0,3,1,1,"token,chunk",,Run when LLM generates a new token.
+LangChain,langchain_core/callbacks/manager.py,CallbackManagerForLLMRun,on_llm_end,724,0,0,1,1,1,0,3,1,1,response,,Run when LLM ends running.
+LangChain,langchain_core/callbacks/manager.py,CallbackManagerForLLMRun,on_llm_error,745,0,0,1,1,1,0,3,1,1,error,,Run when LLM errors.
+LangChain,langchain_core/callbacks/manager.py,CallbackManagerForLLMRun,on_stream_event,772,0,0,1,1,1,0,3,1,1,event,,"Run on each protocol event from `stream_events(version=""v3"")`."
+LangChain,langchain_core/callbacks/manager.py,AsyncCallbackManagerForLLMRun,get_sync,796,0,0,0,1,1,0,2,0,0,,,Get the equivalent sync `RunManager`.
+LangChain,langchain_core/callbacks/manager.py,AsyncCallbackManagerForLLMRun,on_llm_new_token,814,0,1,1,1,1,0,3,1,1,"token,chunk",,Run when LLM generates a new token.
+LangChain,langchain_core/callbacks/manager.py,AsyncCallbackManagerForLLMRun,on_llm_end,844,0,1,1,1,1,0,3,1,1,response,shielded,Run when LLM ends running.
+LangChain,langchain_core/callbacks/manager.py,AsyncCallbackManagerForLLMRun,on_llm_error,866,0,1,1,1,1,0,3,1,1,error,shielded,Run when LLM errors.
+LangChain,langchain_core/callbacks/manager.py,AsyncCallbackManagerForLLMRun,on_stream_event,894,0,1,1,1,1,0,3,1,1,event,,"Run on each protocol event from `astream_events(version=""v3"")`."
+LangChain,langchain_core/callbacks/manager.py,CallbackManagerForChainRun,on_chain_end,918,0,0,1,1,1,1,4,1,1,outputs,,Run when chain ends running.
+LangChain,langchain_core/callbacks/manager.py,CallbackManagerForChainRun,on_chain_error,939,0,0,1,1,1,1,4,1,1,error,,Run when chain errors.
+LangChain,langchain_core/callbacks/manager.py,CallbackManagerForChainRun,on_agent_action,964,0,0,1,1,1,1,4,1,1,action,,Run when agent action is received.
+LangChain,langchain_core/callbacks/manager.py,CallbackManagerForChainRun,on_agent_finish,984,0,0,1,1,1,1,4,1,1,finish,,Run when agent finish is received.
+LangChain,langchain_core/callbacks/manager.py,AsyncCallbackManagerForChainRun,get_sync,1008,0,0,0,1,1,0,2,0,0,,,Get the equivalent sync `RunManager`.
+LangChain,langchain_core/callbacks/manager.py,AsyncCallbackManagerForChainRun,on_chain_end,1026,0,1,1,1,1,1,4,1,1,outputs,shielded,Run when a chain ends running.
+LangChain,langchain_core/callbacks/manager.py,AsyncCallbackManagerForChainRun,on_chain_error,1048,0,1,1,1,1,1,4,1,1,error,shielded,Run when chain errors.
+LangChain,langchain_core/callbacks/manager.py,AsyncCallbackManagerForChainRun,on_agent_action,1073,0,1,1,1,1,1,4,1,1,action,,Run when agent action is received.
+LangChain,langchain_core/callbacks/manager.py,AsyncCallbackManagerForChainRun,on_agent_finish,1093,0,1,1,1,1,1,4,1,1,finish,,Run when agent finish is received.
+LangChain,langchain_core/callbacks/manager.py,CallbackManagerForToolRun,on_tool_end,1117,0,0,1,1,1,1,4,1,1,output,,Run when the tool ends running.
+LangChain,langchain_core/callbacks/manager.py,CallbackManagerForToolRun,on_tool_error,1142,0,0,1,1,1,1,4,1,1,error,,Run when tool errors.
+LangChain,langchain_core/callbacks/manager.py,AsyncCallbackManagerForToolRun,get_sync,1171,0,0,0,1,1,0,2,0,0,,,Get the equivalent sync `RunManager`.
+LangChain,langchain_core/callbacks/manager.py,AsyncCallbackManagerForToolRun,on_tool_end,1188,0,1,1,1,1,1,4,1,1,output,,Async run when the tool ends running.
+LangChain,langchain_core/callbacks/manager.py,AsyncCallbackManagerForToolRun,on_tool_error,1209,0,1,1,1,1,1,4,1,1,error,,Run when tool errors.
+LangChain,langchain_core/callbacks/manager.py,CallbackManagerForRetrieverRun,on_retriever_end,1238,0,0,1,1,1,0,3,1,1,documents,,Run when retriever ends running.
+LangChain,langchain_core/callbacks/manager.py,CallbackManagerForRetrieverRun,on_retriever_error,1263,0,0,1,1,1,0,3,1,1,error,,Run when retriever errors.
+LangChain,langchain_core/callbacks/manager.py,AsyncCallbackManagerForRetrieverRun,get_sync,1295,0,0,0,1,1,0,2,0,0,,,Get the equivalent sync `RunManager`.
+LangChain,langchain_core/callbacks/manager.py,AsyncCallbackManagerForRetrieverRun,on_retriever_end,1314,0,1,1,1,1,0,3,1,1,documents,shielded,Run when the retriever ends running.
+LangChain,langchain_core/callbacks/manager.py,AsyncCallbackManagerForRetrieverRun,on_retriever_error,1338,0,1,1,1,1,0,3,1,1,error,shielded,Run when retriever errors.
+LangChain,langchain_core/callbacks/manager.py,CallbackManager,on_llm_start,1367,0,0,1,1,1,1,4,1,1,"serialized,prompts,run_id",,Run when LLM starts running.
+LangChain,langchain_core/callbacks/manager.py,CallbackManager,on_chat_model_start,1418,0,0,1,1,1,0,3,1,1,"serialized,messages,run_id",,Run when chat model starts running.
+LangChain,langchain_core/callbacks/manager.py,CallbackManager,on_chain_start,1472,0,0,1,1,1,1,4,1,1,"serialized,inputs,run_id",,Run when chain starts running.
+LangChain,langchain_core/callbacks/manager.py,CallbackManager,on_tool_start,1518,0,0,1,1,1,1,4,1,1,"serialized,input_str,run_id,parent_run_id,inputs",override,Run when tool starts running.
+LangChain,langchain_core/callbacks/manager.py,CallbackManager,on_retriever_start,1578,0,0,1,1,1,0,3,1,1,"serialized,query,run_id,parent_run_id",override,Run when the retriever starts running.
+LangChain,langchain_core/callbacks/manager.py,CallbackManager,on_custom_event,1625,0,0,1,1,1,0,3,1,1,"name,data,run_id",,Dispatch an adhoc event to the handlers (async version).
+LangChain,langchain_core/callbacks/manager.py,CallbackManager,configure,1670,0,0,0,1,1,0,2,0,0,"inheritable_callbacks,local_callbacks,verbose,inheritable_tags,local_tags,inheritable_metadata,local_metadata,langsmith_",classmethod,Configure the callback manager.
+LangChain,langchain_core/callbacks/manager.py,CallbackManagerForChainGroup,copy,1747,0,0,0,1,1,0,2,0,0,,override,
+LangChain,langchain_core/callbacks/manager.py,CallbackManagerForChainGroup,merge,1759,0,0,0,1,1,0,2,0,0,other,,Merge the group callback manager with another callback manager.
+LangChain,langchain_core/callbacks/manager.py,CallbackManagerForChainGroup,on_chain_end,1819,0,0,1,1,1,1,4,1,1,outputs,,Run when traced chain group ends.
+LangChain,langchain_core/callbacks/manager.py,CallbackManagerForChainGroup,on_chain_error,1830,0,0,1,1,1,1,4,1,1,error,,Run when chain errors.
+LangChain,langchain_core/callbacks/manager.py,AsyncCallbackManager,on_llm_start,1854,0,1,1,1,1,1,4,1,1,"serialized,prompts,run_id",,Run when LLM starts running.
+LangChain,langchain_core/callbacks/manager.py,AsyncCallbackManager,on_chat_model_start,1942,0,1,1,1,1,0,3,1,1,"serialized,messages,run_id",,Async run when LLM starts running.
+LangChain,langchain_core/callbacks/manager.py,AsyncCallbackManager,on_chain_start,2013,0,1,1,1,1,1,4,1,1,"serialized,inputs,run_id",,Async run when chain starts running.
+LangChain,langchain_core/callbacks/manager.py,AsyncCallbackManager,on_tool_start,2059,0,1,1,1,1,1,4,1,1,"serialized,input_str,run_id,parent_run_id",override,Run when the tool starts running.
+LangChain,langchain_core/callbacks/manager.py,AsyncCallbackManager,on_custom_event,2106,0,1,1,1,1,0,3,1,1,"name,data,run_id",,Dispatch an adhoc event to the handlers (async version).
+LangChain,langchain_core/callbacks/manager.py,AsyncCallbackManager,on_retriever_start,2151,0,1,1,1,1,0,3,1,1,"serialized,query,run_id,parent_run_id",override,Run when the retriever starts running.
+LangChain,langchain_core/callbacks/manager.py,AsyncCallbackManager,configure,2199,0,0,0,1,1,0,2,0,0,"inheritable_callbacks,local_callbacks,verbose,inheritable_tags,local_tags,inheritable_metadata,local_metadata,langsmith_",classmethod,Configure the async callback manager.
+LangChain,langchain_core/callbacks/manager.py,AsyncCallbackManagerForChainGroup,copy,2274,0,0,0,1,1,0,2,0,0,,,Return a copy the async callback manager.
+LangChain,langchain_core/callbacks/manager.py,AsyncCallbackManagerForChainGroup,merge,2287,0,0,0,1,1,0,2,0,0,other,,Merge the group callback manager with another callback manager.
+LangChain,langchain_core/callbacks/manager.py,AsyncCallbackManagerForChainGroup,on_chain_end,2349,0,1,1,1,1,1,4,1,1,outputs,,Run when traced chain group ends.
+LangChain,langchain_core/callbacks/manager.py,AsyncCallbackManagerForChainGroup,on_chain_error,2359,0,1,1,1,1,1,4,1,1,error,,Run when chain errors.
+LangChain,langchain_core/callbacks/manager.py,,adispatch_custom_event,2591,0,1,1,1,1,0,3,1,0,"name,data,config",,Dispatch an adhoc event to the handlers.
+LangChain,langchain_core/callbacks/manager.py,,dispatch_custom_event,2710,0,0,1,0,1,0,2,1,0,"name,data,config",,Dispatch an adhoc event.
+LangChain,langchain_core/callbacks/base.py,RetrieverManagerMixin,on_retriever_error,27,0,0,1,0,1,0,2,1,1,"error,run_id,parent_run_id",,Run when `Retriever` errors.
+LangChain,langchain_core/callbacks/base.py,RetrieverManagerMixin,on_retriever_end,44,0,0,1,0,1,0,2,1,1,"documents,run_id,parent_run_id",,Run when `Retriever` ends running.
+LangChain,langchain_core/callbacks/base.py,LLMManagerMixin,on_llm_new_token,65,0,0,1,0,1,0,2,1,1,"token,chunk,run_id,parent_run_id,tags",,Run on new output token.
+LangChain,langchain_core/callbacks/base.py,LLMManagerMixin,on_llm_end,90,0,0,1,0,1,0,2,1,1,"response,run_id,parent_run_id,tags",,Run when LLM ends running.
+LangChain,langchain_core/callbacks/base.py,LLMManagerMixin,on_llm_error,109,0,0,1,0,1,0,2,1,1,"error,run_id,parent_run_id,tags",,Run when LLM errors.
+LangChain,langchain_core/callbacks/base.py,LLMManagerMixin,on_stream_event,128,0,0,1,0,1,0,2,1,1,"event,run_id,parent_run_id,tags",,"Run on each protocol event from `stream_events(version=""v3"")`."
+LangChain,langchain_core/callbacks/base.py,ChainManagerMixin,on_chain_end,172,0,0,1,0,1,1,3,1,1,"outputs,run_id,parent_run_id",,Run when chain ends running.
+LangChain,langchain_core/callbacks/base.py,ChainManagerMixin,on_chain_error,189,0,0,1,0,1,1,3,1,1,"error,run_id,parent_run_id",,Run when chain errors.
+LangChain,langchain_core/callbacks/base.py,ChainManagerMixin,on_agent_action,206,0,0,1,0,1,1,3,1,1,"action,run_id,parent_run_id",,Run on agent action.
+LangChain,langchain_core/callbacks/base.py,ChainManagerMixin,on_agent_finish,223,0,0,1,0,1,1,3,1,1,"finish,run_id,parent_run_id",,Run on the agent end.
+LangChain,langchain_core/callbacks/base.py,ToolManagerMixin,on_tool_end,244,0,0,1,0,1,1,3,1,1,"output,run_id,parent_run_id",,Run when the tool ends running.
+LangChain,langchain_core/callbacks/base.py,ToolManagerMixin,on_tool_error,261,0,0,1,0,1,1,3,1,1,"error,run_id,parent_run_id",,Run when tool errors.
+LangChain,langchain_core/callbacks/base.py,CallbackManagerMixin,on_llm_start,282,0,0,1,1,1,1,4,1,1,"serialized,prompts,run_id,parent_run_id,tags,metadata",,Run when LLM starts running.
+LangChain,langchain_core/callbacks/base.py,CallbackManagerMixin,on_chat_model_start,311,0,0,1,1,1,0,3,1,1,"serialized,messages,run_id,parent_run_id,tags,metadata",,Run when a chat model starts running.
+LangChain,langchain_core/callbacks/base.py,CallbackManagerMixin,on_retriever_start,363,0,0,1,1,1,0,3,1,1,"serialized,query,run_id,parent_run_id,tags,metadata",,Run when the `Retriever` starts running.
+LangChain,langchain_core/callbacks/base.py,CallbackManagerMixin,on_chain_start,386,0,0,1,1,1,1,4,1,1,"serialized,inputs,run_id,parent_run_id,tags,metadata",,Run when a chain starts running.
+LangChain,langchain_core/callbacks/base.py,CallbackManagerMixin,on_tool_start,409,0,0,1,1,1,1,4,1,1,"serialized,input_str,run_id,parent_run_id,tags,metadata,inputs",,Run when the tool starts running.
+LangChain,langchain_core/callbacks/base.py,RunManagerMixin,on_text,438,0,0,1,0,1,0,2,1,1,"text,run_id,parent_run_id",,Run on an arbitrary text.
+LangChain,langchain_core/callbacks/base.py,RunManagerMixin,on_retry,455,0,0,1,0,1,0,2,1,1,"retry_state,run_id,parent_run_id",,Run on a retry event.
+LangChain,langchain_core/callbacks/base.py,RunManagerMixin,on_custom_event,472,0,0,1,1,1,0,3,1,1,"name,data,run_id,tags,metadata",,Override to define a handler for a custom event.
+LangChain,langchain_core/callbacks/base.py,AsyncCallbackHandler,on_llm_start,551,0,1,1,1,1,1,4,1,1,"serialized,prompts,run_id,parent_run_id,tags,metadata",,Run when the model starts running.
+LangChain,langchain_core/callbacks/base.py,AsyncCallbackHandler,on_chat_model_start,580,0,1,1,1,1,0,3,1,1,"serialized,messages,run_id,parent_run_id,tags,metadata",,Run when a chat model starts running.
+LangChain,langchain_core/callbacks/base.py,AsyncCallbackHandler,on_llm_new_token,632,0,1,1,1,1,0,3,1,1,"token,chunk,run_id,parent_run_id,tags",,Run on new output token. Only available when streaming is enabled.
+LangChain,langchain_core/callbacks/base.py,AsyncCallbackHandler,on_llm_end,655,0,1,1,1,1,0,3,1,1,"response,run_id,parent_run_id,tags",,Run when the model ends running.
+LangChain,langchain_core/callbacks/base.py,AsyncCallbackHandler,on_llm_error,674,0,1,1,1,1,0,3,1,1,"error,run_id,parent_run_id,tags",,Run when LLM errors.
+LangChain,langchain_core/callbacks/base.py,AsyncCallbackHandler,on_stream_event,696,0,1,1,1,1,0,3,1,1,"event,run_id,parent_run_id,tags",,"Run on each protocol event produced by `astream_events(version=""v3"")`."
+LangChain,langchain_core/callbacks/base.py,AsyncCallbackHandler,on_chain_start,721,0,1,1,1,1,1,4,1,1,"serialized,inputs,run_id,parent_run_id,tags,metadata",,Run when a chain starts running.
+LangChain,langchain_core/callbacks/base.py,AsyncCallbackHandler,on_chain_end,744,0,1,1,1,1,1,4,1,1,"outputs,run_id,parent_run_id,tags",,Run when a chain ends running.
+LangChain,langchain_core/callbacks/base.py,AsyncCallbackHandler,on_chain_error,763,0,1,1,1,1,1,4,1,1,"error,run_id,parent_run_id,tags",,Run when chain errors.
+LangChain,langchain_core/callbacks/base.py,AsyncCallbackHandler,on_tool_start,782,0,1,1,1,1,1,4,1,1,"serialized,input_str,run_id,parent_run_id,tags,metadata,inputs",,Run when the tool starts running.
+LangChain,langchain_core/callbacks/base.py,AsyncCallbackHandler,on_tool_end,807,0,1,1,1,1,1,4,1,1,"output,run_id,parent_run_id,tags",,Run when the tool ends running.
+LangChain,langchain_core/callbacks/base.py,AsyncCallbackHandler,on_tool_error,826,0,1,1,1,1,1,4,1,1,"error,run_id,parent_run_id,tags",,Run when tool errors.
+LangChain,langchain_core/callbacks/base.py,AsyncCallbackHandler,on_text,845,0,1,1,1,1,0,3,1,1,"text,run_id,parent_run_id,tags",,Run on an arbitrary text.
+LangChain,langchain_core/callbacks/base.py,AsyncCallbackHandler,on_retry,864,0,1,1,1,1,0,3,1,1,"retry_state,run_id,parent_run_id",,Run on a retry event.
+LangChain,langchain_core/callbacks/base.py,AsyncCallbackHandler,on_agent_action,881,0,1,1,1,1,1,4,1,1,"action,run_id,parent_run_id,tags",,Run on agent action.
+LangChain,langchain_core/callbacks/base.py,AsyncCallbackHandler,on_agent_finish,900,0,1,1,1,1,1,4,1,1,"finish,run_id,parent_run_id,tags",,Run on the agent end.
+LangChain,langchain_core/callbacks/base.py,AsyncCallbackHandler,on_retriever_start,919,0,1,1,1,1,0,3,1,1,"serialized,query,run_id,parent_run_id,tags,metadata",,Run on the retriever start.
+LangChain,langchain_core/callbacks/base.py,AsyncCallbackHandler,on_retriever_end,942,0,1,1,1,1,0,3,1,1,"documents,run_id,parent_run_id,tags",,Run on the retriever end.
+LangChain,langchain_core/callbacks/base.py,AsyncCallbackHandler,on_retriever_error,961,0,1,1,1,1,0,3,1,1,"error,run_id,parent_run_id,tags",,Run on retriever error.
+LangChain,langchain_core/callbacks/base.py,AsyncCallbackHandler,on_custom_event,980,0,1,1,1,1,0,3,1,1,"name,data,run_id,tags,metadata",,Override to define a handler for custom events.
+LangChain,langchain_core/callbacks/base.py,BaseCallbackManager,copy,1039,0,0,0,1,1,0,2,0,0,,,Return a copy of the callback manager.
+LangChain,langchain_core/callbacks/base.py,BaseCallbackManager,merge,1051,0,0,0,1,1,0,2,0,0,other,,Merge the callback manager with another callback manager.
+LangChain,langchain_core/callbacks/base.py,BaseCallbackManager,add_handler,1111,0,0,0,1,1,0,2,0,0,"handler,inherit",,Add a handler to the callback manager.
+LangChain,langchain_core/callbacks/base.py,BaseCallbackManager,remove_handler,1127,0,0,0,1,1,0,2,0,0,handler,,Remove a handler from the callback manager.
+LangChain,langchain_core/callbacks/base.py,BaseCallbackManager,set_handlers,1138,0,0,0,1,1,0,2,0,0,"handlers,inherit",,Set handlers as the only handlers on the callback manager.
+LangChain,langchain_core/callbacks/base.py,BaseCallbackManager,set_handler,1154,0,0,0,1,1,0,2,0,0,"handler,inherit",,Set handler as the only handler on the callback manager.
+LangChain,langchain_core/callbacks/base.py,BaseCallbackManager,add_tags,1167,0,0,0,1,1,0,2,0,0,"tags,inherit",,Add tags to the callback manager.
+LangChain,langchain_core/callbacks/base.py,BaseCallbackManager,remove_tags,1185,0,0,0,1,1,0,2,0,0,tags,,Remove tags from the callback manager.
+LangChain,langchain_core/callbacks/base.py,BaseCallbackManager,add_metadata,1197,0,0,0,1,1,0,2,0,0,"metadata,inherit",,Add metadata to the callback manager.
+LangChain,langchain_core/callbacks/base.py,BaseCallbackManager,remove_metadata,1218,0,0,0,1,1,0,2,0,0,keys,,Remove metadata from the callback manager.
+LangChain,langchain_core/_security/_ssrf_protection.py,,validate_safe_url,41,0,0,0,0,0,0,0,0,0,"url,allow_private,allow_http",,Validate a URL for SSRF protection.
+LangChain,langchain_core/_security/_ssrf_protection.py,,is_safe_url,110,0,0,0,0,0,0,0,0,0,"url,allow_private,allow_http",,Non-throwing version of `validate_safe_url`.
+LangChain,langchain_core/_security/_transport.py,SSRFSafeTransport,handle_async_request,58,0,1,0,0,0,0,0,0,0,request,,
+LangChain,langchain_core/_security/_transport.py,SSRFSafeTransport,aclose,121,0,1,0,0,0,0,0,0,0,,,
+LangChain,langchain_core/_security/_transport.py,SSRFSafeSyncTransport,handle_request,144,0,0,0,0,0,0,0,0,0,request,,
+LangChain,langchain_core/_security/_transport.py,SSRFSafeSyncTransport,close,193,0,0,0,0,0,0,0,0,0,,,
+LangChain,langchain_core/_security/_transport.py,,ssrf_safe_client,202,0,0,0,0,0,0,0,0,0,policy,,Create an `httpx.Client` with SSRF protection.
+LangChain,langchain_core/_security/_transport.py,,ssrf_safe_async_client,226,0,0,0,0,0,0,0,0,0,policy,,Create an `httpx.AsyncClient` with SSRF protection.
+LangChain,langchain_core/_security/_policy.py,,validate_resolved_ip,198,0,0,0,0,0,0,0,0,0,"ip_str,policy",,Validate a resolved IP address against the SSRF policy.
+LangChain,langchain_core/_security/_policy.py,,validate_hostname,220,0,0,0,0,0,0,0,0,0,"hostname,policy",,Validate a hostname against the SSRF policy.
+LangChain,langchain_core/_security/_policy.py,,validate_url,250,0,1,0,0,0,0,0,0,0,"url,policy",,"Validate a URL against the SSRF policy, including DNS resolution."
+LangChain,langchain_core/_security/_policy.py,,validate_url_sync,283,0,0,0,0,0,0,0,0,0,"url,policy",,Synchronous URL validation (no DNS resolution).
+LangChain,langchain_core/_api/beta_decorator.py,,beta,38,0,0,0,0,0,0,0,0,0,"message,name,obj_type,addendum",,"Decorator to mark a function, a class, or a property as beta."
+LangChain,langchain_core/_api/beta_decorator.py,,suppress_langchain_beta_warning,231,0,0,0,0,0,1,1,0,0,,contextlib.contextmanager,Suppress LangChain beta warnings within the current context.
+LangChain,langchain_core/_api/beta_decorator.py,,warn_beta,254,0,0,0,0,0,0,0,0,0,"message,name,obj_type,addendum",,Display a standardized beta annotation.
+LangChain,langchain_core/_api/beta_decorator.py,,surface_langchain_beta_warnings,292,0,0,0,0,0,1,1,0,0,,,Unmute LangChain beta warnings.
+LangChain,langchain_core/_api/internal.py,,is_caller_internal,5,0,0,0,0,0,0,0,0,0,depth,,Return whether the caller at `depth` of this function is internal.
+LangChain,langchain_core/_api/deprecation.py,,deprecated,119,0,0,0,0,0,0,0,0,0,"since,message,name,alternative,alternative_import,pending,obj_type,addendum,removal,package",,"Decorator to mark a function, a class, or a property as deprecated."
+LangChain,langchain_core/_api/deprecation.py,,suppress_langchain_deprecation_warning,467,0,0,0,0,0,1,1,0,0,,contextlib.contextmanager,Suppress LangChain deprecation warnings within the current context.
+LangChain,langchain_core/_api/deprecation.py,,warn_deprecated,491,0,0,0,0,0,0,0,0,0,"since,message,name,alternative,alternative_import,pending,obj_type,addendum,removal,package,stacklevel",,Display a standardized deprecation.
+LangChain,langchain_core/_api/deprecation.py,,surface_langchain_deprecation_warnings,589,0,0,0,0,0,1,1,0,0,,,Unmute LangChain deprecation warnings.
+LangChain,langchain_core/_api/deprecation.py,,rename_parameter,606,0,0,0,0,0,0,0,0,0,"since,removal,old,new",,Decorator indicating that parameter *old* of *func* is renamed to *new*.
+LangChain,langchain_core/_api/deprecation.py,,wrapper,637,1,0,0,0,0,0,0,0,0,,functools.wraps,
+LangChain,langchain_core/_api/path.py,,get_relative_path,11,0,0,0,0,0,0,0,0,0,"file,relative_to",,Get the path of the file as a relative path to the package directory.
+LangChain,langchain_core/_api/path.py,,as_import_path,26,0,0,0,0,0,1,1,0,0,"file,suffix,relative_to",,Path of the file as a LangChain import exclude langchain top namespace.
+LangChain,langchain_core/utils/_gateway.py,,langsmith_gateway,58,0,0,0,0,0,0,0,0,0,"api_key,base_url,headers",contextmanager,Route chat models built in this context through the LangSmith gateway.
+LangChain,langchain_core/utils/iter.py,,tee_peer,35,0,0,0,0,0,0,0,0,0,"iterator,buffer,peers,lock",,An individual iterator of a `.tee`.
+LangChain,langchain_core/utils/iter.py,Tee,close,196,0,0,0,0,0,0,0,0,0,,,Close all child iterators.
+LangChain,langchain_core/utils/iter.py,,batch_iterate,206,0,0,0,0,0,0,0,0,0,"size,iterable",,Utility batching function.
+LangChain,langchain_core/utils/env.py,,env_var_is_set,9,0,0,0,0,0,0,0,0,0,env_var,,Check if an environment variable is set.
+LangChain,langchain_core/utils/env.py,,get_from_dict_or_env,26,0,0,0,0,0,0,0,0,0,"data,key,env_key,default",,Get a value from a dictionary or an environment variable.
+LangChain,langchain_core/utils/env.py,,get_from_env,60,0,0,0,0,0,0,0,0,0,"key,env_key,default",,Get a value from a dictionary or an environment variable.
+LangChain,langchain_core/utils/html.py,,find_all_links,46,0,0,0,0,0,0,0,0,0,"raw_html,pattern",,Extract all links from a raw HTML string.
+LangChain,langchain_core/utils/html.py,,extract_sub_links,62,0,0,0,0,0,0,0,0,0,"raw_html,url,base_url,pattern,prevent_outside,exclude_prefixes,continue_on_failure",,Extract all links from a raw HTML string and convert into absolute paths.
+LangChain,langchain_core/utils/formatting.py,StrictFormatter,vformat,23,0,0,0,0,0,0,0,0,0,"format_string,args,kwargs",,Format a string using only keyword arguments.
+LangChain,langchain_core/utils/formatting.py,StrictFormatter,validate_input_variables,50,0,0,0,0,0,0,0,0,0,"format_string,input_variables",,Validate that input variables match the placeholders in a format string.
+LangChain,langchain_core/utils/pydantic.py,,get_pydantic_major_version,56,0,0,0,0,0,0,0,0,0,,deprecated,DEPRECATED - Get the major version of Pydantic.
+LangChain,langchain_core/utils/pydantic.py,,is_pydantic_v1_subclass,79,0,0,0,0,0,0,0,0,0,,,Check if the given class is Pydantic v1-like.
+LangChain,langchain_core/utils/pydantic.py,,is_pydantic_v2_subclass,88,0,0,0,0,0,0,0,0,0,,,Check if the given class is Pydantic v2-like.
+LangChain,langchain_core/utils/pydantic.py,,is_basemodel_subclass,97,0,0,0,0,0,0,0,0,0,,,Check if the given class is a subclass of Pydantic `BaseModel`.
+LangChain,langchain_core/utils/pydantic.py,,is_basemodel_instance,115,0,0,0,0,0,0,0,0,0,obj,,Check if the given class is an instance of Pydantic `BaseModel`.
+LangChain,langchain_core/utils/pydantic.py,,pre_init,130,0,0,0,0,0,0,0,0,0,func,,Decorator to run a function before model initialization.
+LangChain,langchain_core/utils/pydantic.py,,wrapper,149,1,0,0,0,0,0,0,0,0,values,root_validator;wraps,Decorator to run a function before model initialization.
+LangChain,langchain_core/utils/pydantic.py,_IgnoreUnserializable,handle_invalid_for_json_schema,199,0,0,0,0,0,0,0,0,0,"schema,error_info",override,
+LangChain,langchain_core/utils/pydantic.py,,get_fields,315,0,0,0,0,0,0,0,0,0,model,overload,
+LangChain,langchain_core/utils/pydantic.py,,get_fields,319,0,0,0,0,0,0,0,0,0,model,overload,
+LangChain,langchain_core/utils/pydantic.py,,get_fields,323,0,0,0,0,0,0,0,0,0,model,overload,
+LangChain,langchain_core/utils/pydantic.py,,get_fields,327,0,0,0,0,0,0,0,0,0,model,overload,
+LangChain,langchain_core/utils/pydantic.py,,get_fields,330,0,0,0,0,0,0,0,0,0,model,,Return the field names of a Pydantic model.
+LangChain,langchain_core/utils/pydantic.py,,model_json_schema,351,0,0,0,0,0,0,0,0,0,model,,Return the JSON schema of a Pydantic model class of either major version.
+LangChain,langchain_core/utils/pydantic.py,,model_validate,372,0,0,0,0,0,0,0,0,0,"model,obj",,Validate `obj` against a Pydantic model class of either major version.
+LangChain,langchain_core/utils/pydantic.py,,create_model,482,0,0,0,0,0,0,0,0,0,"model_name,module_name",,Create a Pydantic model with the given field definitions.
+LangChain,langchain_core/utils/pydantic.py,,create_model_v2,555,0,0,0,0,0,0,0,0,0,"model_name,module_name,field_definitions,root",,Create a Pydantic model with the given field definitions.
+LangChain,langchain_core/utils/_merge.py,,merge_dicts,6,0,0,0,0,0,0,0,0,0,left,,Merge dictionaries.
+LangChain,langchain_core/utils/_merge.py,,merge_lists,98,0,0,0,0,0,0,0,0,0,left,,"Add many lists, handling `None`."
+LangChain,langchain_core/utils/_merge.py,,merge_obj,180,0,0,0,0,0,0,0,0,0,"left,right",,Merge two objects.
+LangChain,langchain_core/utils/interactive_env.py,,is_interactive_env,6,0,0,0,0,0,0,0,0,0,,,Determine if running within IPython or Jupyter.
+LangChain,langchain_core/utils/function_calling.py,,convert_to_openai_function,377,0,0,0,0,0,0,0,0,0,"function,strict",,Convert a raw function/class to an OpenAI function.
+LangChain,langchain_core/utils/function_calling.py,,convert_to_openai_tool,515,0,0,0,0,0,1,1,0,0,"tool,strict",,Convert a tool-like object to an OpenAI tool schema.
+LangChain,langchain_core/utils/function_calling.py,,convert_to_json_schema,577,0,0,0,0,0,0,0,0,0,"schema,strict",,Convert a schema representation to a JSON schema.
+LangChain,langchain_core/utils/function_calling.py,,tool_example_to_messages,621,0,0,0,0,0,1,1,0,0,"input,tool_calls,tool_outputs,ai_response",beta,Convert an example into a list of messages that can be fed into an LLM.
+LangChain,langchain_core/utils/json_schema.py,,dereference_refs,188,0,0,0,0,0,0,0,0,0,"schema_obj,full_schema,skip_keys",,Resolve and inline JSON Schema `$ref` references in a schema object.
+LangChain,langchain_core/utils/utils.py,,xor_args,24,0,0,0,0,0,0,0,0,0,,,Validate specified keyword args are mutually exclusive.
+LangChain,langchain_core/utils/utils.py,,wrapper,36,1,0,0,0,0,0,0,0,0,,functools.wraps,Validate exactly one arg in each group is not None.
+LangChain,langchain_core/utils/utils.py,,raise_for_status_with_text,58,0,0,0,0,0,0,0,0,0,response,,Raise an error with the response text.
+LangChain,langchain_core/utils/utils.py,,mock_now,74,0,0,0,0,0,0,0,0,0,dt_value,contextlib.contextmanager,Context manager for mocking out datetime.now() in unit tests.
+LangChain,langchain_core/utils/utils.py,MockDateTime,now,95,1,0,0,0,0,0,0,0,0,tz,classmethod;override,
+LangChain,langchain_core/utils/utils.py,,guard_import,116,0,0,0,0,0,0,0,0,0,"module_name,pip_name,package",,Dynamically import a module.
+LangChain,langchain_core/utils/utils.py,,check_package_version,146,0,0,0,0,0,0,0,0,0,"package,lt_version,lte_version,gt_version,gte_version",,Check the version of a package.
+LangChain,langchain_core/utils/utils.py,,get_pydantic_field_names,193,0,0,0,0,0,0,0,0,0,pydantic_cls,,"Get field names, including aliases, for a pydantic class."
+LangChain,langchain_core/utils/utils.py,,build_extra_kwargs,262,0,0,0,0,0,0,0,0,0,"extra_kwargs,values,all_required_field_names",,Build extra kwargs from values and extra_kwargs.
+LangChain,langchain_core/utils/utils.py,,convert_to_secret_str,313,0,0,0,0,0,0,0,0,0,value,,Convert a string to a `SecretStr` if needed.
+LangChain,langchain_core/utils/utils.py,,from_env,335,0,0,0,0,0,0,0,0,0,key,overload,
+LangChain,langchain_core/utils/utils.py,,from_env,339,0,0,0,0,0,0,0,0,0,"key,default",overload,
+LangChain,langchain_core/utils/utils.py,,from_env,343,0,0,0,0,0,0,0,0,0,"key,default",overload,
+LangChain,langchain_core/utils/utils.py,,from_env,347,0,0,0,0,0,0,0,0,0,"key,error_message",overload,
+LangChain,langchain_core/utils/utils.py,,from_env,351,0,0,0,0,0,0,0,0,0,"key,default,error_message",overload,
+LangChain,langchain_core/utils/utils.py,,from_env,357,0,0,0,0,0,0,0,0,0,"key,default,error_message",overload,
+LangChain,langchain_core/utils/utils.py,,from_env,363,0,0,0,0,0,0,0,0,0,"key,default",overload,
+LangChain,langchain_core/utils/utils.py,,from_env,368,0,0,0,0,0,0,0,0,0,"key,default,error_message",,Create a factory method that gets a value from an environment variable.
+LangChain,langchain_core/utils/utils.py,,secret_from_env,425,0,0,0,0,0,0,0,0,0,key,overload,
+LangChain,langchain_core/utils/utils.py,,secret_from_env,429,0,0,0,0,0,0,0,0,0,"key,default",overload,
+LangChain,langchain_core/utils/utils.py,,secret_from_env,433,0,0,0,0,0,0,0,0,0,"key,default",overload,
+LangChain,langchain_core/utils/utils.py,,secret_from_env,439,0,0,0,0,0,0,0,0,0,"key,error_message",overload,
+LangChain,langchain_core/utils/utils.py,,secret_from_env,442,0,0,0,0,0,0,0,0,0,"key,default,error_message",,Secret from env.
+LangChain,langchain_core/utils/utils.py,,ensure_id,509,0,0,0,0,0,0,0,0,0,id_val,,"Ensure the ID is a valid string, generating a new UUID if not provided."
+LangChain,langchain_core/utils/input.py,,get_color_mapping,14,0,0,0,0,0,0,0,0,0,"items,excluded_colors",,Get mapping for items to a support color.
+LangChain,langchain_core/utils/input.py,,get_colored_text,38,0,0,0,0,0,0,0,0,0,"text,color",,Get colored text.
+LangChain,langchain_core/utils/input.py,,get_bolded_text,52,0,0,0,0,0,0,0,0,0,text,,Get bolded text.
+LangChain,langchain_core/utils/input.py,,print_text,64,0,0,0,0,0,0,0,0,0,"text,color,end,file",,Print text with highlighting and no end characters.
+LangChain,langchain_core/utils/mustache.py,,grab_literal,41,0,0,0,0,0,0,0,0,0,"template,l_del",,Parse a literal from the template.
+LangChain,langchain_core/utils/mustache.py,,l_sa_check,66,0,0,0,0,0,0,0,0,0,"template,literal,is_standalone",,Do a preliminary check to see if a tag could be a standalone.
+LangChain,langchain_core/utils/mustache.py,,r_sa_check,92,0,0,0,0,0,0,0,0,0,"template,tag_type,is_standalone",,Do a final check to see if a tag could be a standalone.
+LangChain,langchain_core/utils/mustache.py,,parse_tag,118,0,0,0,0,0,0,0,0,0,"template,l_del,r_del",,Parse a tag from a template.
+LangChain,langchain_core/utils/mustache.py,,tokenize,199,0,0,0,0,0,0,0,0,0,"template,def_ldel,def_rdel",,Tokenize a mustache template.
+LangChain,langchain_core/utils/mustache.py,,render,468,0,0,0,0,0,0,0,0,0,"template,data,partials_dict,padding,def_ldel,def_rdel,scopes,warn,keep",,Render a mustache template.
+LangChain,langchain_core/utils/aiter.py,,py_anext,38,0,0,0,0,0,0,0,0,0,"iterator,default",deprecated,Pure-Python implementation of `anext()` for testing purposes.
+LangChain,langchain_core/utils/aiter.py,,tee_peer,103,0,1,0,0,0,0,0,0,0,"iterator,buffer,peers,lock",,An individual iterator of a `tee`.
+LangChain,langchain_core/utils/aiter.py,Tee,aclose,271,0,1,0,0,0,0,0,0,0,,,Async close all child iterators.
+LangChain,langchain_core/utils/aiter.py,,abatch_iterate,325,0,1,0,0,0,0,0,0,0,"size,iterable",,Utility batching function for async iterables.
+LangChain,langchain_core/utils/json.py,,parse_partial_json,60,0,0,0,0,0,0,0,0,0,"s,strict",,Parse a JSON string that may be missing closing braces.
+LangChain,langchain_core/utils/json.py,,parse_json_markdown,156,0,0,0,0,0,0,0,0,0,"json_string,parser",,Parse a JSON string from a Markdown string.
+LangChain,langchain_core/utils/json.py,,parse_and_check_json_markdown,208,0,0,0,0,0,0,0,0,0,"text,expected_keys",,Parse and check a JSON string from a Markdown string.
+LangChain,langchain_core/utils/uuid.py,,uuid7,26,0,0,0,0,0,0,0,0,0,nanoseconds,,Generate a UUID from a Unix timestamp in nanoseconds and random bits.
+LangChain,langchain_core/utils/strings.py,,stringify_value,7,0,0,0,0,0,0,0,0,0,val,,Stringify a value.
+LangChain,langchain_core/utils/strings.py,,stringify_dict,25,0,0,0,0,0,0,0,0,0,data,,Stringify a dictionary.
+LangChain,langchain_core/utils/strings.py,,comma_list,37,0,0,0,0,0,0,0,0,0,items,,Convert an iterable to a comma-separated string.
+LangChain,langchain_core/utils/strings.py,,sanitize_for_postgres,49,0,0,0,0,0,0,0,0,0,"text,replacement",,Sanitize text by removing NUL bytes that are incompatible with PostgreSQL.
+LangChain,langchain_core/decisions/base.py,BaseDecisionModel,invoke,98,0,0,0,0,0,0,0,0,0,"input,config",override,Classify one request synchronously.
+LangChain,langchain_core/decisions/base.py,BaseDecisionModel,ainvoke,123,0,1,0,0,0,0,0,0,0,"input,config",override,Classify one request asynchronously.
+LangChain,langchain_core/runnables/graph_mermaid.py,,draw_mermaid,86,0,0,0,0,0,0,0,0,0,"nodes,edges,first_node,last_node,with_styles,curve_style,node_styles,wrap_label_n_words,frontmatter_config",,Draws a Mermaid graph using the provided graph data.
+LangChain,langchain_core/runnables/graph_mermaid.py,,draw_mermaid_png,317,0,0,0,0,0,0,0,0,0,"mermaid_syntax,output_file_path,draw_method,background_color,padding,max_retries,retry_delay,base_url,proxies",,Draws a Mermaid graph as PNG using provided syntax.
+LangChain,langchain_core/runnables/config.py,,set_config_context,224,0,0,0,0,0,0,0,0,0,config,contextmanager,Set the child Runnable config + tracing context.
+LangChain,langchain_core/runnables/config.py,,ensure_config,255,0,0,0,0,0,0,0,0,0,config,,Ensure that a config is a dict with all keys present.
+LangChain,langchain_core/runnables/config.py,,get_config_list,311,0,0,0,0,0,0,0,0,0,"config,length",,Get a list of configs from a single config or a list of configs.
+LangChain,langchain_core/runnables/config.py,,patch_config,357,0,0,0,0,0,0,0,0,0,"config,callbacks,recursion_limit,max_concurrency,run_name,configurable",,Patch a config with new values.
+LangChain,langchain_core/runnables/config.py,,merge_configs,431,0,0,0,0,0,0,0,0,0,,,Merge multiple configs into one.
+LangChain,langchain_core/runnables/config.py,,call_func_with_variable_args,497,0,0,0,0,0,0,0,0,0,"func,input,config,run_manager",,Call function that may optionally accept a run_manager and/or config.
+LangChain,langchain_core/runnables/config.py,,acall_func_with_variable_args,529,0,0,0,0,0,0,0,0,0,"func,input,config,run_manager",,Async call function that may optionally accept a run_manager and/or config.
+LangChain,langchain_core/runnables/config.py,,get_callback_manager_for_config,563,0,0,0,1,1,0,2,0,0,config,,Get a callback manager for a config.
+LangChain,langchain_core/runnables/config.py,,get_async_callback_manager_for_config,582,0,0,0,1,1,0,2,0,0,config,,Get an async callback manager for a config.
+LangChain,langchain_core/runnables/config.py,ContextThreadPoolExecutor,submit,610,0,0,0,0,0,0,0,0,0,func,,Submit a function to the executor.
+LangChain,langchain_core/runnables/config.py,ContextThreadPoolExecutor,map,630,0,0,0,0,0,0,0,0,0,fn,,Map a function to multiple iterables.
+LangChain,langchain_core/runnables/config.py,,get_executor_for_config,660,0,0,0,0,0,0,0,0,0,config,contextmanager,Get an executor for a config.
+LangChain,langchain_core/runnables/config.py,,run_in_executor,678,0,1,1,0,0,0,1,0,0,"executor_or_config,func",,Run a function in an executor.
+LangChain,langchain_core/runnables/configurable.py,DynamicRunnable,is_lc_serializable,69,0,0,0,0,0,0,0,0,0,,classmethod;override,Return `True` as this class is serializable.
+LangChain,langchain_core/runnables/configurable.py,DynamicRunnable,get_lc_namespace,75,0,0,0,0,0,1,1,0,0,,classmethod;override,Get the namespace of the LangChain object.
+LangChain,langchain_core/runnables/configurable.py,DynamicRunnable,get_input_schema,94,0,0,0,0,0,0,0,0,0,config,override,
+LangChain,langchain_core/runnables/configurable.py,DynamicRunnable,get_output_schema,99,0,0,0,0,0,0,0,0,0,config,override,
+LangChain,langchain_core/runnables/configurable.py,DynamicRunnable,get_graph,104,0,0,0,0,0,0,0,0,0,config,override,
+LangChain,langchain_core/runnables/configurable.py,DynamicRunnable,with_config,109,0,0,0,0,0,0,0,0,0,config,override,
+LangChain,langchain_core/runnables/configurable.py,DynamicRunnable,prepare,119,0,0,0,0,0,0,0,0,0,config,,Prepare the `Runnable` for invocation.
+LangChain,langchain_core/runnables/configurable.py,DynamicRunnable,invoke,141,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/configurable.py,DynamicRunnable,ainvoke,148,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/configurable.py,DynamicRunnable,batch,155,0,0,0,0,0,0,0,0,0,"inputs,config,return_exceptions",override,
+LangChain,langchain_core/runnables/configurable.py,DynamicRunnable,abatch,198,0,1,0,0,0,0,0,0,0,"inputs,config,return_exceptions",override,
+LangChain,langchain_core/runnables/configurable.py,DynamicRunnable,stream,237,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/configurable.py,DynamicRunnable,astream,247,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/configurable.py,DynamicRunnable,transform,258,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/configurable.py,DynamicRunnable,atransform,268,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/configurable.py,DynamicRunnable,wrapper,284,1,0,0,0,0,0,0,0,0,,wraps,
+LangChain,langchain_core/runnables/configurable.py,RunnableConfigurableFields,configurable_fields,414,0,0,0,0,0,0,0,0,0,,override,
+LangChain,langchain_core/runnables/configurable.py,RunnableConfigurableAlternatives,configurable_fields,600,0,0,0,0,0,0,0,0,0,,override,
+LangChain,langchain_core/runnables/configurable.py,,prefix_config_spec,640,0,0,0,0,0,0,0,0,0,"spec,prefix",,Prefix the id of a `ConfigurableFieldSpec`.
+LangChain,langchain_core/runnables/configurable.py,,make_options_spec,669,0,0,0,0,0,0,0,0,0,"spec,description",,Make options spec.
+LangChain,langchain_core/runnables/graph.py,,is_uuid,52,0,0,0,0,0,0,0,0,0,value,,Check if a string is a valid UUID.
+LangChain,langchain_core/runnables/graph.py,Edge,copy,80,0,0,0,0,0,0,0,0,0,"source,target",,Return a copy of the edge with optional new source and target nodes.
+LangChain,langchain_core/runnables/graph.py,Node,copy,110,0,0,0,0,0,0,0,0,0,"id,name",,Return a copy of the node with optional new id and name.
+LangChain,langchain_core/runnables/graph.py,,node_data_str,183,0,0,0,0,0,0,0,0,0,"id,data",,Convert the data of a node to a string.
+LangChain,langchain_core/runnables/graph.py,,node_data_json,202,0,0,0,0,0,0,0,0,0,"node,with_schemas",,Convert the data of a node to a JSON-serializable format.
+LangChain,langchain_core/runnables/graph.py,Graph,to_json,269,0,0,0,0,0,0,0,0,0,with_schemas,,Convert the graph to a JSON-serializable format.
+LangChain,langchain_core/runnables/graph.py,Graph,next_id,310,0,0,0,0,0,0,0,0,0,,,Return a new unique node identifier.
+LangChain,langchain_core/runnables/graph.py,Graph,add_node,317,0,0,0,0,0,0,0,0,0,"data,id,metadata",,Add a node to the graph and return it.
+LangChain,langchain_core/runnables/graph.py,Graph,remove_node,345,0,0,0,0,0,0,0,0,0,node,,Remove a node from the graph and all edges connected to it.
+LangChain,langchain_core/runnables/graph.py,Graph,add_edge,356,0,0,0,0,0,0,0,0,0,"source,target,data,conditional",,Add an edge to the graph and return it.
+LangChain,langchain_core/runnables/graph.py,Graph,extend,389,0,0,0,0,0,0,0,0,0,"graph,prefix",,Add all nodes and edges from another graph.
+LangChain,langchain_core/runnables/graph.py,Graph,reid,427,0,0,0,0,0,0,0,0,0,,,Return a new graph with all nodes re-identified.
+LangChain,langchain_core/runnables/graph.py,Graph,first_node,462,0,0,0,0,0,0,0,0,0,,,Find the single node that is not a target of any edge.
+LangChain,langchain_core/runnables/graph.py,Graph,last_node,474,0,0,0,0,0,0,0,0,0,,,Find the single node that is not a source of any edge.
+LangChain,langchain_core/runnables/graph.py,Graph,trim_first_node,486,0,0,0,0,0,0,0,0,0,,,Remove the first node if it exists and has a single outgoing edge.
+LangChain,langchain_core/runnables/graph.py,Graph,trim_last_node,499,0,0,0,0,0,0,0,0,0,,,Remove the last node if it exists and has a single incoming edge.
+LangChain,langchain_core/runnables/graph.py,Graph,draw_ascii,512,0,0,0,0,0,0,0,0,0,,,Draw the graph as an ASCII art string.
+LangChain,langchain_core/runnables/graph.py,Graph,print_ascii,526,0,0,0,0,0,0,0,0,0,,,Print the graph as an ASCII art string.
+LangChain,langchain_core/runnables/graph.py,Graph,draw_png,531,0,0,0,0,0,0,0,0,0,"output_file_path,fontname,labels",overload,
+LangChain,langchain_core/runnables/graph.py,Graph,draw_png,539,0,0,0,0,0,0,0,0,0,"output_file_path,fontname,labels",overload,
+LangChain,langchain_core/runnables/graph.py,Graph,draw_png,546,0,0,0,0,0,0,0,0,0,"output_file_path,fontname,labels",,Draw the graph as a PNG image.
+LangChain,langchain_core/runnables/graph.py,Graph,draw_mermaid,580,0,0,0,0,0,0,0,0,0,"with_styles,curve_style,node_colors,wrap_label_n_words,frontmatter_config",,Draw the graph as a Mermaid syntax string.
+LangChain,langchain_core/runnables/graph.py,Graph,draw_mermaid_png,635,0,0,0,0,0,0,0,0,0,"curve_style,node_colors,wrap_label_n_words,output_file_path,draw_method,background_color,padding,max_retries,retry_delay",,Draw the graph as a PNG image using Mermaid.
+LangChain,langchain_core/runnables/branch.py,RunnableBranch,is_lc_serializable,143,0,0,0,0,0,0,0,0,0,,classmethod,Return `True` as this class is serializable.
+LangChain,langchain_core/runnables/branch.py,RunnableBranch,get_lc_namespace,149,0,0,0,0,0,1,1,0,0,,classmethod;override,Get the namespace of the LangChain object.
+LangChain,langchain_core/runnables/branch.py,RunnableBranch,get_input_schema,158,0,0,0,0,0,0,0,0,0,config,override,
+LangChain,langchain_core/runnables/branch.py,RunnableBranch,invoke,185,0,0,0,0,0,0,0,0,0,"input,config",override,"First evaluates the condition, then delegate to `True` or `False` branch."
+LangChain,langchain_core/runnables/branch.py,RunnableBranch,ainvoke,244,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/branch.py,RunnableBranch,stream,292,0,0,0,0,0,0,0,0,0,"input,config",override,"First evaluates the condition, then delegate to `True` or `False` branch."
+LangChain,langchain_core/runnables/branch.py,RunnableBranch,astream,376,0,1,0,0,0,0,0,0,0,"input,config",override,"First evaluates the condition, then delegate to `True` or `False` branch."
+LangChain,langchain_core/runnables/retry.py,RunnableRetry,invoke,205,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/retry.py,RunnableRetry,ainvoke,229,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/retry.py,RunnableRetry,batch,298,0,0,0,0,0,0,0,0,0,"inputs,config,return_exceptions",override,
+LangChain,langchain_core/runnables/retry.py,RunnableRetry,abatch,373,0,1,0,0,0,0,0,0,0,"inputs,config,return_exceptions",override,
+LangChain,langchain_core/runnables/graph_ascii.py,AsciiCanvas,draw,81,0,0,0,0,0,0,0,0,0,,,Draws ASCII canvas on the screen.
+LangChain,langchain_core/runnables/graph_ascii.py,AsciiCanvas,point,90,0,0,0,0,0,0,0,0,0,"x,y,char",,Create a point on ASCII canvas.
+LangChain,langchain_core/runnables/graph_ascii.py,AsciiCanvas,line,117,0,0,0,0,0,0,0,0,0,"x0,y0,x1,y1,char",,Create a line on ASCII canvas.
+LangChain,langchain_core/runnables/graph_ascii.py,AsciiCanvas,text,149,0,0,0,0,0,0,0,0,0,"x,y,text",,Print a text on ASCII canvas.
+LangChain,langchain_core/runnables/graph_ascii.py,AsciiCanvas,box,160,0,0,0,0,0,0,0,0,0,"x0,y0,width,height",,Create a box on ASCII canvas.
+LangChain,langchain_core/runnables/graph_ascii.py,_EdgeViewer,setpath,197,0,0,0,0,0,0,0,0,0,pts,,
+LangChain,langchain_core/runnables/graph_ascii.py,,draw_ascii,247,0,0,0,0,0,0,0,0,0,"vertices,edges",,Build a DAG and draw it in ASCII.
+LangChain,langchain_core/runnables/fallbacks.py,RunnableWithFallbacks,get_input_schema,122,0,0,0,0,0,0,0,0,0,config,override,
+LangChain,langchain_core/runnables/fallbacks.py,RunnableWithFallbacks,get_output_schema,126,0,0,0,0,0,0,0,0,0,config,override,
+LangChain,langchain_core/runnables/fallbacks.py,RunnableWithFallbacks,is_lc_serializable,140,0,0,0,0,0,0,0,0,0,,classmethod;override,Return `True` as this class is serializable.
+LangChain,langchain_core/runnables/fallbacks.py,RunnableWithFallbacks,get_lc_namespace,146,0,0,0,0,0,1,1,0,0,,classmethod;override,Get the namespace of the LangChain object.
+LangChain,langchain_core/runnables/fallbacks.py,RunnableWithFallbacks,invoke,165,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/fallbacks.py,RunnableWithFallbacks,ainvoke,215,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/fallbacks.py,RunnableWithFallbacks,batch,265,0,0,0,0,0,0,0,0,0,"inputs,config,return_exceptions",override,
+LangChain,langchain_core/runnables/fallbacks.py,RunnableWithFallbacks,abatch,361,0,1,0,0,0,0,0,0,0,"inputs,config,return_exceptions",override,
+LangChain,langchain_core/runnables/fallbacks.py,RunnableWithFallbacks,stream,465,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/fallbacks.py,RunnableWithFallbacks,astream,529,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/fallbacks.py,RunnableWithFallbacks,wrapped,628,1,0,0,0,0,0,0,0,0,,wraps,
+LangChain,langchain_core/runnables/utils.py,,gated_coro,50,0,1,0,0,0,0,0,0,0,"semaphore,coro",,Run a coroutine with a semaphore.
+LangChain,langchain_core/runnables/utils.py,,gather_with_concurrency,66,0,1,0,0,0,0,0,0,0,n,,Gather coroutines with a limit on the number of concurrent coroutines.
+LangChain,langchain_core/runnables/utils.py,,accepts_run_manager,86,0,0,1,0,0,0,1,0,0,callable,,Check if a callable accepts a run_manager argument.
+LangChain,langchain_core/runnables/utils.py,,accepts_config,101,0,0,0,0,0,0,0,0,0,callable,,Check if a callable accepts a config argument.
+LangChain,langchain_core/runnables/utils.py,,accepts_context,116,0,0,0,0,0,0,0,0,0,callable,,Check if a callable accepts a context argument.
+LangChain,langchain_core/runnables/utils.py,,asyncio_accepts_context,131,0,0,0,0,0,0,0,0,0,,,Check if asyncio.create_task accepts a `context` arg.
+LangChain,langchain_core/runnables/utils.py,,coro_with_context,143,0,0,0,0,0,0,0,0,0,"coro,context,create_task",,Await a coroutine with a context.
+LangChain,langchain_core/runnables/utils.py,IsLocalDict,visit_Subscript,176,0,0,0,0,0,0,0,0,0,node,override,Visit a subscript node.
+LangChain,langchain_core/runnables/utils.py,IsLocalDict,visit_Call,193,0,0,0,0,0,0,0,0,0,node,override,Visit a call node.
+LangChain,langchain_core/runnables/utils.py,IsFunctionArgDict,visit_Lambda,220,0,0,0,0,0,0,0,0,0,node,override,Visit a lambda function.
+LangChain,langchain_core/runnables/utils.py,IsFunctionArgDict,visit_FunctionDef,232,0,0,0,0,0,0,0,0,0,node,override,Visit a function definition.
+LangChain,langchain_core/runnables/utils.py,IsFunctionArgDict,visit_AsyncFunctionDef,244,0,0,0,0,0,0,0,0,0,node,override,Visit an async function definition.
+LangChain,langchain_core/runnables/utils.py,NonLocals,visit_Name,265,0,0,0,0,0,0,0,0,0,node,override,Visit a name node.
+LangChain,langchain_core/runnables/utils.py,NonLocals,visit_Attribute,277,0,0,0,0,0,0,0,0,0,node,override,Visit an attribute node.
+LangChain,langchain_core/runnables/utils.py,FunctionNonLocals,visit_FunctionDef,316,0,0,0,0,0,0,0,0,0,node,override,Visit a function definition.
+LangChain,langchain_core/runnables/utils.py,FunctionNonLocals,visit_AsyncFunctionDef,327,0,0,0,0,0,0,0,0,0,node,override,Visit an async function definition.
+LangChain,langchain_core/runnables/utils.py,FunctionNonLocals,visit_Lambda,338,0,0,0,0,0,0,0,0,0,node,override,Visit a lambda function.
+LangChain,langchain_core/runnables/utils.py,GetLambdaSource,visit_Lambda,358,0,0,0,0,0,0,0,0,0,node,override,Visit a lambda function.
+LangChain,langchain_core/runnables/utils.py,,get_function_first_arg_dict_keys,369,0,0,0,0,0,0,0,0,0,func,,Get the keys of the first argument of a function if it is a dict.
+LangChain,langchain_core/runnables/utils.py,,get_lambda_source,388,0,0,0,0,0,0,0,0,0,func,,Get the source code of a lambda function.
+LangChain,langchain_core/runnables/utils.py,,get_function_nonlocals,412,0,0,0,0,0,0,0,0,0,func,lru_cache,Get the nonlocal variables accessed by a function.
+LangChain,langchain_core/runnables/utils.py,,indent_lines_after_first,454,0,0,0,0,0,0,0,0,0,"text,prefix",,Indent all lines of text after the first line.
+LangChain,langchain_core/runnables/utils.py,,add,546,0,0,0,0,0,0,0,0,0,addables,,Add a sequence of addable objects together.
+LangChain,langchain_core/runnables/utils.py,,aadd,561,0,1,0,0,0,0,0,0,0,addables,,Asynchronously add a sequence of addable objects together.
+LangChain,langchain_core/runnables/utils.py,,get_unique_config_specs,681,0,0,0,0,0,0,0,0,0,specs,,Get the unique config specs from a sequence of config specs.
+LangChain,langchain_core/runnables/utils.py,_RootEventFilter,include_event,736,0,0,1,0,0,0,1,0,0,"event,root_type",,Determine whether to include an event.
+LangChain,langchain_core/runnables/utils.py,,is_async_generator,768,0,0,0,0,0,0,0,0,0,func,,Check if a function is an async generator.
+LangChain,langchain_core/runnables/utils.py,,is_async_callable,785,0,0,0,0,0,0,0,0,0,func,,Check if a function is async.
+LangChain,langchain_core/runnables/graph_png.py,PngDrawer,get_node_label,54,0,0,0,0,0,0,0,0,0,label,,Returns the label to use for a node.
+LangChain,langchain_core/runnables/graph_png.py,PngDrawer,get_edge_label,66,0,0,0,0,0,0,0,0,0,label,,Returns the label to use for an edge.
+LangChain,langchain_core/runnables/graph_png.py,PngDrawer,add_node,78,0,0,0,0,0,0,0,0,0,"viz,node",,Adds a node to the graph.
+LangChain,langchain_core/runnables/graph_png.py,PngDrawer,add_edge,94,0,0,0,0,0,0,0,0,0,"viz,source,target,label,conditional",,Adds an edge to the graph.
+LangChain,langchain_core/runnables/graph_png.py,PngDrawer,draw,120,0,0,0,0,0,0,0,0,0,"graph,output_path",,Draw the given state graph into a PNG file.
+LangChain,langchain_core/runnables/graph_png.py,PngDrawer,add_nodes,156,0,0,0,0,0,0,0,0,0,"viz,graph",,Add nodes to the graph.
+LangChain,langchain_core/runnables/graph_png.py,PngDrawer,add_subgraph,166,0,0,0,0,0,0,0,0,0,"viz,nodes,parent_prefix",,Add subgraphs to the graph.
+LangChain,langchain_core/runnables/graph_png.py,PngDrawer,add_edges,192,0,0,0,0,0,0,0,0,0,"viz,graph",,Add edges to the graph.
+LangChain,langchain_core/runnables/graph_png.py,PngDrawer,update_styles,205,0,0,0,0,0,0,0,0,0,"viz,graph",staticmethod,Update the styles of the entrypoint and END nodes.
+LangChain,langchain_core/runnables/router.py,RouterRunnable,is_lc_serializable,92,0,0,0,0,0,0,0,0,0,,classmethod;override,Return `True` as this class is serializable.
+LangChain,langchain_core/runnables/router.py,RouterRunnable,get_lc_namespace,98,0,0,0,0,0,1,1,0,0,,classmethod;override,Get the namespace of the LangChain object.
+LangChain,langchain_core/runnables/router.py,RouterRunnable,invoke,107,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/router.py,RouterRunnable,ainvoke,120,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/router.py,RouterRunnable,batch,136,0,0,0,0,0,0,0,0,0,"inputs,config,return_exceptions",override,
+LangChain,langchain_core/runnables/router.py,RouterRunnable,abatch,173,0,1,0,0,0,0,0,0,0,"inputs,config,return_exceptions",override,
+LangChain,langchain_core/runnables/router.py,RouterRunnable,stream,209,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/router.py,RouterRunnable,astream,225,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/passthrough.py,,identity,50,0,0,0,0,0,0,0,0,0,x,,Identity function.
+LangChain,langchain_core/runnables/passthrough.py,,aidentity,62,0,1,0,0,0,0,0,0,0,x,,Async identity function.
+LangChain,langchain_core/runnables/passthrough.py,RunnablePassthrough,is_lc_serializable,182,0,0,0,0,0,0,0,0,0,,classmethod;override,Return `True` as this class is serializable.
+LangChain,langchain_core/runnables/passthrough.py,RunnablePassthrough,get_lc_namespace,187,0,0,0,0,0,1,1,0,0,,classmethod,Get the namespace of the LangChain object.
+LangChain,langchain_core/runnables/passthrough.py,RunnablePassthrough,assign,207,0,0,0,0,0,0,0,0,0,,classmethod;override,Merge the Dict input with the output produced by the mapping argument.
+LangChain,langchain_core/runnables/passthrough.py,RunnablePassthrough,invoke,226,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/passthrough.py,RunnablePassthrough,ainvoke,236,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/passthrough.py,RunnablePassthrough,transform,253,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/passthrough.py,RunnablePassthrough,atransform,284,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/passthrough.py,RunnablePassthrough,stream,327,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/passthrough.py,RunnablePassthrough,astream,336,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/passthrough.py,RunnableAssign,is_lc_serializable,407,0,0,0,0,0,0,0,0,0,,classmethod;override,Return `True` as this class is serializable.
+LangChain,langchain_core/runnables/passthrough.py,RunnableAssign,get_lc_namespace,413,0,0,0,0,0,1,1,0,0,,classmethod;override,Get the namespace of the LangChain object.
+LangChain,langchain_core/runnables/passthrough.py,RunnableAssign,get_name,422,0,0,0,0,0,0,0,0,0,"suffix,name",override,
+LangChain,langchain_core/runnables/passthrough.py,RunnableAssign,get_input_schema,431,0,0,0,0,0,0,0,0,0,config,override,
+LangChain,langchain_core/runnables/passthrough.py,RunnableAssign,get_output_schema,440,0,0,0,0,0,0,0,0,0,config,override,
+LangChain,langchain_core/runnables/passthrough.py,RunnableAssign,get_graph,472,0,0,0,0,0,0,0,0,0,config,override,
+LangChain,langchain_core/runnables/passthrough.py,RunnableAssign,invoke,505,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/passthrough.py,RunnableAssign,ainvoke,534,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/passthrough.py,RunnableAssign,transform,591,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/passthrough.py,RunnableAssign,atransform,645,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/passthrough.py,RunnableAssign,stream,657,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/passthrough.py,RunnableAssign,astream,666,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/passthrough.py,RunnablePick,is_lc_serializable,728,0,0,0,0,0,0,0,0,0,,classmethod;override,Return `True` as this class is serializable.
+LangChain,langchain_core/runnables/passthrough.py,RunnablePick,get_lc_namespace,734,0,0,0,0,0,1,1,0,0,,classmethod;override,Get the namespace of the LangChain object.
+LangChain,langchain_core/runnables/passthrough.py,RunnablePick,get_name,743,0,0,0,0,0,0,0,0,0,"suffix,name",override,
+LangChain,langchain_core/runnables/passthrough.py,RunnablePick,invoke,765,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/passthrough.py,RunnablePick,ainvoke,780,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/passthrough.py,RunnablePick,transform,798,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/passthrough.py,RunnablePick,atransform,818,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/passthrough.py,RunnablePick,stream,830,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/passthrough.py,RunnablePick,astream,839,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,_ChunkAccumulator,value_for_error,158,0,0,1,0,0,0,1,0,0,,,"Return `value`, or what was merged so far if merging raises."
+LangChain,langchain_core/runnables/base.py,_ChunkAccumulator,add,169,0,0,0,0,0,0,0,0,0,chunk,,
+LangChain,langchain_core/runnables/base.py,Runnable,get_name,334,0,0,0,0,0,0,0,0,0,"suffix,name",,Get the name of the `Runnable`.
+LangChain,langchain_core/runnables/base.py,Runnable,get_input_schema,443,0,0,0,0,0,0,0,0,0,config,,Get a Pydantic model that can be used to validate input to the `Runnable`.
+LangChain,langchain_core/runnables/base.py,Runnable,get_input_jsonschema,484,0,0,0,0,0,0,0,0,0,config,,Get a JSON schema that represents the input to the `Runnable`.
+LangChain,langchain_core/runnables/base.py,Runnable,get_output_schema,522,0,0,0,0,0,0,0,0,0,config,,Get a Pydantic model that can be used to validate output to the `Runnable`.
+LangChain,langchain_core/runnables/base.py,Runnable,get_output_jsonschema,563,0,0,0,0,0,0,0,0,0,config,,Get a JSON schema that represents the output of the `Runnable`.
+LangChain,langchain_core/runnables/base.py,Runnable,config_schema,598,0,0,0,0,0,0,0,0,0,include,,The type of config this `Runnable` accepts specified as a Pydantic model.
+LangChain,langchain_core/runnables/base.py,Runnable,get_config_jsonschema,641,0,0,0,0,0,0,0,0,0,include,,Get a JSON schema that represents the config of the `Runnable`.
+LangChain,langchain_core/runnables/base.py,Runnable,get_graph,657,0,0,0,0,0,0,0,0,0,config,,Return a graph representation of this `Runnable`.
+LangChain,langchain_core/runnables/base.py,Runnable,get_prompts,678,0,0,0,0,0,1,1,0,0,config,,Return a list of prompts used by this `Runnable`.
+LangChain,langchain_core/runnables/base.py,Runnable,pipe,788,0,0,0,0,0,0,0,0,0,name,,Pipe `Runnable` objects.
+LangChain,langchain_core/runnables/base.py,Runnable,pick,837,0,0,0,0,0,0,0,0,0,keys,,Pick keys from the output `dict` of this `Runnable`.
+LangChain,langchain_core/runnables/base.py,Runnable,assign,900,0,0,0,0,0,0,0,0,0,,,Assigns new fields to the `dict` output of this `Runnable`.
+LangChain,langchain_core/runnables/base.py,Runnable,invoke,950,0,0,0,0,0,0,0,0,0,"input,config",abstractmethod,Transform a single input into an output.
+LangChain,langchain_core/runnables/base.py,Runnable,ainvoke,972,0,1,0,0,0,0,0,0,0,"input,config",,Transform a single input into an output.
+LangChain,langchain_core/runnables/base.py,Runnable,batch,995,0,0,0,0,0,0,0,0,0,"inputs,config,return_exceptions",,Default implementation runs invoke in parallel using a thread pool executor.
+LangChain,langchain_core/runnables/base.py,Runnable,batch_as_completed,1046,0,0,0,0,0,0,0,0,0,"inputs,config,return_exceptions",overload,
+LangChain,langchain_core/runnables/base.py,Runnable,batch_as_completed,1056,0,0,0,0,0,0,0,0,0,"inputs,config,return_exceptions",overload,
+LangChain,langchain_core/runnables/base.py,Runnable,batch_as_completed,1065,0,0,0,0,0,0,0,0,0,"inputs,config,return_exceptions",,Run `invoke` in parallel on a list of inputs.
+LangChain,langchain_core/runnables/base.py,Runnable,abatch,1130,0,1,0,0,0,0,0,0,0,"inputs,config,return_exceptions",,Default implementation runs `ainvoke` in parallel using `asyncio.gather`.
+LangChain,langchain_core/runnables/base.py,Runnable,abatch_as_completed,1179,0,0,0,0,0,0,0,0,0,"inputs,config,return_exceptions",overload,
+LangChain,langchain_core/runnables/base.py,Runnable,abatch_as_completed,1189,0,0,0,0,0,0,0,0,0,"inputs,config,return_exceptions",overload,
+LangChain,langchain_core/runnables/base.py,Runnable,abatch_as_completed,1198,0,1,0,0,0,0,0,0,0,"inputs,config,return_exceptions",,Run `ainvoke` in parallel on a list of inputs.
+LangChain,langchain_core/runnables/base.py,Runnable,stream,1258,0,0,0,0,0,0,0,0,0,"input,config",,"Default implementation of `stream`, which calls `invoke`."
+LangChain,langchain_core/runnables/base.py,Runnable,astream,1279,0,1,0,0,0,0,0,0,0,"input,config",,"Default implementation of `astream`, which calls `ainvoke`."
+LangChain,langchain_core/runnables/base.py,Runnable,astream_log,1301,0,0,0,1,0,0,1,0,0,"input,config,diff,with_streamed_output_list,include_names,include_types,include_tags,exclude_names,exclude_types,exclude",overload,
+LangChain,langchain_core/runnables/base.py,Runnable,astream_log,1318,0,0,0,1,0,0,1,0,0,"input,config,diff,with_streamed_output_list,include_names,include_types,include_tags,exclude_names,exclude_types,exclude",overload,
+LangChain,langchain_core/runnables/base.py,Runnable,astream_log,1334,0,1,0,1,0,0,1,0,0,"input,config,diff,with_streamed_output_list,include_names,include_types,include_tags,exclude_names,exclude_types,exclude",,"Stream all output from a `Runnable`, as reported to the callback system."
+LangChain,langchain_core/runnables/base.py,Runnable,astream_events,1407,0,0,1,0,0,0,1,0,0,"input,config,version,include_names,include_types,include_tags,exclude_names,exclude_types,exclude_tags",overload,
+LangChain,langchain_core/runnables/base.py,Runnable,astream_events,1423,0,0,1,0,0,0,1,0,0,"input,config,version",overload,
+LangChain,langchain_core/runnables/base.py,Runnable,astream_events,1432,0,0,1,0,0,0,1,0,0,"input,config,version,include_names,include_types,include_tags,exclude_names,exclude_types,exclude_tags",,Generate a stream of events.
+LangChain,langchain_core/runnables/base.py,Runnable,stream_events,1739,0,0,1,0,0,0,1,0,0,"input,config,version,include_names,include_types,include_tags,exclude_names,exclude_types,exclude_tags",overload,
+LangChain,langchain_core/runnables/base.py,Runnable,stream_events,1755,0,0,1,0,0,0,1,0,0,"input,config,version",overload,
+LangChain,langchain_core/runnables/base.py,Runnable,stream_events,1764,0,0,1,0,0,0,1,0,0,"input,config,version,include_names,include_types,include_tags,exclude_names,exclude_types,exclude_tags",,Generate a stream of events synchronously.
+LangChain,langchain_core/runnables/base.py,Runnable,transform,1830,0,0,0,0,0,0,0,0,0,"input,config",,Transform inputs to outputs.
+LangChain,langchain_core/runnables/base.py,Runnable,atransform,1869,0,1,0,0,0,0,0,0,0,"input,config",,Transform inputs to outputs.
+LangChain,langchain_core/runnables/base.py,Runnable,bind,1909,0,0,0,0,0,0,0,0,0,,,"Bind arguments to a `Runnable`, returning a new `Runnable`."
+LangChain,langchain_core/runnables/base.py,Runnable,with_config,1943,0,0,0,0,0,0,0,0,0,config,,"Bind config to a `Runnable`, returning a new `Runnable`."
+LangChain,langchain_core/runnables/base.py,Runnable,with_listeners,1968,0,0,0,0,1,0,1,0,0,"on_start,on_end,on_error",,"Bind lifecycle listeners to a `Runnable`, returning a new `Runnable`."
+LangChain,langchain_core/runnables/base.py,Runnable,with_alisteners,2040,0,0,0,0,0,0,0,0,0,"on_start,on_end,on_error",,Bind async lifecycle listeners to a `Runnable`.
+LangChain,langchain_core/runnables/base.py,Runnable,with_types,2137,0,0,0,0,0,0,0,0,0,"input_type,output_type",,"Bind input and output types to a `Runnable`, returning a new `Runnable`."
+LangChain,langchain_core/runnables/base.py,Runnable,with_retry,2159,0,0,0,0,0,0,0,0,0,"retry_if_exception_type,wait_exponential_jitter,exponential_jitter_params,stop_after_attempt",,Create a new `Runnable` that retries the original `Runnable` on exceptions.
+LangChain,langchain_core/runnables/base.py,Runnable,map,2226,0,0,0,0,0,0,0,0,0,,,Return a new `Runnable` that maps a list of inputs to a list of outputs.
+LangChain,langchain_core/runnables/base.py,Runnable,with_fallbacks,2249,0,0,0,0,0,0,0,0,0,"fallbacks,exceptions_to_handle,exception_key",,"Add fallbacks to a `Runnable`, returning a new `Runnable`."
+LangChain,langchain_core/runnables/base.py,Runnable,as_tool,2733,0,0,0,0,0,1,1,0,0,"args_schema,name,description,arg_types",beta_decorator.beta,Create a `BaseTool` from a `Runnable`.
+LangChain,langchain_core/runnables/base.py,RunnableSerializable,to_json,2868,0,0,0,0,0,0,0,0,0,,override,Serialize the `Runnable` to JSON.
+LangChain,langchain_core/runnables/base.py,RunnableSerializable,configurable_fields,2880,0,0,0,0,0,0,0,0,0,,,Configure particular `Runnable` fields at runtime.
+LangChain,langchain_core/runnables/base.py,RunnableSerializable,configurable_alternatives,2938,0,0,0,0,0,0,0,0,0,"which,default_key,prefix_keys",,Configure alternatives for `Runnable` objects that can be set at runtime.
+LangChain,langchain_core/runnables/base.py,RunnableSequence,get_lc_namespace,3237,0,0,0,0,0,1,1,0,0,,classmethod;override,Get the namespace of the LangChain object.
+LangChain,langchain_core/runnables/base.py,RunnableSequence,is_lc_serializable,3256,0,0,0,0,0,0,0,0,0,,classmethod;override,Return `True` as this class is serializable.
+LangChain,langchain_core/runnables/base.py,RunnableSequence,get_input_schema,3277,0,0,0,0,0,0,0,0,0,config,override,Get the input schema of the `Runnable`.
+LangChain,langchain_core/runnables/base.py,RunnableSequence,get_output_schema,3290,0,0,0,0,0,0,0,0,0,config,override,Get the output schema of the `Runnable`.
+LangChain,langchain_core/runnables/base.py,RunnableSequence,get_graph,3317,0,0,0,0,0,0,0,0,0,config,override,Get the graph representation of the `Runnable`.
+LangChain,langchain_core/runnables/base.py,RunnableSequence,invoke,3455,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,RunnableSequence,ainvoke,3491,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,RunnableSequence,batch,3531,0,0,0,0,0,0,0,0,0,"inputs,config,return_exceptions",override,
+LangChain,langchain_core/runnables/base.py,RunnableSequence,abatch,3659,0,1,0,0,0,0,0,0,0,"inputs,config,return_exceptions",override,
+LangChain,langchain_core/runnables/base.py,RunnableSequence,transform,3838,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,RunnableSequence,stream,3852,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,RunnableSequence,atransform,3861,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,RunnableSequence,astream,3876,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,RunnableParallel,is_lc_serializable,4003,0,0,0,0,0,0,0,0,0,,classmethod;override,Return `True` as this class is serializable.
+LangChain,langchain_core/runnables/base.py,RunnableParallel,get_lc_namespace,4009,0,0,0,0,0,1,1,0,0,,classmethod;override,Get the namespace of the LangChain object.
+LangChain,langchain_core/runnables/base.py,RunnableParallel,get_name,4022,0,0,0,0,0,0,0,0,0,"suffix,name",override,Get the name of the `Runnable`.
+LangChain,langchain_core/runnables/base.py,RunnableParallel,get_input_schema,4047,0,0,0,0,0,0,0,0,0,config,override,Get the input schema of the `Runnable`.
+LangChain,langchain_core/runnables/base.py,RunnableParallel,get_output_schema,4085,0,0,0,0,0,0,0,0,0,config,override,Get the output schema of the `Runnable`.
+LangChain,langchain_core/runnables/base.py,RunnableParallel,get_graph,4117,0,0,0,0,0,0,0,0,0,config,override,Get the graph representation of the `Runnable`.
+LangChain,langchain_core/runnables/base.py,RunnableParallel,invoke,4164,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,RunnableParallel,ainvoke,4224,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,RunnableParallel,transform,4325,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,RunnableParallel,stream,4336,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,RunnableParallel,atransform,4395,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,RunnableParallel,astream,4407,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,RunnableGenerator,get_input_schema,4573,0,0,0,0,0,0,0,0,0,config,override,
+LangChain,langchain_core/runnables/base.py,RunnableGenerator,get_output_schema,4613,0,0,0,0,0,0,0,0,0,config,override,
+LangChain,langchain_core/runnables/base.py,RunnableGenerator,transform,4656,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,RunnableGenerator,stream,4674,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,RunnableGenerator,invoke,4683,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,RunnableGenerator,atransform,4692,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,RunnableGenerator,astream,4707,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,RunnableGenerator,ainvoke,4719,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,RunnableLambda,get_input_schema,4999,0,0,0,0,0,0,0,0,0,config,override,The Pydantic schema for the input to this `Runnable`.
+LangChain,langchain_core/runnables/base.py,RunnableLambda,get_output_schema,5067,0,0,0,0,0,0,0,0,0,config,override,
+LangChain,langchain_core/runnables/base.py,RunnableLambda,get_graph,5125,0,0,0,0,0,0,0,0,0,config,override,
+LangChain,langchain_core/runnables/base.py,RunnableLambda,f,5263,1,1,0,0,0,0,0,0,0,,wraps,
+LangChain,langchain_core/runnables/base.py,RunnableLambda,invoke,5311,0,0,0,0,0,0,0,0,0,"input,config",override,Invoke this `Runnable` synchronously.
+LangChain,langchain_core/runnables/base.py,RunnableLambda,ainvoke,5342,0,1,0,0,0,0,0,0,0,"input,config",override,Invoke this `Runnable` asynchronously.
+LangChain,langchain_core/runnables/base.py,RunnableLambda,transform,5421,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,RunnableLambda,stream,5442,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,RunnableLambda,f,5491,1,1,0,0,0,0,0,0,0,,wraps,
+LangChain,langchain_core/runnables/base.py,RunnableLambda,atransform,5542,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,RunnableLambda,astream,5557,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,RunnableEachBase,get_input_schema,5594,0,0,0,0,0,0,0,0,0,config,override,
+LangChain,langchain_core/runnables/base.py,RunnableEachBase,get_output_schema,5617,0,0,0,0,0,0,0,0,0,config,override,
+LangChain,langchain_core/runnables/base.py,RunnableEachBase,get_graph,5640,0,0,0,0,0,0,0,0,0,config,override,
+LangChain,langchain_core/runnables/base.py,RunnableEachBase,is_lc_serializable,5645,0,0,0,0,0,0,0,0,0,,classmethod;override,Return `True` as this class is serializable.
+LangChain,langchain_core/runnables/base.py,RunnableEachBase,get_lc_namespace,5651,0,0,0,0,0,1,1,0,0,,classmethod;override,Get the namespace of the LangChain object.
+LangChain,langchain_core/runnables/base.py,RunnableEachBase,invoke,5672,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,RunnableEachBase,ainvoke,5693,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,RunnableEachBase,astream_events,5704,0,0,1,0,0,0,1,0,0,"input,config,version",override,
+LangChain,langchain_core/runnables/base.py,RunnableEach,get_name,5758,0,0,0,0,0,0,0,0,0,"suffix,name",override,
+LangChain,langchain_core/runnables/base.py,RunnableEach,bind,5763,0,0,0,0,0,0,0,0,0,,override,
+LangChain,langchain_core/runnables/base.py,RunnableEach,with_config,5767,0,0,0,0,0,0,0,0,0,config,override,
+LangChain,langchain_core/runnables/base.py,RunnableEach,with_listeners,5773,0,0,0,0,1,0,1,0,0,"on_start,on_end,on_error",override,"Bind lifecycle listeners to a `Runnable`, returning a new `Runnable`."
+LangChain,langchain_core/runnables/base.py,RunnableEach,with_alisteners,5810,0,0,0,0,0,0,0,0,0,"on_start,on_end,on_error",,Bind async lifecycle listeners to a `Runnable`.
+LangChain,langchain_core/runnables/base.py,RunnableBindingBase,get_name,5938,0,0,0,0,0,0,0,0,0,"suffix,name",override,
+LangChain,langchain_core/runnables/base.py,RunnableBindingBase,get_input_schema,5960,0,0,0,0,0,0,0,0,0,config,override,
+LangChain,langchain_core/runnables/base.py,RunnableBindingBase,get_output_schema,5966,0,0,0,0,0,0,0,0,0,config,override,
+LangChain,langchain_core/runnables/base.py,RunnableBindingBase,get_graph,5977,0,0,0,0,0,0,0,0,0,config,override,
+LangChain,langchain_core/runnables/base.py,RunnableBindingBase,is_lc_serializable,5982,0,0,0,0,0,0,0,0,0,,classmethod;override,Return `True` as this class is serializable.
+LangChain,langchain_core/runnables/base.py,RunnableBindingBase,get_lc_namespace,5988,0,0,0,0,0,1,1,0,0,,classmethod;override,Get the namespace of the LangChain object.
+LangChain,langchain_core/runnables/base.py,RunnableBindingBase,invoke,6001,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,RunnableBindingBase,ainvoke,6014,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,RunnableBindingBase,batch,6027,0,0,0,0,0,0,0,0,0,"inputs,config,return_exceptions",override,
+LangChain,langchain_core/runnables/base.py,RunnableBindingBase,abatch,6050,0,1,0,0,0,0,0,0,0,"inputs,config,return_exceptions",override,
+LangChain,langchain_core/runnables/base.py,RunnableBindingBase,batch_as_completed,6073,0,0,0,0,0,0,0,0,0,"inputs,config,return_exceptions",overload,
+LangChain,langchain_core/runnables/base.py,RunnableBindingBase,batch_as_completed,6083,0,0,0,0,0,0,0,0,0,"inputs,config,return_exceptions",overload,
+LangChain,langchain_core/runnables/base.py,RunnableBindingBase,batch_as_completed,6093,0,0,0,0,0,0,0,0,0,"inputs,config,return_exceptions",override,
+LangChain,langchain_core/runnables/base.py,RunnableBindingBase,abatch_as_completed,6125,0,0,0,0,0,0,0,0,0,"inputs,config,return_exceptions",overload,
+LangChain,langchain_core/runnables/base.py,RunnableBindingBase,abatch_as_completed,6135,0,0,0,0,0,0,0,0,0,"inputs,config,return_exceptions",overload,
+LangChain,langchain_core/runnables/base.py,RunnableBindingBase,abatch_as_completed,6145,0,1,0,0,0,0,0,0,0,"inputs,config,return_exceptions",override,
+LangChain,langchain_core/runnables/base.py,RunnableBindingBase,stream,6178,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,RunnableBindingBase,astream,6191,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,RunnableBindingBase,stream_events,6205,0,0,1,0,0,0,1,0,0,"input,config,version",overload,
+LangChain,langchain_core/runnables/base.py,RunnableBindingBase,stream_events,6215,0,0,1,0,0,0,1,0,0,"input,config,version",overload,
+LangChain,langchain_core/runnables/base.py,RunnableBindingBase,stream_events,6224,0,0,1,0,0,0,1,0,0,"input,config,version",,Forward `stream_events` to the bound runnable with bound kwargs merged.
+LangChain,langchain_core/runnables/base.py,RunnableBindingBase,astream_events,6288,0,0,1,0,0,0,1,0,0,"input,config,version",overload,
+LangChain,langchain_core/runnables/base.py,RunnableBindingBase,astream_events,6298,0,0,1,0,0,0,1,0,0,"input,config,version",overload,
+LangChain,langchain_core/runnables/base.py,RunnableBindingBase,astream_events,6308,0,0,1,0,0,0,1,0,0,"input,config",override,Forward `astream_events` to the bound runnable with bound kwargs merged.
+LangChain,langchain_core/runnables/base.py,RunnableBindingBase,transform,6344,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,RunnableBindingBase,atransform,6357,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/runnables/base.py,RunnableBinding,bind,6424,0,0,0,0,0,0,0,0,0,,override,"Bind additional kwargs to a `Runnable`, returning a new `Runnable`."
+LangChain,langchain_core/runnables/base.py,RunnableBinding,with_config,6445,0,0,0,0,0,0,0,0,0,config,override,
+LangChain,langchain_core/runnables/base.py,RunnableBinding,with_listeners,6461,0,0,0,0,1,0,1,0,0,"on_start,on_end,on_error",override,"Bind lifecycle listeners to a `Runnable`, returning a new `Runnable`."
+LangChain,langchain_core/runnables/base.py,RunnableBinding,with_types,6514,0,0,0,0,0,0,0,0,0,"input_type,output_type",override,
+LangChain,langchain_core/runnables/base.py,RunnableBinding,with_retry,6533,0,0,0,0,0,0,0,0,0,,override,
+LangChain,langchain_core/runnables/base.py,RunnableBinding,wrapper,6551,1,0,0,0,0,0,0,0,0,,wraps,
+LangChain,langchain_core/runnables/base.py,RunnableBinding,wrapper,6563,1,0,0,0,0,0,0,0,0,,wraps,
+LangChain,langchain_core/runnables/base.py,,coerce_to_runnable,6616,0,0,0,0,0,0,0,0,0,thing,overload,
+LangChain,langchain_core/runnables/base.py,,coerce_to_runnable,6630,0,0,0,0,0,0,0,0,0,thing,overload,
+LangChain,langchain_core/runnables/base.py,,coerce_to_runnable,6633,0,0,0,0,0,0,0,0,0,thing,,Coerce a `Runnable`-like object into a `Runnable`.
+LangChain,langchain_core/runnables/base.py,,chain,6661,0,0,0,0,0,1,1,0,0,func,overload,
+LangChain,langchain_core/runnables/base.py,,chain,6667,0,0,0,0,0,1,1,0,0,func,overload,
+LangChain,langchain_core/runnables/base.py,,chain,6673,0,0,0,0,0,1,1,0,0,func,overload,
+LangChain,langchain_core/runnables/base.py,,chain,6679,0,0,0,0,0,1,1,0,0,func,overload,
+LangChain,langchain_core/runnables/base.py,,chain,6684,0,0,0,0,0,1,1,0,0,func,,Decorate a function to make it a `Runnable`.
+LangChain,langchain_core/runnables/history.py,RunnableWithMessageHistory,get_input_schema,394,0,0,0,0,0,0,0,0,0,config,override,
+LangChain,langchain_core/runnables/history.py,RunnableWithMessageHistory,get_output_schema,421,0,0,0,0,0,0,0,0,0,config,override,Get a Pydantic model that can be used to validate output to the `Runnable`.
+LangChain,langchain_core/vectorstores/utils.py,,maximal_marginal_relevance,112,0,0,0,0,0,0,0,0,0,"query_embedding,embedding_list,lambda_mult,k",,Calculate maximal marginal relevance.
+LangChain,langchain_core/vectorstores/base.py,VectorStore,add_texts,47,0,0,0,0,0,0,0,0,0,"texts,metadatas,ids",,Run more texts through the embeddings and add to the `VectorStore`.
+LangChain,langchain_core/vectorstores/base.py,VectorStore,delete,109,0,0,0,0,0,0,0,0,0,ids,,Delete by vector ID or other criteria.
+LangChain,langchain_core/vectorstores/base.py,VectorStore,get_by_ids,123,0,0,0,0,0,0,0,0,0,ids,,Get documents by their IDs.
+LangChain,langchain_core/vectorstores/base.py,VectorStore,aget_by_ids,149,0,1,0,0,0,0,0,0,0,ids,,Async get documents by their IDs.
+LangChain,langchain_core/vectorstores/base.py,VectorStore,adelete,173,0,1,0,0,0,0,0,0,0,ids,,Async delete by vector ID or other criteria.
+LangChain,langchain_core/vectorstores/base.py,VectorStore,aadd_texts,186,0,1,0,0,0,0,0,0,0,"texts,metadatas,ids",,Async run more texts through the embeddings and add to the `VectorStore`.
+LangChain,langchain_core/vectorstores/base.py,VectorStore,add_documents,235,0,0,0,0,0,0,0,0,0,documents,,Add or update documents in the `VectorStore`.
+LangChain,langchain_core/vectorstores/base.py,VectorStore,aadd_documents,266,0,1,0,0,0,0,0,0,0,documents,,Async run more documents through the embeddings and add to the `VectorStore`.
+LangChain,langchain_core/vectorstores/base.py,VectorStore,search,294,0,0,0,0,0,0,0,0,0,"query,search_type",,Return docs most similar to query using a specified search type.
+LangChain,langchain_core/vectorstores/base.py,VectorStore,asearch,327,0,1,0,0,0,0,0,0,0,"query,search_type",,Async return docs most similar to query using a specified search type.
+LangChain,langchain_core/vectorstores/base.py,VectorStore,similarity_search,362,0,0,0,0,0,0,0,0,0,"query,k",abstractmethod,Return docs most similar to query.
+LangChain,langchain_core/vectorstores/base.py,VectorStore,similarity_search_with_score,418,0,0,0,0,0,0,0,0,0,,,Run similarity search with distance.
+LangChain,langchain_core/vectorstores/base.py,VectorStore,asimilarity_search_with_score,432,0,1,0,0,0,0,0,0,0,,,Async run similarity search with distance.
+LangChain,langchain_core/vectorstores/base.py,VectorStore,similarity_search_with_relevance_scores,507,0,0,0,0,0,0,0,0,0,"query,k",,"Return docs and relevance scores in the range `[0, 1]`."
+LangChain,langchain_core/vectorstores/base.py,VectorStore,asimilarity_search_with_relevance_scores,557,0,1,0,0,0,0,0,0,0,"query,k",,"Async return docs and relevance scores in the range `[0, 1]`."
+LangChain,langchain_core/vectorstores/base.py,VectorStore,asimilarity_search,607,0,1,0,0,0,0,0,0,0,"query,k",,Async return docs most similar to query.
+LangChain,langchain_core/vectorstores/base.py,VectorStore,similarity_search_by_vector,625,0,0,0,0,0,0,0,0,0,"embedding,k",,Return docs most similar to embedding vector.
+LangChain,langchain_core/vectorstores/base.py,VectorStore,asimilarity_search_by_vector,640,0,1,0,0,0,0,0,0,0,"embedding,k",,Async return docs most similar to embedding vector.
+LangChain,langchain_core/vectorstores/base.py,VectorStore,max_marginal_relevance_search,660,0,0,0,0,0,0,0,0,0,"query,k,fetch_k,lambda_mult",,Return docs selected using the maximal marginal relevance.
+LangChain,langchain_core/vectorstores/base.py,VectorStore,amax_marginal_relevance_search,687,0,1,0,0,0,0,0,0,0,"query,k,fetch_k,lambda_mult",,Async return docs selected using the maximal marginal relevance.
+LangChain,langchain_core/vectorstores/base.py,VectorStore,max_marginal_relevance_search_by_vector,725,0,0,0,0,0,0,0,0,0,"embedding,k,fetch_k,lambda_mult",,Return docs selected using the maximal marginal relevance.
+LangChain,langchain_core/vectorstores/base.py,VectorStore,amax_marginal_relevance_search_by_vector,752,0,1,0,0,0,0,0,0,0,"embedding,k,fetch_k,lambda_mult",,Async return docs selected using the maximal marginal relevance.
+LangChain,langchain_core/vectorstores/base.py,VectorStore,from_documents,788,0,0,0,0,0,0,0,0,0,"documents,embedding",classmethod,Return `VectorStore` initialized from documents and embeddings.
+LangChain,langchain_core/vectorstores/base.py,VectorStore,afrom_documents,818,0,1,0,0,0,0,0,0,0,"documents,embedding",classmethod,Async return `VectorStore` initialized from documents and embeddings.
+LangChain,langchain_core/vectorstores/base.py,VectorStore,from_texts,849,0,0,0,0,0,0,0,0,0,"texts,embedding,metadatas,ids",classmethod;abstractmethod,Return `VectorStore` initialized from texts and embeddings.
+LangChain,langchain_core/vectorstores/base.py,VectorStore,afrom_texts,872,0,1,0,0,0,0,0,0,0,"texts,embedding,metadatas,ids",classmethod,Async return `VectorStore` initialized from texts and embeddings.
+LangChain,langchain_core/vectorstores/base.py,VectorStore,as_retriever,906,0,0,0,0,0,0,0,0,0,,,Return `VectorStoreRetriever` initialized from this `VectorStore`.
+LangChain,langchain_core/vectorstores/base.py,VectorStoreRetriever,validate_search_type,989,0,0,0,0,0,0,0,0,0,values,model_validator;classmethod,Validate search type.
+LangChain,langchain_core/vectorstores/base.py,VectorStoreRetriever,add_documents,1088,0,0,0,0,0,0,0,0,0,documents,,Add documents to the `VectorStore`.
+LangChain,langchain_core/vectorstores/base.py,VectorStoreRetriever,aadd_documents,1100,0,1,0,0,0,0,0,0,0,documents,,Async add documents to the `VectorStore`.
+LangChain,langchain_core/vectorstores/in_memory.py,InMemoryVectorStore,delete,178,0,0,0,0,0,0,0,0,0,ids,override,
+LangChain,langchain_core/vectorstores/in_memory.py,InMemoryVectorStore,adelete,184,0,1,0,0,0,0,0,0,0,ids,override,
+LangChain,langchain_core/vectorstores/in_memory.py,InMemoryVectorStore,add_documents,188,0,0,0,0,0,0,0,0,0,"documents,ids",override,
+LangChain,langchain_core/vectorstores/in_memory.py,InMemoryVectorStore,aadd_documents,224,0,1,0,0,0,0,0,0,0,"documents,ids",override,
+LangChain,langchain_core/vectorstores/in_memory.py,InMemoryVectorStore,get_by_ids,256,0,0,0,0,0,0,0,0,0,ids,override,Get documents by their ids.
+LangChain,langchain_core/vectorstores/in_memory.py,InMemoryVectorStore,aget_by_ids,280,0,1,0,0,0,0,0,0,0,ids,override,Async get documents by their ids.
+LangChain,langchain_core/vectorstores/in_memory.py,InMemoryVectorStore,similarity_search_with_score_by_vector,334,0,0,0,0,0,0,0,0,0,"embedding,k,filter",,Search for the most similar documents to the given embedding.
+LangChain,langchain_core/vectorstores/in_memory.py,InMemoryVectorStore,similarity_search_with_score,359,0,0,0,0,0,0,0,0,0,"query,k",override,
+LangChain,langchain_core/vectorstores/in_memory.py,InMemoryVectorStore,asimilarity_search_with_score,373,0,1,0,0,0,0,0,0,0,"query,k",override,
+LangChain,langchain_core/vectorstores/in_memory.py,InMemoryVectorStore,similarity_search_by_vector,384,0,0,0,0,0,0,0,0,0,"embedding,k",override,
+LangChain,langchain_core/vectorstores/in_memory.py,InMemoryVectorStore,asimilarity_search_by_vector,398,0,1,0,0,0,0,0,0,0,"embedding,k",override,
+LangChain,langchain_core/vectorstores/in_memory.py,InMemoryVectorStore,similarity_search,404,0,0,0,0,0,0,0,0,0,"query,k",override,
+LangChain,langchain_core/vectorstores/in_memory.py,InMemoryVectorStore,asimilarity_search,410,0,1,0,0,0,0,0,0,0,"query,k",override,
+LangChain,langchain_core/vectorstores/in_memory.py,InMemoryVectorStore,max_marginal_relevance_search_by_vector,419,0,0,0,0,0,0,0,0,0,"embedding,k,fetch_k,lambda_mult,filter",override,
+LangChain,langchain_core/vectorstores/in_memory.py,InMemoryVectorStore,max_marginal_relevance_search,451,0,0,0,0,0,0,0,0,0,"query,k,fetch_k,lambda_mult",override,
+LangChain,langchain_core/vectorstores/in_memory.py,InMemoryVectorStore,amax_marginal_relevance_search,469,0,1,0,0,0,0,0,0,0,"query,k,fetch_k,lambda_mult",override,
+LangChain,langchain_core/vectorstores/in_memory.py,InMemoryVectorStore,from_texts,488,0,0,0,0,0,0,0,0,0,"texts,embedding,metadatas",classmethod;override,
+LangChain,langchain_core/vectorstores/in_memory.py,InMemoryVectorStore,afrom_texts,503,0,1,0,0,0,0,0,0,0,"texts,embedding,metadatas",classmethod;override,
+LangChain,langchain_core/vectorstores/in_memory.py,InMemoryVectorStore,load,517,0,0,0,0,0,0,0,0,0,"path,embedding",classmethod,Load a vector store from a file.
+LangChain,langchain_core/vectorstores/in_memory.py,InMemoryVectorStore,dump,537,0,0,0,0,0,0,0,0,0,path,,Dump the vector store to a file.
+LangChain,langchain_core/load/serializable.py,,try_neq_default,60,0,0,0,0,0,0,0,0,0,"value,key,model",,Try to determine if a value is different from the default.
+LangChain,langchain_core/load/serializable.py,Serializable,is_lc_serializable,140,0,0,0,0,0,0,0,0,0,,classmethod,Is this class serializable?
+LangChain,langchain_core/load/serializable.py,Serializable,get_lc_namespace,153,0,0,0,0,0,1,1,0,0,,classmethod,Get the namespace of the LangChain object.
+LangChain,langchain_core/load/serializable.py,Serializable,lc_id,197,0,0,0,0,0,0,0,0,0,,classmethod,Return a unique identifier for this class for serialization purposes.
+LangChain,langchain_core/load/serializable.py,Serializable,to_json,228,0,0,0,0,0,0,0,0,0,,,Serialize the object to JSON.
+LangChain,langchain_core/load/serializable.py,Serializable,to_json_not_implemented,306,0,0,0,0,0,0,0,0,0,,,"Serialize a ""not implemented"" object."
+LangChain,langchain_core/load/serializable.py,,to_json_not_implemented,381,0,0,0,0,0,0,0,0,0,obj,,"Serialize a ""not implemented"" object."
+LangChain,langchain_core/load/dump.py,,default,29,0,0,0,0,0,0,0,0,0,obj,,Return a default value for an object.
+LangChain,langchain_core/load/dump.py,,dumps,70,0,0,0,0,0,0,0,0,0,"obj,pretty",,Return a JSON string representation of an object.
+LangChain,langchain_core/load/dump.py,,dumpd,105,0,0,0,0,0,0,0,0,0,obj,,Return a dict representation of an object.
+LangChain,langchain_core/load/load.py,,default_init_validator,254,0,0,0,0,0,0,0,0,0,"class_path,kwargs",,Default init validator that blocks jinja2 templates.
+LangChain,langchain_core/load/load.py,,loads,575,0,0,0,0,0,1,1,0,0,"text,allowed_objects,secrets_map,valid_namespaces,secrets_from_env,additional_import_mappings,ignore_unserializable_fiel",beta,Revive a LangChain class from a JSON string.
+LangChain,langchain_core/load/load.py,,load,687,0,0,0,0,0,1,1,0,0,"obj,allowed_objects,secrets_map,valid_namespaces,secrets_from_env,additional_import_mappings,ignore_unserializable_field",beta,Revive a LangChain class from a JSON object.
+LangChain,langchain_core/output_parsers/_refusal.py,,raise_if_refused,7,0,0,0,0,0,0,0,0,0,message,,Raise `ModelRefusalError` if the model refused instead of answering.
+LangChain,langchain_core/output_parsers/openai_functions.py,OutputFunctionsParser,parse_result,29,0,0,0,0,0,0,0,0,0,"result,partial",override,Parse the result of an LLM call to a JSON object.
+LangChain,langchain_core/output_parsers/openai_functions.py,JsonOutputFunctionsParser,parse_result,80,0,0,0,0,0,0,0,0,0,"result,partial",,Parse the result of an LLM call to a JSON object.
+LangChain,langchain_core/output_parsers/openai_functions.py,JsonOutputFunctionsParser,parse,145,0,0,0,0,0,0,0,0,0,text,,Parse the output of an LLM call to a JSON object.
+LangChain,langchain_core/output_parsers/openai_functions.py,JsonKeyOutputFunctionsParser,parse_result,163,0,0,0,0,0,0,0,0,0,"result,partial",,Parse the result of an LLM call to a JSON object.
+LangChain,langchain_core/output_parsers/openai_functions.py,PydanticOutputFunctionsParser,validate_schema,231,0,0,0,0,0,0,0,0,0,values,model_validator;classmethod,Validate the Pydantic schema.
+LangChain,langchain_core/output_parsers/openai_functions.py,PydanticOutputFunctionsParser,parse_result,257,0,0,0,0,0,0,0,0,0,"result,partial",override,Parse the result of an LLM call to a JSON object.
+LangChain,langchain_core/output_parsers/openai_functions.py,PydanticAttrOutputFunctionsParser,parse_result,313,0,0,0,0,0,0,0,0,0,"result,partial",override,Parse the result of an LLM call to a JSON object.
+LangChain,langchain_core/output_parsers/list.py,,droplastn,23,0,0,0,0,0,0,0,0,0,"iter,n",,Drop the last `n` elements of an iterator.
+LangChain,langchain_core/output_parsers/list.py,ListOutputParser,parse,51,0,0,0,0,0,0,0,0,0,text,abstractmethod,Parse the output of an LLM call.
+LangChain,langchain_core/output_parsers/list.py,ListOutputParser,parse_iter,61,0,0,0,0,0,0,0,0,0,text,,Parse the output of an LLM call.
+LangChain,langchain_core/output_parsers/list.py,CommaSeparatedListOutputParser,is_lc_serializable,143,0,0,0,0,0,0,0,0,0,,classmethod,Return `True` as this class is serializable.
+LangChain,langchain_core/output_parsers/list.py,CommaSeparatedListOutputParser,get_lc_namespace,148,0,0,0,0,0,1,1,0,0,,classmethod,Get the namespace of the LangChain object.
+LangChain,langchain_core/output_parsers/list.py,CommaSeparatedListOutputParser,get_format_instructions,157,0,0,0,0,0,0,0,0,0,,override,Return the format instructions for the comma-separated list output.
+LangChain,langchain_core/output_parsers/list.py,CommaSeparatedListOutputParser,parse,165,0,0,0,0,0,0,0,0,0,text,override,Parse the output of an LLM call.
+LangChain,langchain_core/output_parsers/list.py,NumberedListOutputParser,get_format_instructions,195,0,0,0,0,0,0,0,0,0,,override,
+LangChain,langchain_core/output_parsers/list.py,NumberedListOutputParser,parse,201,0,0,0,0,0,0,0,0,0,text,,Parse the output of an LLM call.
+LangChain,langchain_core/output_parsers/list.py,NumberedListOutputParser,parse_iter,213,0,0,0,0,0,0,0,0,0,text,override,
+LangChain,langchain_core/output_parsers/list.py,MarkdownListOutputParser,get_format_instructions,228,0,0,0,0,0,0,0,0,0,,override,Return the format instructions for the Markdown list output.
+LangChain,langchain_core/output_parsers/list.py,MarkdownListOutputParser,parse,232,0,0,0,0,0,0,0,0,0,text,,Parse the output of an LLM call.
+LangChain,langchain_core/output_parsers/list.py,MarkdownListOutputParser,parse_iter,244,0,0,0,0,0,0,0,0,0,text,override,
+LangChain,langchain_core/output_parsers/openai_tools.py,,parse_tool_call,27,0,0,0,0,0,1,1,0,0,"raw_tool_call,partial,strict,return_id",,Parse a single tool call.
+LangChain,langchain_core/output_parsers/openai_tools.py,,make_invalid_tool_call,81,0,0,0,0,0,1,1,0,0,"raw_tool_call,error_msg",,Create an `InvalidToolCall` from a raw tool call.
+LangChain,langchain_core/output_parsers/openai_tools.py,,parse_tool_calls,102,0,0,0,0,0,1,1,0,0,"raw_tool_calls,partial,strict,return_id",,Parse a list of tool calls.
+LangChain,langchain_core/output_parsers/openai_tools.py,JsonOutputToolsParser,parse_result,166,0,0,0,0,0,1,1,0,0,"result,partial",,Parse the result of an LLM call to a list of tool calls.
+LangChain,langchain_core/output_parsers/openai_tools.py,JsonOutputToolsParser,parse,215,0,0,0,0,0,1,1,0,0,text,,Parse the output of an LLM call to a list of tool calls.
+LangChain,langchain_core/output_parsers/openai_tools.py,JsonOutputKeyToolsParser,parse_result,233,0,0,0,0,0,1,1,0,0,"result,partial",,Parse the result of an LLM call to a list of tool calls.
+LangChain,langchain_core/output_parsers/openai_tools.py,PydanticToolsParser,parse_result,318,0,0,0,0,0,0,0,0,0,"result,partial",,Parse the result of an LLM call to a list of Pydantic objects.
+LangChain,langchain_core/output_parsers/xml.py,_StreamingParser,parse,81,0,0,0,0,0,0,0,0,0,chunk,,Parse a chunk of text.
+LangChain,langchain_core/output_parsers/xml.py,_StreamingParser,close,142,0,0,0,0,0,0,0,0,0,,,Close the parser.
+LangChain,langchain_core/output_parsers/xml.py,XMLOutputParser,get_format_instructions,203,0,0,0,0,0,0,0,0,0,,,Return the format instructions for the XML output.
+LangChain,langchain_core/output_parsers/xml.py,XMLOutputParser,parse,207,0,0,0,0,0,0,0,0,0,text,,Parse the output of an LLM call.
+LangChain,langchain_core/output_parsers/xml.py,,nested_element,289,0,0,0,0,0,0,0,0,0,"path,elem",,Get nested element from path.
+LangChain,langchain_core/output_parsers/pydantic.py,PydanticOutputParser,parse_result,48,0,0,0,0,0,0,0,0,0,"result,partial",overload,
+LangChain,langchain_core/output_parsers/pydantic.py,PydanticOutputParser,parse_result,53,0,0,0,0,0,0,0,0,0,"result,partial",overload,
+LangChain,langchain_core/output_parsers/pydantic.py,PydanticOutputParser,parse_result,57,0,0,0,0,0,0,0,0,0,"result,partial",,Parse the result of an LLM call to a Pydantic object.
+LangChain,langchain_core/output_parsers/pydantic.py,PydanticOutputParser,parse,85,0,0,0,0,0,0,0,0,0,text,,Parse the output of an LLM call to a Pydantic object.
+LangChain,langchain_core/output_parsers/pydantic.py,PydanticOutputParser,get_format_instructions,96,0,0,0,0,0,0,0,0,0,,,Return the format instructions for the JSON output.
+LangChain,langchain_core/output_parsers/transform.py,BaseTransformOutputParser,transform,56,0,0,0,0,0,0,0,0,0,"input,config",override,Transform the input into the output format.
+LangChain,langchain_core/output_parsers/transform.py,BaseTransformOutputParser,atransform,77,0,1,0,0,0,0,0,0,0,"input,config",override,Async transform the input into the output format.
+LangChain,langchain_core/output_parsers/string.py,StrOutputParser,is_lc_serializable,38,0,0,0,0,0,0,0,0,0,,classmethod,`StrOutputParser` is serializable.
+LangChain,langchain_core/output_parsers/string.py,StrOutputParser,get_lc_namespace,47,0,0,0,0,0,1,1,0,0,,classmethod,Get the namespace of the LangChain object.
+LangChain,langchain_core/output_parsers/string.py,StrOutputParser,parse,61,0,0,0,0,0,0,0,0,0,text,override,Returns the input text with no changes.
+LangChain,langchain_core/output_parsers/json.py,JsonOutputParser,parse_result,62,0,0,0,0,0,0,0,0,0,"result,partial",override,Parse the result of an LLM call to a JSON object.
+LangChain,langchain_core/output_parsers/json.py,JsonOutputParser,parse,97,0,0,0,0,0,0,0,0,0,text,,Parse the output of an LLM call to a JSON object.
+LangChain,langchain_core/output_parsers/json.py,JsonOutputParser,get_format_instructions,108,0,0,0,0,0,0,0,0,0,,,Return the format instructions for the JSON output.
+LangChain,langchain_core/output_parsers/base.py,BaseLLMOutputParser,parse_result,38,0,0,0,0,0,0,0,0,0,"result,partial",abstractmethod,Parse a list of candidate model `Generation` objects into a specific format.
+LangChain,langchain_core/output_parsers/base.py,BaseLLMOutputParser,aparse_result,54,0,1,0,0,0,0,0,0,0,"result,partial",,Parse a list of candidate model `Generation` objects into a specific format.
+LangChain,langchain_core/output_parsers/base.py,BaseGenerationOutputParser,invoke,94,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/output_parsers/base.py,BaseGenerationOutputParser,ainvoke,117,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/output_parsers/base.py,BaseOutputParser,invoke,204,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/output_parsers/base.py,BaseOutputParser,ainvoke,227,0,1,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/output_parsers/base.py,BaseOutputParser,parse_result,250,0,0,0,0,0,0,0,0,0,"result,partial",override,Parse a list of candidate model `Generation` objects into a specific format.
+LangChain,langchain_core/output_parsers/base.py,BaseOutputParser,parse,271,0,0,0,0,0,0,0,0,0,text,abstractmethod,Parse a single string model output into some structure.
+LangChain,langchain_core/output_parsers/base.py,BaseOutputParser,aparse_result,281,0,1,0,0,0,0,0,0,0,"result,partial",,Parse a list of candidate model `Generation` objects into a specific format.
+LangChain,langchain_core/output_parsers/base.py,BaseOutputParser,aparse,309,0,1,0,0,0,0,0,0,0,text,,Async parse a single string model output into some structure.
+LangChain,langchain_core/output_parsers/base.py,BaseOutputParser,parse_with_prompt,325,0,0,0,0,0,1,1,0,0,"completion,prompt",,Parse the output of an LLM call with the input prompt for context.
+LangChain,langchain_core/output_parsers/base.py,BaseOutputParser,get_format_instructions,344,0,0,0,0,0,0,0,0,0,,,Instructions on how the LLM output should be formatted.
+LangChain,langchain_core/output_parsers/base.py,BaseOutputParser,dict,359,0,0,0,0,0,0,0,0,0,,deprecated;override,DEPRECATED - use `asdict()` instead.
+LangChain,langchain_core/output_parsers/base.py,BaseOutputParser,asdict,366,0,0,0,0,0,0,0,0,0,,,Return a dictionary representation of the output parser.
+LangChain,langchain_core/prompts/loading.py,,load_prompt_from_config,55,0,0,0,0,0,1,1,0,0,"config,allow_dangerous_paths",deprecated,Load prompt from config dict.
+LangChain,langchain_core/prompts/loading.py,,load_prompt,217,0,0,0,0,0,1,1,0,0,"path,encoding,allow_dangerous_paths",deprecated,Unified method for loading a prompt from LangChainHub or local filesystem.
+LangChain,langchain_core/prompts/few_shot_with_templates.py,FewShotPromptWithTemplates,get_lc_namespace,55,0,0,0,0,0,1,1,0,0,,classmethod,Get the namespace of the LangChain object.
+LangChain,langchain_core/prompts/few_shot_with_templates.py,FewShotPromptWithTemplates,check_examples_and_selector,65,0,0,0,0,0,0,0,0,0,values,model_validator;classmethod,Check that one and only one of examples/example_selector are provided.
+LangChain,langchain_core/prompts/few_shot_with_templates.py,FewShotPromptWithTemplates,template_is_valid,80,0,0,0,0,0,0,0,0,0,,model_validator,"Check that prefix, suffix, and input variables are consistent."
+LangChain,langchain_core/prompts/few_shot_with_templates.py,FewShotPromptWithTemplates,format,124,0,0,0,0,0,1,1,0,0,,,Format the prompt with the inputs.
+LangChain,langchain_core/prompts/few_shot_with_templates.py,FewShotPromptWithTemplates,aformat,171,0,1,0,0,0,1,1,0,0,,,Async format the prompt with the inputs.
+LangChain,langchain_core/prompts/few_shot_with_templates.py,FewShotPromptWithTemplates,save,226,0,0,0,0,0,1,1,0,0,file_path,deprecated,Save the prompt to a file.
+LangChain,langchain_core/prompts/few_shot.py,_FewShotPromptTemplateMixin,check_examples_and_selector,55,0,0,0,0,0,0,0,0,0,values,model_validator;classmethod,Check that one and only one of `examples`/`example_selector` are provided.
+LangChain,langchain_core/prompts/few_shot.py,FewShotPromptTemplate,is_lc_serializable,124,0,0,0,0,0,0,0,0,0,,classmethod,Return `False` as this class is not serializable.
+LangChain,langchain_core/prompts/few_shot.py,FewShotPromptTemplate,template_is_valid,156,0,0,0,0,0,0,0,0,0,,model_validator,"Check that prefix, suffix, and input variables are consistent."
+LangChain,langchain_core/prompts/few_shot.py,FewShotPromptTemplate,format,179,0,0,0,0,0,1,1,0,0,,,Format the prompt with inputs generating a string.
+LangChain,langchain_core/prompts/few_shot.py,FewShotPromptTemplate,aformat,207,0,1,0,0,0,1,1,0,0,,,Async format the prompt with inputs generating a string.
+LangChain,langchain_core/prompts/few_shot.py,FewShotPromptTemplate,save,246,0,0,0,0,0,1,1,0,0,file_path,deprecated,Save the prompt template to a file.
+LangChain,langchain_core/prompts/few_shot.py,FewShotChatMessagePromptTemplate,is_lc_serializable,387,0,0,0,0,0,0,0,0,0,,classmethod,Return `False` as this class is not serializable.
+LangChain,langchain_core/prompts/few_shot.py,FewShotChatMessagePromptTemplate,format_messages,396,0,0,0,0,0,0,0,0,0,,,Format kwargs into a list of messages.
+LangChain,langchain_core/prompts/few_shot.py,FewShotChatMessagePromptTemplate,aformat_messages,417,0,1,0,0,0,0,0,0,0,,,Async format kwargs into a list of messages.
+LangChain,langchain_core/prompts/few_shot.py,FewShotChatMessagePromptTemplate,format,438,0,0,0,0,0,1,1,0,0,,,Format the prompt with inputs generating a string.
+LangChain,langchain_core/prompts/few_shot.py,FewShotChatMessagePromptTemplate,aformat,455,0,1,0,0,0,1,1,0,0,,,Async format the prompt with inputs generating a string.
+LangChain,langchain_core/prompts/few_shot.py,FewShotChatMessagePromptTemplate,pretty_repr,473,0,0,0,0,0,1,1,0,0,html,override,Return a pretty representation of the prompt template.
+LangChain,langchain_core/prompts/message.py,BaseMessagePromptTemplate,is_lc_serializable,20,0,0,0,0,0,0,0,0,0,,classmethod,Return `True` as this class is serializable.
+LangChain,langchain_core/prompts/message.py,BaseMessagePromptTemplate,get_lc_namespace,25,0,0,0,0,0,1,1,0,0,,classmethod,Get the namespace of the LangChain object.
+LangChain,langchain_core/prompts/message.py,BaseMessagePromptTemplate,format_messages,34,0,0,0,0,0,0,0,0,0,,abstractmethod,Format messages from kwargs.
+LangChain,langchain_core/prompts/message.py,BaseMessagePromptTemplate,aformat_messages,46,0,1,0,0,0,0,0,0,0,,,Async format messages from kwargs.
+LangChain,langchain_core/prompts/message.py,BaseMessagePromptTemplate,pretty_repr,66,0,0,0,0,0,0,0,0,0,html,,Human-readable representation.
+LangChain,langchain_core/prompts/message.py,BaseMessagePromptTemplate,pretty_print,80,0,0,0,0,0,0,0,0,0,,,Print a human-readable representation.
+LangChain,langchain_core/prompts/chat.py,MessagesPlaceholder,format_messages,165,0,0,0,0,0,0,0,0,0,,,Format messages from kwargs.
+LangChain,langchain_core/prompts/chat.py,MessagesPlaceholder,pretty_repr,203,0,0,0,0,0,0,0,0,0,html,override,Human-readable representation.
+LangChain,langchain_core/prompts/chat.py,BaseStringMessagePromptTemplate,from_template,237,0,0,0,0,0,0,0,0,0,"template,template_format,partial_variables",classmethod,Create a class from a string template.
+LangChain,langchain_core/prompts/chat.py,BaseStringMessagePromptTemplate,from_template_file,269,0,0,0,0,0,0,0,0,0,template_file,classmethod,Create a class from a template file.
+LangChain,langchain_core/prompts/chat.py,BaseStringMessagePromptTemplate,format,287,0,0,0,0,0,1,1,0,0,,abstractmethod,Format the prompt template.
+LangChain,langchain_core/prompts/chat.py,BaseStringMessagePromptTemplate,aformat,297,0,1,0,0,0,1,1,0,0,,,Async format the prompt template.
+LangChain,langchain_core/prompts/chat.py,BaseStringMessagePromptTemplate,format_messages,308,0,0,0,0,0,0,0,0,0,,,Format messages from kwargs.
+LangChain,langchain_core/prompts/chat.py,BaseStringMessagePromptTemplate,aformat_messages,319,0,1,0,0,0,0,0,0,0,,,Async format messages from kwargs.
+LangChain,langchain_core/prompts/chat.py,BaseStringMessagePromptTemplate,pretty_repr,340,0,0,0,0,0,0,0,0,0,html,override,Human-readable representation.
+LangChain,langchain_core/prompts/chat.py,ChatMessagePromptTemplate,format,361,0,0,0,0,0,1,1,0,0,,,Format the prompt template.
+LangChain,langchain_core/prompts/chat.py,ChatMessagePromptTemplate,aformat,375,0,1,0,0,0,1,1,0,0,,,Async format the prompt template.
+LangChain,langchain_core/prompts/chat.py,_StringImageMessagePromptTemplate,from_template,412,0,0,0,0,0,0,0,0,0,"template,template_format,partial_variables",classmethod,Create a class from a string template.
+LangChain,langchain_core/prompts/chat.py,_StringImageMessagePromptTemplate,from_template_file,538,0,0,0,0,0,0,0,0,0,"template_file,input_variables",classmethod,Create a class from a template file.
+LangChain,langchain_core/prompts/chat.py,_StringImageMessagePromptTemplate,format_messages,557,0,0,0,0,0,0,0,0,0,,,Format messages from kwargs.
+LangChain,langchain_core/prompts/chat.py,_StringImageMessagePromptTemplate,aformat_messages,568,0,1,0,0,0,0,0,0,0,,,Async format messages from kwargs.
+LangChain,langchain_core/prompts/chat.py,_StringImageMessagePromptTemplate,format,589,0,0,0,0,0,1,1,0,0,,,Format the prompt template.
+LangChain,langchain_core/prompts/chat.py,_StringImageMessagePromptTemplate,aformat,620,0,1,0,0,0,1,1,0,0,,,Async format the prompt template.
+LangChain,langchain_core/prompts/chat.py,_StringImageMessagePromptTemplate,pretty_repr,652,0,0,0,0,0,0,0,0,0,html,override,Human-readable representation.
+LangChain,langchain_core/prompts/chat.py,BaseChatPromptTemplate,format,704,0,0,0,0,0,0,0,0,0,,,Format the chat template into a string.
+LangChain,langchain_core/prompts/chat.py,BaseChatPromptTemplate,aformat,716,0,1,0,0,0,0,0,0,0,,,Async format the chat template into a string.
+LangChain,langchain_core/prompts/chat.py,BaseChatPromptTemplate,format_prompt,728,0,0,0,0,0,1,1,0,0,,,Format prompt.
+LangChain,langchain_core/prompts/chat.py,BaseChatPromptTemplate,aformat_prompt,739,0,1,0,0,0,1,1,0,0,,,Async format prompt.
+LangChain,langchain_core/prompts/chat.py,BaseChatPromptTemplate,format_messages,751,0,0,0,0,0,0,0,0,0,,abstractmethod,Format kwargs into a list of messages.
+LangChain,langchain_core/prompts/chat.py,BaseChatPromptTemplate,aformat_messages,758,0,1,0,0,0,0,0,0,0,,,Async format kwargs into a list of messages.
+LangChain,langchain_core/prompts/chat.py,BaseChatPromptTemplate,pretty_repr,766,0,0,0,0,0,0,0,0,0,html,,Human-readable representation.
+LangChain,langchain_core/prompts/chat.py,BaseChatPromptTemplate,pretty_print,780,0,0,0,0,0,0,0,0,0,,,Print a human-readable representation.
+LangChain,langchain_core/prompts/chat.py,ChatPromptTemplate,get_lc_namespace,1004,0,0,0,0,0,1,1,0,0,,classmethod,Get the namespace of the LangChain object.
+LangChain,langchain_core/prompts/chat.py,ChatPromptTemplate,validate_input_variables,1054,0,0,0,0,0,0,0,0,0,values,model_validator;classmethod,Validate input variables.
+LangChain,langchain_core/prompts/chat.py,ChatPromptTemplate,from_template,1107,0,0,0,0,0,1,1,0,0,template,classmethod,Create a chat prompt template from a template string.
+LangChain,langchain_core/prompts/chat.py,ChatPromptTemplate,from_messages,1125,0,0,0,0,0,1,1,0,0,"messages,template_format",classmethod,Create a chat prompt template from a variety of message formats.
+LangChain,langchain_core/prompts/chat.py,ChatPromptTemplate,format_messages,1175,0,0,0,0,0,0,0,0,0,,,Format the chat template into a list of finalized messages.
+LangChain,langchain_core/prompts/chat.py,ChatPromptTemplate,aformat_messages,1203,0,1,0,0,0,0,0,0,0,,,Async format the chat template into a list of finalized messages.
+LangChain,langchain_core/prompts/chat.py,ChatPromptTemplate,partial,1231,0,0,0,0,0,1,1,0,0,,,Get a new `ChatPromptTemplate` with some input variables already filled in.
+LangChain,langchain_core/prompts/chat.py,ChatPromptTemplate,append,1266,0,0,0,0,0,0,0,0,0,message,,Append a message to the end of the chat template.
+LangChain,langchain_core/prompts/chat.py,ChatPromptTemplate,extend,1274,0,0,0,0,0,0,0,0,0,messages,,Extend the chat template with a sequence of messages.
+LangChain,langchain_core/prompts/chat.py,ChatPromptTemplate,save,1320,0,0,0,0,0,1,1,0,0,file_path,deprecated,Save prompt to file.
+LangChain,langchain_core/prompts/chat.py,ChatPromptTemplate,pretty_repr,1329,0,0,0,0,0,0,0,0,0,html,override,Human-readable representation.
+LangChain,langchain_core/prompts/structured.py,StructuredPrompt,get_lc_namespace,85,0,0,0,0,0,1,1,0,0,,classmethod,Get the namespace of the LangChain object.
+LangChain,langchain_core/prompts/structured.py,StructuredPrompt,from_messages_and_schema,97,0,0,0,0,0,1,1,0,0,"messages,schema",classmethod,Create a chat prompt template from a variety of message formats.
+LangChain,langchain_core/prompts/structured.py,StructuredPrompt,pipe,180,0,0,0,0,0,1,1,0,0,name,,Pipe the structured prompt to a language model.
+LangChain,langchain_core/prompts/dict.py,DictPromptTemplate,validate_template,49,0,0,0,0,0,0,0,0,0,,model_validator,Validate that the template structure contains only safe variables.
+LangChain,langchain_core/prompts/dict.py,DictPromptTemplate,format,59,0,0,0,0,0,1,1,0,0,,,Format the prompt with the inputs.
+LangChain,langchain_core/prompts/dict.py,DictPromptTemplate,aformat,67,0,1,0,0,0,1,1,0,0,,,Format the prompt with the inputs.
+LangChain,langchain_core/prompts/dict.py,DictPromptTemplate,invoke,76,0,0,0,0,0,0,0,0,0,"input,config",override,
+LangChain,langchain_core/prompts/dict.py,DictPromptTemplate,is_lc_serializable,100,0,0,0,0,0,0,0,0,0,,classmethod,Return `True` as this class is serializable.
+LangChain,langchain_core/prompts/dict.py,DictPromptTemplate,get_lc_namespace,105,0,0,0,0,0,1,1,0,0,,classmethod,Get the namespace of the LangChain object.
+LangChain,langchain_core/prompts/dict.py,DictPromptTemplate,pretty_repr,113,0,0,0,0,0,0,0,0,0,html,,Human-readable representation.
+LangChain,langchain_core/prompts/prompt.py,PromptTemplate,get_lc_namespace,69,0,0,0,0,0,1,1,0,0,,classmethod;override,Get the namespace of the LangChain object.
+LangChain,langchain_core/prompts/prompt.py,PromptTemplate,pre_init_validation,91,0,0,0,0,0,0,0,0,0,values,model_validator;classmethod,Check that template and input variables are consistent.
+LangChain,langchain_core/prompts/prompt.py,PromptTemplate,get_input_schema,128,0,0,0,0,0,1,1,0,0,config,override,Get the input schema for the prompt.
+LangChain,langchain_core/prompts/prompt.py,PromptTemplate,format,191,0,0,0,0,0,1,1,0,0,,,Format the prompt with the inputs.
+LangChain,langchain_core/prompts/prompt.py,PromptTemplate,from_examples,204,0,0,0,0,0,1,1,0,0,"examples,suffix,input_variables,example_separator,prefix",classmethod,Take examples in list format with prefix and suffix to create a prompt.
+LangChain,langchain_core/prompts/prompt.py,PromptTemplate,from_file,236,0,0,0,0,0,1,1,0,0,"template_file,encoding",classmethod,Load a prompt from a file.
+LangChain,langchain_core/prompts/prompt.py,PromptTemplate,from_template,257,0,0,0,0,0,1,1,0,0,"template,template_format,partial_variables",classmethod,Load a prompt template from a template.
+LangChain,langchain_core/prompts/string.py,,jinja2_formatter,33,0,0,0,0,0,0,0,0,0,template,,Format a template using jinja2.
+LangChain,langchain_core/prompts/string.py,,validate_jinja2,75,0,0,0,0,0,0,0,0,0,"template,input_variables",,Validate that the input variables are valid for the template.
+LangChain,langchain_core/prompts/string.py,,mustache_formatter,112,0,0,0,0,0,0,0,0,0,template,,Format a template using mustache.
+LangChain,langchain_core/prompts/string.py,,mustache_template_vars,125,0,0,0,0,0,0,0,0,0,template,,Get the top-level variables from a mustache template.
+LangChain,langchain_core/prompts/string.py,,mustache_schema,158,0,0,0,0,0,0,0,0,0,template,,Get the variables from a mustache template.
+LangChain,langchain_core/prompts/string.py,,validate_f_string_template,230,0,0,0,0,0,0,0,0,0,template,,Validate an f-string template and return its input variables.
+LangChain,langchain_core/prompts/string.py,,check_valid_template,262,0,0,0,0,0,0,0,0,0,"template,template_format,input_variables",,Check that template string is valid.
+LangChain,langchain_core/prompts/string.py,,get_template_variables,298,0,0,0,0,0,0,0,0,0,"template,template_format",,Get the variables from the template.
+LangChain,langchain_core/prompts/string.py,StringPromptTemplate,get_lc_namespace,332,0,0,0,0,0,1,1,0,0,,classmethod,Get the namespace of the LangChain object.
+LangChain,langchain_core/prompts/string.py,StringPromptTemplate,format_prompt,340,0,0,0,0,0,1,1,0,0,,,Format the prompt with the inputs.
+LangChain,langchain_core/prompts/string.py,StringPromptTemplate,aformat_prompt,351,0,1,0,0,0,1,1,0,0,,,Async format the prompt with the inputs.
+LangChain,langchain_core/prompts/string.py,StringPromptTemplate,format,364,0,0,0,0,0,0,0,0,0,,override;abstractmethod,
+LangChain,langchain_core/prompts/string.py,StringPromptTemplate,pretty_repr,366,0,0,0,0,0,1,1,0,0,html,,Get a pretty representation of the prompt.
+LangChain,langchain_core/prompts/string.py,StringPromptTemplate,pretty_print,388,0,0,0,0,0,1,1,0,0,,,Print a pretty representation of the prompt.
+LangChain,langchain_core/prompts/string.py,,is_subsequence,393,0,0,0,0,0,0,0,0,0,"child,parent",,Return `True` if child is subsequence of parent.
+LangChain,langchain_core/prompts/image.py,ImagePromptTemplate,get_lc_namespace,74,0,0,0,0,0,1,1,0,0,,classmethod,Get the namespace of the LangChain object.
+LangChain,langchain_core/prompts/image.py,ImagePromptTemplate,format_prompt,82,0,0,0,0,0,1,1,0,0,,,Format the prompt with the inputs.
+LangChain,langchain_core/prompts/image.py,ImagePromptTemplate,aformat_prompt,93,0,1,0,0,0,1,1,0,0,,,Async format the prompt with the inputs.
+LangChain,langchain_core/prompts/image.py,ImagePromptTemplate,format,104,0,0,0,0,0,1,1,0,0,,,Format the prompt with the inputs.
+LangChain,langchain_core/prompts/image.py,ImagePromptTemplate,aformat,154,0,1,0,0,0,1,1,0,0,,,Async format the prompt with the inputs.
+LangChain,langchain_core/prompts/image.py,ImagePromptTemplate,pretty_repr,165,0,0,0,0,0,1,1,0,0,html,,Return a pretty representation of the prompt.
+LangChain,langchain_core/prompts/base.py,BasePromptTemplate,validate_variable_names,81,0,0,0,0,0,0,0,0,0,,model_validator,Validate variable names do not include restricted names.
+LangChain,langchain_core/prompts/base.py,BasePromptTemplate,get_lc_namespace,109,0,0,0,0,0,1,1,0,0,,classmethod,Get the namespace of the LangChain object.
+LangChain,langchain_core/prompts/base.py,BasePromptTemplate,is_lc_serializable,118,0,0,0,0,0,0,0,0,0,,classmethod,Return `True` as this class is serializable.
+LangChain,langchain_core/prompts/base.py,BasePromptTemplate,get_input_schema,140,0,0,0,0,0,1,1,0,0,config,override,Get the input schema for the prompt.
+LangChain,langchain_core/prompts/base.py,BasePromptTemplate,invoke,210,0,0,0,0,0,1,1,0,0,"input,config",override,Invoke the prompt.
+LangChain,langchain_core/prompts/base.py,BasePromptTemplate,ainvoke,239,0,1,0,0,0,1,1,0,0,"input,config",override,Async invoke the prompt.
+LangChain,langchain_core/prompts/base.py,BasePromptTemplate,format_prompt,268,0,0,0,0,0,1,1,0,0,,abstractmethod,Create `PromptValue`.
+LangChain,langchain_core/prompts/base.py,BasePromptTemplate,aformat_prompt,278,0,1,0,0,0,1,1,0,0,,,Async create `PromptValue`.
+LangChain,langchain_core/prompts/base.py,BasePromptTemplate,partial,289,0,0,0,0,0,1,1,0,0,,,Return a partial of the prompt template.
+LangChain,langchain_core/prompts/base.py,BasePromptTemplate,format,317,0,0,0,0,0,1,1,0,0,,abstractmethod,Format the prompt with the inputs.
+LangChain,langchain_core/prompts/base.py,BasePromptTemplate,aformat,332,0,1,0,0,0,1,1,0,0,,,Async format the prompt with the inputs.
+LangChain,langchain_core/prompts/base.py,BasePromptTemplate,dict,355,0,0,0,0,0,0,0,0,0,,deprecated;override,DEPRECATED - use `asdict()` instead.
+LangChain,langchain_core/prompts/base.py,BasePromptTemplate,asdict,362,0,0,0,0,0,1,1,0,0,,,Return a dictionary representation of the prompt.
+LangChain,langchain_core/prompts/base.py,BasePromptTemplate,save,387,0,0,0,0,0,1,1,0,0,file_path,deprecated,Save the prompt.
+LangChain,langchain_core/prompts/base.py,,format_document,452,0,0,0,0,0,1,1,0,0,"doc,prompt",,Format a document into a string based on a prompt template.
+LangChain,langchain_core/prompts/base.py,,aformat_document,487,0,1,0,0,0,1,1,0,0,"doc,prompt",,Async format a document into a string based on a prompt template.
+LangChain,langchain_core/document_loaders/langsmith.py,LangSmithLoader,lazy_load,117,0,0,0,0,0,0,0,0,0,,override,
+LangChain,langchain_core/document_loaders/blob_loaders.py,BlobLoader,yield_blobs,27,0,0,0,0,0,1,1,0,0,,abstractmethod,A lazy loader for raw data represented by LangChain's `Blob` object.
+LangChain,langchain_core/document_loaders/base.py,BaseLoader,load,37,0,0,0,0,0,0,0,0,0,,,Load data into `Document` objects.
+LangChain,langchain_core/document_loaders/base.py,BaseLoader,aload,45,0,1,0,0,0,0,0,0,0,,,Load data into `Document` objects.
+LangChain,langchain_core/document_loaders/base.py,BaseLoader,load_and_split,53,0,0,0,0,0,0,0,0,0,text_splitter,,Load `Document` and split into chunks. Chunks are returned as `Document`.
+LangChain,langchain_core/document_loaders/base.py,BaseLoader,lazy_load,91,0,0,0,0,0,0,0,0,0,,,A lazy loader for `Document`.
+LangChain,langchain_core/document_loaders/base.py,BaseLoader,alazy_load,102,0,1,0,0,0,0,0,0,0,,,A lazy loader for `Document`.
+LangChain,langchain_core/document_loaders/base.py,BaseBlobParser,lazy_parse,128,0,0,0,0,0,0,0,0,0,blob,abstractmethod,Lazy parsing interface.
+LangChain,langchain_core/document_loaders/base.py,BaseBlobParser,parse,140,0,0,0,0,0,0,0,0,0,blob,,Eagerly parse the blob into a `Document` or list of `Document` objects.
+LangChain,langchain_core/documents/transformers.py,BaseDocumentTransformer,transform_documents,54,0,0,0,0,0,0,0,0,0,documents,abstractmethod,Transform a list of documents.
+LangChain,langchain_core/documents/transformers.py,BaseDocumentTransformer,atransform_documents,66,0,1,0,0,0,0,0,0,0,documents,,Asynchronously transform a list of documents.
+LangChain,langchain_core/documents/compressor.py,BaseDocumentCompressor,compress_documents,37,0,0,0,0,0,0,0,0,0,"documents,query,callbacks",abstractmethod,Compress retrieved documents given the query context.
+LangChain,langchain_core/documents/compressor.py,BaseDocumentCompressor,acompress_documents,55,0,1,0,0,0,0,0,0,0,"documents,query,callbacks",,Async compress retrieved documents given the query context.
+LangChain,langchain_core/documents/base.py,Blob,check_blob_is_valid,151,0,0,0,0,0,0,0,0,0,values,model_validator;classmethod,Verify that either data or path is provided.
+LangChain,langchain_core/documents/base.py,Blob,as_string,158,0,0,0,0,0,0,0,0,0,,,Read data as a string.
+LangChain,langchain_core/documents/base.py,Blob,as_bytes,176,0,0,0,0,0,0,0,0,0,,,Read data as bytes.
+LangChain,langchain_core/documents/base.py,Blob,as_bytes_io,195,0,0,0,0,0,0,0,0,0,,contextlib.contextmanager,Read data as a byte stream.
+LangChain,langchain_core/documents/base.py,Blob,from_path,214,0,0,0,0,0,0,0,0,0,"path,encoding,mime_type,guess_type,metadata",classmethod,Load the blob from a path like object.
+LangChain,langchain_core/documents/base.py,Blob,from_data,251,0,0,0,0,0,1,1,0,0,"data,encoding,mime_type,path,metadata",classmethod,Initialize the `Blob` from in-memory data.
+LangChain,langchain_core/documents/base.py,Document,is_lc_serializable,318,0,0,0,0,0,0,0,0,0,,classmethod,Return `True` as this class is serializable.
+LangChain,langchain_core/documents/base.py,Document,get_lc_namespace,323,0,0,0,0,0,1,1,0,0,,classmethod,Get the namespace of the LangChain object.
+LangChain,langchain_core/indexing/api.py,,index,296,0,0,0,0,0,0,0,0,0,"docs_source,record_manager,vector_store,batch_size,cleanup,source_id_key,cleanup_batch_size,force_update,key_encoder,ups",,Index data from the loader into the vector store.
+LangChain,langchain_core/indexing/api.py,,aindex,635,0,1,0,0,0,0,0,0,0,"docs_source,record_manager,vector_store,batch_size,cleanup,source_id_key,cleanup_batch_size,force_update,key_encoder,ups",,Async index data from the loader into the vector store.
+LangChain,langchain_core/indexing/base.py,RecordManager,create_schema,69,0,0,0,0,0,0,0,0,0,,abstractmethod,Create the database schema for the record manager.
+LangChain,langchain_core/indexing/base.py,RecordManager,acreate_schema,73,0,1,0,0,0,0,0,0,0,,abstractmethod,Asynchronously create the database schema for the record manager.
+LangChain,langchain_core/indexing/base.py,RecordManager,get_time,77,0,0,0,0,0,0,0,0,0,,abstractmethod,Get the current server time as a high resolution timestamp!
+LangChain,langchain_core/indexing/base.py,RecordManager,aget_time,88,0,1,0,0,0,0,0,0,0,,abstractmethod,Asynchronously get the current server time as a high resolution timestamp.
+LangChain,langchain_core/indexing/base.py,RecordManager,update,99,0,0,0,0,0,0,0,0,0,"keys,group_ids,time_at_least",abstractmethod,Upsert records into the database.
+LangChain,langchain_core/indexing/base.py,RecordManager,aupdate,127,0,1,0,0,0,0,0,0,0,"keys,group_ids,time_at_least",abstractmethod,Asynchronously upsert records into the database.
+LangChain,langchain_core/indexing/base.py,RecordManager,exists,155,0,0,0,0,0,0,0,0,0,keys,abstractmethod,Check if the provided keys exist in the database.
+LangChain,langchain_core/indexing/base.py,RecordManager,aexists,166,0,1,0,0,0,0,0,0,0,keys,abstractmethod,Asynchronously check if the provided keys exist in the database.
+LangChain,langchain_core/indexing/base.py,RecordManager,list_keys,177,0,0,0,0,0,0,0,0,0,"before,after,group_ids,limit",abstractmethod,List records in the database based on the provided filters.
+LangChain,langchain_core/indexing/base.py,RecordManager,alist_keys,198,0,1,0,0,0,0,0,0,0,"before,after,group_ids,limit",abstractmethod,Asynchronously list records in the database based on the provided filters.
+LangChain,langchain_core/indexing/base.py,RecordManager,delete_keys,219,0,0,0,0,0,0,0,0,0,keys,abstractmethod,Delete specified records from the database.
+LangChain,langchain_core/indexing/base.py,RecordManager,adelete_keys,227,0,1,0,0,0,0,0,0,0,keys,abstractmethod,Asynchronously delete specified records from the database.
+LangChain,langchain_core/indexing/base.py,InMemoryRecordManager,create_schema,255,0,0,0,0,0,1,1,0,0,,,In-memory schema creation is simply ensuring the structure is initialized.
+LangChain,langchain_core/indexing/base.py,InMemoryRecordManager,acreate_schema,258,0,1,0,0,0,1,1,0,0,,,In-memory schema creation is simply ensuring the structure is initialized.
+LangChain,langchain_core/indexing/base.py,InMemoryRecordManager,get_time,262,0,0,0,0,0,0,0,0,0,,override,
+LangChain,langchain_core/indexing/base.py,InMemoryRecordManager,aget_time,266,0,1,0,0,0,0,0,0,0,,override,
+LangChain,langchain_core/indexing/base.py,InMemoryRecordManager,update,269,0,0,0,0,0,0,0,0,0,"keys,group_ids,time_at_least",,Upsert records into the database.
+LangChain,langchain_core/indexing/base.py,InMemoryRecordManager,aupdate,306,0,1,0,0,0,0,0,0,0,"keys,group_ids,time_at_least",,Async upsert records into the database.
+LangChain,langchain_core/indexing/base.py,InMemoryRecordManager,exists,330,0,0,0,0,0,0,0,0,0,keys,,Check if the provided keys exist in the database.
+LangChain,langchain_core/indexing/base.py,InMemoryRecordManager,aexists,341,0,1,0,0,0,0,0,0,0,keys,,Async check if the provided keys exist in the database.
+LangChain,langchain_core/indexing/base.py,InMemoryRecordManager,list_keys,352,0,0,0,0,0,0,0,0,0,"before,after,group_ids,limit",,List records in the database based on the provided filters.
+LangChain,langchain_core/indexing/base.py,InMemoryRecordManager,alist_keys,388,0,1,0,0,0,0,0,0,0,"before,after,group_ids,limit",,Async list records in the database based on the provided filters.
+LangChain,langchain_core/indexing/base.py,InMemoryRecordManager,delete_keys,415,0,0,0,0,0,0,0,0,0,keys,,Delete specified records from the database.
+LangChain,langchain_core/indexing/base.py,InMemoryRecordManager,adelete_keys,425,0,1,0,0,0,0,0,0,0,keys,,Async delete specified records from the database.
+LangChain,langchain_core/indexing/base.py,DocumentIndex,upsert,514,0,0,0,0,0,0,0,0,0,items,abc.abstractmethod,Upsert documents into the index.
+LangChain,langchain_core/indexing/base.py,DocumentIndex,aupsert,535,0,1,0,0,0,0,0,0,0,items,,Add or update documents in the `VectorStore`. Async version of `upsert`.
+LangChain,langchain_core/indexing/base.py,DocumentIndex,delete,565,0,0,0,0,0,0,0,0,0,ids,abc.abstractmethod,Delete by IDs or other criteria.
+LangChain,langchain_core/indexing/base.py,DocumentIndex,adelete,581,0,1,0,0,0,0,0,0,0,ids,,Delete by IDs or other criteria. Async variant.
+LangChain,langchain_core/indexing/base.py,DocumentIndex,get,605,0,0,0,0,0,0,0,0,0,ids,abc.abstractmethod,Get documents by id.
+LangChain,langchain_core/indexing/base.py,DocumentIndex,aget,631,0,1,0,0,0,0,0,0,0,ids,,Get documents by id.
+LangChain,langchain_core/indexing/in_memory.py,InMemoryDocumentIndex,upsert,32,0,0,0,0,0,0,0,0,0,items,override,Upsert documents into the index.
+LangChain,langchain_core/indexing/in_memory.py,InMemoryDocumentIndex,delete,61,0,0,0,0,0,0,0,0,0,ids,override,Delete by IDs.
+LangChain,langchain_core/indexing/in_memory.py,InMemoryDocumentIndex,get,90,0,0,0,0,0,0,0,0,0,ids,override,
+LangChain,langchain_core/tracers/log_stream.py,LogStreamCallbackHandler,send,307,0,0,0,1,1,0,2,0,0,,,"Send a patch to the stream, return `False` if the stream is closed."
+LangChain,langchain_core/tracers/log_stream.py,LogStreamCallbackHandler,tap_output_aiter,323,0,1,0,1,1,0,2,0,0,"run_id,output",,Tap an output async iterator to stream its values to the log.
+LangChain,langchain_core/tracers/log_stream.py,LogStreamCallbackHandler,tap_output_iter,356,0,0,0,1,1,0,2,0,0,"run_id,output",,Tap an output iterator to stream its values to the log.
+LangChain,langchain_core/tracers/log_stream.py,LogStreamCallbackHandler,include_run,387,0,0,1,1,1,0,3,1,0,run,,Check if a `Run` should be included in the log.
+LangChain,langchain_core/tracers/memory_stream.py,_SendStream,send,90,0,1,0,0,0,0,0,0,0,item,,Schedule the item to be written to the queue using the original loop.
+LangChain,langchain_core/tracers/memory_stream.py,_SendStream,send_nowait,100,0,0,0,0,0,0,0,0,0,item,,Schedule the item to be written to the queue using the original loop.
+LangChain,langchain_core/tracers/memory_stream.py,_SendStream,aclose,118,0,1,0,0,0,0,0,0,0,,,Async schedule the done object write the queue using the original loop.
+LangChain,langchain_core/tracers/memory_stream.py,_SendStream,close,122,0,0,0,0,0,0,0,0,0,,,Schedule the done object write the queue using the original loop.
+LangChain,langchain_core/tracers/memory_stream.py,_MemoryStream,get_send_stream,184,0,0,0,0,0,0,0,0,0,,,Get a writer for the channel.
+LangChain,langchain_core/tracers/memory_stream.py,_MemoryStream,get_receive_stream,194,0,0,0,0,0,0,0,0,0,,,Get a reader for the channel.
+LangChain,langchain_core/tracers/evaluation.py,,wait_for_all_evaluators,31,0,0,0,0,0,0,0,0,0,,,Wait for all tracers to finish.
+LangChain,langchain_core/tracers/evaluation.py,EvaluatorCallbackHandler,wait_for_futures,224,0,0,0,1,1,0,2,0,0,,,Wait for all futures to complete.
+LangChain,langchain_core/tracers/_streaming.py,_StreamingCallbackHandler,tap_output_aiter,22,0,0,0,1,1,0,2,0,0,"run_id,output",,Used for internal astream_log and astream events implementations.
+LangChain,langchain_core/tracers/_streaming.py,_StreamingCallbackHandler,tap_output_iter,27,0,0,0,1,1,0,2,0,0,"run_id,output",,Used for internal astream_log and astream events implementations.
+LangChain,langchain_core/tracers/event_stream.py,_AstreamEventsCallbackHandler,tap_output_aiter,179,0,1,0,1,1,0,2,0,0,"run_id,output",,Tap the output aiter.
+LangChain,langchain_core/tracers/event_stream.py,_AstreamEventsCallbackHandler,tap_output_iter,234,0,0,0,1,1,0,2,0,0,"run_id,output",,Tap the output iter.
+LangChain,langchain_core/tracers/event_stream.py,_AstreamEventsCallbackHandler,on_chat_model_start,318,0,1,1,1,1,0,3,1,1,"serialized,messages,run_id,tags,parent_run_id,metadata,name",override,Start a trace for a chat model run.
+LangChain,langchain_core/tracers/event_stream.py,_AstreamEventsCallbackHandler,on_llm_start,360,0,1,1,1,1,1,4,1,1,"serialized,prompts,run_id,tags,parent_run_id,metadata,name",override,Start a trace for a (non-chat model) LLM run.
+LangChain,langchain_core/tracers/event_stream.py,_AstreamEventsCallbackHandler,on_custom_event,404,0,1,1,1,1,0,3,1,1,"name,data,run_id,tags,metadata",override,Generate a custom astream event.
+LangChain,langchain_core/tracers/event_stream.py,_AstreamEventsCallbackHandler,on_llm_new_token,427,0,1,1,1,1,0,3,1,1,"token,chunk,run_id,parent_run_id",override,Run on new output token.
+LangChain,langchain_core/tracers/event_stream.py,_AstreamEventsCallbackHandler,on_llm_end,489,0,1,1,1,1,0,3,1,1,"response,run_id",override,End a trace for a model run.
+LangChain,langchain_core/tracers/event_stream.py,_AstreamEventsCallbackHandler,on_chain_start,549,0,1,1,1,1,1,4,1,1,"serialized,inputs,run_id,tags,parent_run_id,metadata,run_type,name",,Start a trace for a chain run.
+LangChain,langchain_core/tracers/event_stream.py,_AstreamEventsCallbackHandler,on_chain_end,598,0,1,1,1,1,1,4,1,1,"outputs,run_id,inputs",override,End a trace for a chain run.
+LangChain,langchain_core/tracers/event_stream.py,_AstreamEventsCallbackHandler,on_tool_start,655,0,1,1,1,1,1,4,1,1,"serialized,input_str,run_id,tags,parent_run_id,metadata,name,inputs",override,Start a trace for a tool run.
+LangChain,langchain_core/tracers/event_stream.py,_AstreamEventsCallbackHandler,on_tool_error,698,0,1,1,1,1,1,4,1,1,"error,run_id,parent_run_id,tags",override,Run when tool errors.
+LangChain,langchain_core/tracers/event_stream.py,_AstreamEventsCallbackHandler,on_tool_end,731,0,1,1,1,1,1,4,1,1,"output,run_id",override,End a trace for a tool run.
+LangChain,langchain_core/tracers/event_stream.py,_AstreamEventsCallbackHandler,on_retriever_start,752,0,1,1,1,1,0,3,1,1,"serialized,query,run_id,parent_run_id,tags,metadata,name",override,Run when `Retriever` starts running.
+LangChain,langchain_core/tracers/event_stream.py,_AstreamEventsCallbackHandler,on_retriever_end,796,0,1,1,1,1,0,3,1,1,"documents,run_id",override,Run when `Retriever` ends running.
+LangChain,langchain_core/tracers/context.py,,tracing_v2_enabled,41,0,0,0,1,0,1,2,0,0,"project_name,example_id,tags,client,address",contextmanager,Instruct LangChain to log all runs in context to LangSmith.
+LangChain,langchain_core/tracers/context.py,,collect_runs,94,0,0,1,1,0,0,2,1,0,,contextmanager,Collect all run traces in context.
+LangChain,langchain_core/tracers/context.py,,register_configure_hook,182,0,0,0,0,1,0,1,0,0,"context_var,inheritable,handle_class,env_var",,Register a configure hook.
+LangChain,langchain_core/tracers/stdout.py,,try_json_stringify,14,0,0,0,0,0,0,0,0,0,"obj,fallback",,Try to stringify an object to JSON.
+LangChain,langchain_core/tracers/stdout.py,,elapsed,30,0,0,0,0,0,0,0,0,0,run,,Get the elapsed time of a run.
+LangChain,langchain_core/tracers/stdout.py,FunctionCallbackHandler,get_parents,69,0,0,0,1,1,0,2,0,0,run,,Get the parents of a run.
+LangChain,langchain_core/tracers/stdout.py,FunctionCallbackHandler,get_breadcrumbs,89,0,0,0,1,1,0,2,0,0,run,,Get the breadcrumbs of a run.
+LangChain,langchain_core/tracers/langchain.py,,log_error_once,59,0,0,1,1,0,0,2,1,0,"method,exception",,Log an error once.
+LangChain,langchain_core/tracers/langchain.py,,wait_for_all_tracers,72,0,0,0,0,0,0,0,0,0,,,Wait for all tracers to finish.
+LangChain,langchain_core/tracers/langchain.py,,get_client,78,0,0,0,0,0,0,0,0,0,,,Get the client.
+LangChain,langchain_core/tracers/langchain.py,LangChainTracer,copy_with_metadata_defaults,191,0,0,0,0,0,0,0,0,0,"metadata,tags",,Return a new tracer with merged tracer-only defaults.
+LangChain,langchain_core/tracers/langchain.py,LangChainTracer,on_chat_model_start,263,0,0,1,1,0,0,2,1,1,"serialized,messages,run_id,tags,parent_run_id,metadata,name",,Start a trace for an LLM run.
+LangChain,langchain_core/tracers/langchain.py,LangChainTracer,get_run_url,319,0,0,1,0,0,0,1,0,0,,,Get the LangSmith root run URL.
+LangChain,langchain_core/tracers/langchain.py,LangChainTracer,wait_for_futures,495,0,0,0,0,0,0,0,0,0,,,Wait for the given futures to complete.
+LangChain,langchain_core/tracers/_compat.py,,run_to_dict,24,0,0,1,0,0,0,1,0,0,run,,"Convert run to dict, compatible with both Pydantic v1 and v2."
+LangChain,langchain_core/tracers/_compat.py,,run_copy,39,0,0,1,0,0,0,1,0,0,run,,"Copy run, compatible with both Pydantic v1 and v2."
+LangChain,langchain_core/tracers/_compat.py,,run_construct,54,0,0,1,0,0,0,1,0,0,,,"Construct run without validation, compatible with both Pydantic v1 and v2."
+LangChain,langchain_core/tracers/_compat.py,,pydantic_to_dict,68,0,0,0,0,0,0,0,0,0,obj,,"Convert any Pydantic model to dict, compatible with both v1 and v2."
+LangChain,langchain_core/tracers/_compat.py,,pydantic_copy,83,0,0,0,0,0,0,0,0,0,obj,,"Copy any Pydantic model, compatible with both v1 and v2."
+LangChain,langchain_core/tracers/base.py,BaseTracer,on_chat_model_start,61,0,0,1,1,1,0,3,1,1,"serialized,messages,run_id,tags,parent_run_id,metadata,name",,Start a trace for a chat model run.
+LangChain,langchain_core/tracers/base.py,BaseTracer,on_llm_start,108,0,0,1,1,1,1,4,1,1,"serialized,prompts,run_id,tags,parent_run_id,metadata,name",,Start a trace for an LLM run.
+LangChain,langchain_core/tracers/base.py,BaseTracer,on_llm_new_token,150,0,0,1,1,1,0,3,1,1,"token,chunk,run_id,parent_run_id",override,Run on new LLM token.
+LangChain,langchain_core/tracers/base.py,BaseTracer,on_retry,185,0,0,1,1,1,0,3,1,1,"retry_state,run_id",override,Run on retry.
+LangChain,langchain_core/tracers/base.py,BaseTracer,on_llm_end,208,0,0,1,1,1,0,3,1,1,"response,run_id",override,End a trace for an LLM or chat model run.
+LangChain,langchain_core/tracers/base.py,BaseTracer,on_llm_error,234,0,0,1,1,1,0,3,1,1,"error,run_id",,Handle an error for an LLM run.
+LangChain,langchain_core/tracers/base.py,BaseTracer,on_chain_start,261,0,0,1,1,1,1,4,1,1,"serialized,inputs,run_id,tags,parent_run_id,metadata,run_type,name",override,Start a trace for a chain run.
+LangChain,langchain_core/tracers/base.py,BaseTracer,on_chain_end,306,0,0,1,1,1,1,4,1,1,"outputs,run_id,inputs",override,End a trace for a chain run.
+LangChain,langchain_core/tracers/base.py,BaseTracer,on_chain_error,335,0,0,1,1,1,1,4,1,1,"error,inputs,run_id",override,Handle an error for a chain run.
+LangChain,langchain_core/tracers/base.py,BaseTracer,on_tool_start,363,0,0,1,1,1,1,4,1,1,"serialized,input_str,run_id,tags,parent_run_id,metadata,name,inputs",,Start a trace for a tool run.
+LangChain,langchain_core/tracers/base.py,BaseTracer,on_tool_end,408,0,0,1,1,1,1,4,1,1,"output,run_id",override,End a trace for a tool run.
+LangChain,langchain_core/tracers/base.py,BaseTracer,on_tool_error,428,0,0,1,1,1,1,4,1,1,"error,run_id",override,Handle an error for a tool run.
+LangChain,langchain_core/tracers/base.py,BaseTracer,on_retriever_start,453,0,0,1,1,1,0,3,1,1,"serialized,query,run_id,parent_run_id,tags,metadata,name",,Run when the `Retriever` starts running.
+LangChain,langchain_core/tracers/base.py,BaseTracer,on_retriever_error,495,0,0,1,1,1,0,3,1,1,"error,run_id",override,Run when `Retriever` errors.
+LangChain,langchain_core/tracers/base.py,BaseTracer,on_retriever_end,521,0,0,1,1,1,0,3,1,1,"documents,run_id",override,Run when the `Retriever` ends running.
+LangChain,langchain_core/tracers/base.py,AsyncBaseTracer,on_chat_model_start,592,0,1,1,1,1,0,3,1,1,"serialized,messages,run_id,parent_run_id,tags,metadata,name",override,
+LangChain,langchain_core/tracers/base.py,AsyncBaseTracer,on_llm_start,622,0,1,1,1,1,1,4,1,1,"serialized,prompts,run_id,parent_run_id,tags,metadata",override,
+LangChain,langchain_core/tracers/base.py,AsyncBaseTracer,on_llm_new_token,646,0,1,1,1,1,0,3,1,1,"token,chunk,run_id,parent_run_id",override,
+LangChain,langchain_core/tracers/base.py,AsyncBaseTracer,on_retry,664,0,1,1,1,1,0,3,1,1,"retry_state,run_id",override,
+LangChain,langchain_core/tracers/base.py,AsyncBaseTracer,on_llm_end,677,0,1,1,1,1,0,3,1,1,"response,run_id,parent_run_id,tags",override,End a trace for an LLM or chat model run.
+LangChain,langchain_core/tracers/base.py,AsyncBaseTracer,on_llm_error,702,0,1,1,1,1,0,3,1,1,"error,run_id,parent_run_id,tags",override,
+LangChain,langchain_core/tracers/base.py,AsyncBaseTracer,on_chain_start,719,0,1,1,1,1,1,4,1,1,"serialized,inputs,run_id,tags,parent_run_id,metadata,run_type,name",override,
+LangChain,langchain_core/tracers/base.py,AsyncBaseTracer,on_chain_end,747,0,1,1,1,1,1,4,1,1,"outputs,run_id,inputs",override,
+LangChain,langchain_core/tracers/base.py,AsyncBaseTracer,on_chain_error,764,0,1,1,1,1,1,4,1,1,"error,inputs,run_id",override,
+LangChain,langchain_core/tracers/base.py,AsyncBaseTracer,on_tool_start,781,0,1,1,1,1,1,4,1,1,"serialized,input_str,run_id,tags,parent_run_id,metadata,name,inputs",override,
+LangChain,langchain_core/tracers/base.py,AsyncBaseTracer,on_tool_end,808,0,1,1,1,1,1,4,1,1,"output,run_id",override,
+LangChain,langchain_core/tracers/base.py,AsyncBaseTracer,on_tool_error,823,0,1,1,1,1,1,4,1,1,"error,run_id,parent_run_id,tags",override,
+LangChain,langchain_core/tracers/base.py,AsyncBaseTracer,on_retriever_start,840,0,1,1,1,1,0,3,1,1,"serialized,query,run_id,parent_run_id,tags,metadata,name",override,
+LangChain,langchain_core/tracers/base.py,AsyncBaseTracer,on_retriever_error,868,0,1,1,1,1,0,3,1,1,"error,run_id,parent_run_id,tags",override,
+LangChain,langchain_core/tracers/base.py,AsyncBaseTracer,on_retriever_end,888,0,1,1,1,1,0,3,1,1,"documents,run_id,parent_run_id,tags",override,
+LangChain,langchain_core/outputs/generation.py,Generation,is_lc_serializable,41,0,0,0,0,0,0,0,0,0,,classmethod,Return `True` as this class is serializable.
+LangChain,langchain_core/outputs/generation.py,Generation,get_lc_namespace,46,0,0,0,0,0,1,1,0,0,,classmethod,Get the namespace of the LangChain object.
+LangChain,langchain_core/outputs/chat_generation.py,ChatGeneration,set_text,45,0,0,0,0,0,0,0,0,0,,model_validator,Set the text attribute to be the contents of the message.
+LangChain,langchain_core/outputs/chat_generation.py,,merge_chat_generation_chunks,130,0,0,0,0,0,0,0,0,0,chunks,,Merge a list of `ChatGenerationChunk`s into a single `ChatGenerationChunk`.
+LangChain,langchain_core/outputs/llm_result.py,LLMResult,flatten,60,0,0,0,0,0,0,0,0,0,,,Flatten generations into a single list.

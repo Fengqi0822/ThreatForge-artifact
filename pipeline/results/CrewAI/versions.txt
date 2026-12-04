@@ -1,0 +1,12 @@
+crewai 0.177.0  (basis: pinned commit 1a96ed7b, src/crewai/__init__.py __version__ = 0.177.0)
+python 3.13.5
+venv: pipeline/.venv-crewai-pin  (pip install crewai==0.177.0, resolved 2026-12-01)
+chromadb==1.5.9
+crewai==0.177.0
+instructor==1.18.0
+litellm==1.74.9
+onnxruntime==1.22.0
+openai==3.61.0
+pydantic==2.14.4
+
+note: unpinned 'pip install crewai' resolved to crewai 1.15.47 (pipeline/.venv-crewai, 168 event classes); not used for these results.

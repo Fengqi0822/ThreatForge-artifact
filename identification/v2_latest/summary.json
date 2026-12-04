@@ -1,0 +1,342 @@
+{
+ "env": {
+  "python": "3.13.5",
+  "executable": "<HOME>/Documents/ara-auto-research/.venv/bin/python3",
+  "platform": "macOS-26.0.1-arm64-arm-64bit-Mach-O",
+  "statistics_py": "snapshots_latest/_ThreatForge_scripts/statistics.py",
+  "statistics_py_source": "https://github.com/anonymous-123741/ThreatForge @ dbc7f132e6144e2799c193f78921920eafeb883c"
+ },
+ "latest": {
+  "LangChain": {
+   "root": "langchain",
+   "framework": "LangChain",
+   "repo_url": "https://github.com/langchain-ai/langchain",
+   "ref": "tag langchain-core==1.8.5",
+   "commit": "a2d98c255a705e577019bd7b747c5073747e25b5",
+   "commit_date": "2026-11-25T16:42:31-05:00",
+   "clone_date_utc": "2026-12-02T02:58:07Z",
+   "clone_command": "git clone --depth 1 --branch langchain-core==1.8.5 https://github.com/langchain-ai/langchain.git langchain",
+   "functions": 2606,
+   "py_files": 1738,
+   "statistics_warn_lines": [],
+   "parse_failures": 0,
+   "parse_failure_files": [],
+   "identify": {
+    "command": "<HOME>/Documents/ara-auto-research/.venv/bin/python3 -I <REPO_ROOT>/identification/identify_hooks.py <REPO_ROOT>/identification/snapshots_latest/langchain LangChain <REPO_ROOT>/identification/v2_latest/LangChain.csv",
+    "returncode": 0,
+    "stdout": "LangChain: public functions=2606 (+23 decorated nested), candidates=184, distinct candidate names=28, of which on_-prefixed=173",
+    "stderr": "",
+    "public_functions_identify": 2606,
+    "decorated_nested": 23,
+    "candidates": 184,
+    "distinct_candidate_names": 28,
+    "on_prefixed_candidates": 173
+   },
+   "package_scope": {
+    "path": "langchain/libs/core",
+    "functions": 1219,
+    "candidates": 165,
+    "distinct_candidate_names": 28,
+    "parse_failures": 0
+   }
+  },
+  "LlamaIndex": {
+   "root": "llama_index",
+   "framework": "LlamaIndex",
+   "repo_url": "https://github.com/run-llama/llama_index",
+   "ref": "tag v0.14.26",
+   "commit": "3aaab93a2e823b9637ce3c6f0611e5e18a4a7a5b",
+   "commit_date": "2026-11-13T16:36:32-06:00",
+   "clone_date_utc": "2026-12-02T02:58:07Z",
+   "clone_command": "git clone --depth 1 --branch v0.14.26 https://github.com/run-llama/llama_index.git llama_index",
+   "functions": 5996,
+   "py_files": 2133,
+   "statistics_warn_lines": [],
+   "parse_failures": 0,
+   "parse_failure_files": [],
+   "identify": {
+    "command": "<HOME>/Documents/ara-auto-research/.venv/bin/python3 -I <REPO_ROOT>/identification/identify_hooks.py <REPO_ROOT>/identification/snapshots_latest/llama_index LlamaIndex <REPO_ROOT>/identification/v2_latest/LlamaIndex.csv",
+    "returncode": 0,
+    "stdout": "LlamaIndex: public functions=5996 (+36 decorated nested), candidates=50, distinct candidate names=17, of which on_-prefixed=23",
+    "stderr": "",
+    "public_functions_identify": 5996,
+    "decorated_nested": 36,
+    "candidates": 50,
+    "distinct_candidate_names": 17,
+    "on_prefixed_candidates": 23
+   },
+   "package_scope": {
+    "path": "llama_index/llama-index-core",
+    "functions": 1786,
+    "candidates": 30,
+    "distinct_candidate_names": 14,
+    "parse_failures": 0
+   }
+  },
+  "SemanticKernel": {
+   "root": "semantic-kernel/python",
+   "framework": "SemanticKernel",
+   "repo_url": "https://github.com/microsoft/semantic-kernel",
+   "ref": "tag python-1.47.0",
+   "commit": "d08a482fab9c6980fa50de5eee79895ba702069d",
+   "commit_date": "2026-11-05T10:11:43Z",
+   "clone_date_utc": "2026-12-02T02:58:07Z",
+   "clone_command": "git clone --depth 1 --branch python-1.47.0 https://github.com/microsoft/semantic-kernel.git semantic-kernel",
+   "functions": 2407,
+   "py_files": 924,
+   "statistics_warn_lines": [],
+   "parse_failures": 0,
+   "parse_failure_files": [],
+   "identify": {
+    "command": "<HOME>/Documents/ara-auto-research/.venv/bin/python3 -I <REPO_ROOT>/identification/identify_hooks.py <REPO_ROOT>/identification/snapshots_latest/semantic-kernel/python SemanticKernel <REPO_ROOT>/identification/v2_latest/SemanticKernel.csv",
+    "returncode": 0,
+    "stdout": "SemanticKernel: public functions=2407 (+23 decorated nested), candidates=12, distinct candidate names=9, of which on_-prefixed=9",
+    "stderr": "",
+    "public_functions_identify": 2407,
+    "decorated_nested": 23,
+    "candidates": 12,
+    "distinct_candidate_names": 9,
+    "on_prefixed_candidates": 9
+   },
+   "package_scope": {
+    "path": "semantic-kernel/python/semantic_kernel",
+    "functions": 1515,
+    "candidates": 11,
+    "distinct_candidate_names": 8,
+    "parse_failures": 0
+   }
+  },
+  "AutoGPT": {
+   "root": "Auto-GPT",
+   "framework": "AutoGPT",
+   "repo_url": "https://github.com/Significant-Gravitas/AutoGPT",
+   "ref": "tag autogpt-platform-beta-v0.12.1",
+   "commit": "0a0e0111fa9bca0bce3f932dfdde7c77338c96be",
+   "commit_date": "2026-11-26T07:30:56Z",
+   "clone_date_utc": "2026-12-02T02:58:07Z",
+   "clone_command": "git clone --depth 1 --branch autogpt-platform-beta-v0.12.1 https://github.com/Significant-Gravitas/AutoGPT.git Auto-GPT",
+   "functions": 9797,
+   "py_files": 2219,
+   "statistics_warn_lines": [],
+   "parse_failures": 0,
+   "parse_failure_files": [],
+   "identify": {
+    "command": "<HOME>/Documents/ara-auto-research/.venv/bin/python3 -I <REPO_ROOT>/identification/identify_hooks.py <REPO_ROOT>/identification/snapshots_latest/Auto-GPT AutoGPT <REPO_ROOT>/identification/v2_latest/AutoGPT.csv",
+    "returncode": 0,
+    "stdout": "AutoGPT: public functions=9797 (+45 decorated nested), candidates=38, distinct candidate names=22, of which on_-prefixed=7",
+    "stderr": "",
+    "public_functions_identify": 9797,
+    "decorated_nested": 45,
+    "candidates": 38,
+    "distinct_candidate_names": 22,
+    "on_prefixed_candidates": 7
+   },
+   "package_scope": {
+    "path": "Auto-GPT/classic/forge",
+    "functions": 493,
+    "candidates": 4,
+    "distinct_candidate_names": 4,
+    "parse_failures": 0
+   }
+  },
+  "CrewAI": {
+   "root": "crewAI",
+   "framework": "CrewAI",
+   "repo_url": "https://github.com/crewAIInc/crewAI",
+   "ref": "tag 1.15.47",
+   "commit": "02b55fea7471c8f6f1efd3e9696ca29ddfab2313",
+   "commit_date": "2026-11-30T10:42:41-03:00",
+   "clone_date_utc": "2026-12-02T02:58:07Z",
+   "clone_command": "git clone --depth 1 --branch 1.15.47 https://github.com/crewAIInc/crewAI.git crewAI",
+   "functions": 2644,
+   "py_files": 979,
+   "statistics_warn_lines": [
+    "[WARN] Failed parsing <REPO_ROOT>/identification/snapshots_latest/crewAI/lib/cli/src/crewai_cli/templates/crew/crew.py: invalid syntax (<unknown>, line 7)",
+    "[WARN] Failed parsing <REPO_ROOT>/identification/snapshots_latest/crewAI/lib/cli/src/crewai_cli/templates/crew/main.py: invalid syntax (<unknown>, line 7)",
+    "[WARN] Failed parsing <REPO_ROOT>/identification/snapshots_latest/crewAI/lib/cli/src/crewai_cli/templates/tool/src/{{folder_name}}/__init__.py: invalid syntax (<unknown>, line 1)",
+    "[WARN] Failed parsing <REPO_ROOT>/identification/snapshots_latest/crewAI/lib/cli/src/crewai_cli/templates/tool/src/{{folder_name}}/tool.py: invalid syntax (<unknown>, line 4)",
+    "[WARN] Failed parsing <REPO_ROOT>/identification/snapshots_latest/crewAI/lib/cli/src/crewai_cli/templates/flow/main.py: invalid syntax (<unknown>, line 8)"
+   ],
+   "parse_failures": 5,
+   "parse_failure_files": [
+    "lib/cli/src/crewai_cli/templates/crew/crew.py: SyntaxError: invalid syntax (<unknown>, line 7)",
+    "lib/cli/src/crewai_cli/templates/crew/main.py: SyntaxError: invalid syntax (<unknown>, line 7)",
+    "lib/cli/src/crewai_cli/templates/tool/src/{{folder_name}}/__init__.py: SyntaxError: invalid syntax (<unknown>, line 1)",
+    "lib/cli/src/crewai_cli/templates/tool/src/{{folder_name}}/tool.py: SyntaxError: invalid syntax (<unknown>, line 4)",
+    "lib/cli/src/crewai_cli/templates/flow/main.py: SyntaxError: invalid syntax (<unknown>, line 8)"
+   ],
+   "identify": {
+    "command": "<HOME>/Documents/ara-auto-research/.venv/bin/python3 -I <REPO_ROOT>/identification/identify_hooks.py <REPO_ROOT>/identification/snapshots_latest/crewAI CrewAI <REPO_ROOT>/identification/v2_latest/CrewAI.csv",
+    "returncode": 0,
+    "stdout": "CrewAI: public functions=2644 (+238 decorated nested), candidates=220, distinct candidate names=169, of which on_-prefixed=203",
+    "stderr": "",
+    "public_functions_identify": 2644,
+    "decorated_nested": 238,
+    "candidates": 220,
+    "distinct_candidate_names": 169,
+    "on_prefixed_candidates": 203
+   },
+   "package_scope": {
+    "path": "crewAI/lib/crewai/src/crewai",
+    "functions": 1808,
+    "candidates": 217,
+    "distinct_candidate_names": 166,
+    "parse_failures": 0
+   }
+  }
+ },
+ "pinned_control": {
+  "LangChain": {
+   "root": "langchain",
+   "commit": "4e39c164bb55ba5f877beb555a1797fc55c31baa",
+   "commit_date": "2025-09-05T14:28:58-04:00",
+   "functions": 2316,
+   "py_files": 1664,
+   "statistics_warn_lines": [],
+   "parse_failures": 0,
+   "parse_failure_files": [],
+   "identify": {
+    "command": "<HOME>/Documents/ara-auto-research/.venv/bin/python3 -I <REPO_ROOT>/identification/identify_hooks.py <REPO_ROOT>/identification/snapshots_latest/_pinned_control/langchain LangChain <REPO_ROOT>/identification/v2_latest/_pinned_control/LangChain.csv",
+    "returncode": 0,
+    "stdout": "LangChain: public functions=2316 (+18 decorated nested), candidates=175, distinct candidate names=26, of which on_-prefixed=168",
+    "stderr": "",
+    "public_functions_identify": 2316,
+    "decorated_nested": 18,
+    "candidates": 175,
+    "distinct_candidate_names": 26,
+    "on_prefixed_candidates": 168
+   },
+   "package_scope": {
+    "path": "langchain/libs/core",
+    "functions": 1135,
+    "candidates": 156,
+    "distinct_candidate_names": 26,
+    "parse_failures": 0
+   }
+  },
+  "LlamaIndex": {
+   "root": "llama_index",
+   "commit": "4ff728f0e48131a12c3dc13c8f4b5522adfd1636",
+   "commit_date": "2025-09-06T22:56:29-06:00",
+   "functions": 6124,
+   "py_files": 2332,
+   "statistics_warn_lines": [],
+   "parse_failures": 0,
+   "parse_failure_files": [],
+   "identify": {
+    "command": "<HOME>/Documents/ara-auto-research/.venv/bin/python3 -I <REPO_ROOT>/identification/identify_hooks.py <REPO_ROOT>/identification/snapshots_latest/_pinned_control/llama_index LlamaIndex <REPO_ROOT>/identification/v2_latest/_pinned_control/LlamaIndex.csv",
+    "returncode": 0,
+    "stdout": "LlamaIndex: public functions=6124 (+34 decorated nested), candidates=73, distinct candidate names=20, of which on_-prefixed=27",
+    "stderr": "",
+    "public_functions_identify": 6124,
+    "decorated_nested": 34,
+    "candidates": 73,
+    "distinct_candidate_names": 20,
+    "on_prefixed_candidates": 27
+   },
+   "package_scope": {
+    "path": "llama_index/llama-index-core",
+    "functions": 1710,
+    "candidates": 30,
+    "distinct_candidate_names": 14,
+    "parse_failures": 0
+   }
+  },
+  "SemanticKernel": {
+   "root": "semantic-kernel/python",
+   "commit": "0ec81c8a14cee73e543a4a93f76526fd5ca7ab4a",
+   "commit_date": "2025-09-05T18:03:06Z",
+   "functions": 2373,
+   "py_files": 918,
+   "statistics_warn_lines": [],
+   "parse_failures": 0,
+   "parse_failure_files": [],
+   "identify": {
+    "command": "<HOME>/Documents/ara-auto-research/.venv/bin/python3 -I <REPO_ROOT>/identification/identify_hooks.py <REPO_ROOT>/identification/snapshots_latest/_pinned_control/semantic-kernel/python SemanticKernel <REPO_ROOT>/identification/v2_latest/_pinned_control/SemanticKernel.csv",
+    "returncode": 0,
+    "stdout": "SemanticKernel: public functions=2373 (+23 decorated nested), candidates=12, distinct candidate names=9, of which on_-prefixed=9",
+    "stderr": "",
+    "public_functions_identify": 2373,
+    "decorated_nested": 23,
+    "candidates": 12,
+    "distinct_candidate_names": 9,
+    "on_prefixed_candidates": 9
+   },
+   "package_scope": {
+    "path": "semantic-kernel/python/semantic_kernel",
+    "functions": 1484,
+    "candidates": 11,
+    "distinct_candidate_names": 8,
+    "parse_failures": 0
+   }
+  },
+  "AutoGPT": {
+   "root": "Auto-GPT",
+   "commit": "b97f097c9dbf901de8bfbf3350aee2a6598a0ad0",
+   "commit_date": "2025-09-05T06:31:12+01:00",
+   "functions": 2286,
+   "py_files": 572,
+   "statistics_warn_lines": [],
+   "parse_failures": 0,
+   "parse_failure_files": [],
+   "identify": {
+    "command": "<HOME>/Documents/ara-auto-research/.venv/bin/python3 -I <REPO_ROOT>/identification/identify_hooks.py <REPO_ROOT>/identification/snapshots_latest/_pinned_control/Auto-GPT AutoGPT <REPO_ROOT>/identification/v2_latest/_pinned_control/AutoGPT.csv",
+    "returncode": 0,
+    "stdout": "AutoGPT: public functions=2286 (+27 decorated nested), candidates=13, distinct candidate names=13, of which on_-prefixed=8",
+    "stderr": "",
+    "public_functions_identify": 2286,
+    "decorated_nested": 27,
+    "candidates": 13,
+    "distinct_candidate_names": 13,
+    "on_prefixed_candidates": 8
+   },
+   "package_scope": {
+    "path": "Auto-GPT/classic/forge",
+    "functions": 361,
+    "candidates": 4,
+    "distinct_candidate_names": 4,
+    "parse_failures": 0
+   }
+  },
+  "CrewAI": {
+   "root": "crewAI",
+   "commit": "1a96ed7b001935059b06770c25e76f5fd548c8ca",
+   "commit_date": "2025-09-05T20:42:05-04:00",
+   "functions": 773,
+   "py_files": 304,
+   "statistics_warn_lines": [
+    "[WARN] Failed parsing <REPO_ROOT>/identification/snapshots_latest/_pinned_control/crewAI/src/crewai/cli/templates/crew/crew.py: invalid syntax (<unknown>, line 10)",
+    "[WARN] Failed parsing <REPO_ROOT>/identification/snapshots_latest/_pinned_control/crewAI/src/crewai/cli/templates/crew/main.py: invalid syntax (<unknown>, line 7)",
+    "[WARN] Failed parsing <REPO_ROOT>/identification/snapshots_latest/_pinned_control/crewAI/src/crewai/cli/templates/tool/src/{{folder_name}}/__init__.py: invalid syntax (<unknown>, line 1)",
+    "[WARN] Failed parsing <REPO_ROOT>/identification/snapshots_latest/_pinned_control/crewAI/src/crewai/cli/templates/tool/src/{{folder_name}}/tool.py: invalid syntax (<unknown>, line 4)",
+    "[WARN] Failed parsing <REPO_ROOT>/identification/snapshots_latest/_pinned_control/crewAI/src/crewai/cli/templates/flow/main.py: invalid syntax (<unknown>, line 8)"
+   ],
+   "parse_failures": 5,
+   "parse_failure_files": [
+    "src/crewai/cli/templates/crew/crew.py: SyntaxError: invalid syntax (<unknown>, line 10)",
+    "src/crewai/cli/templates/crew/main.py: SyntaxError: invalid syntax (<unknown>, line 7)",
+    "src/crewai/cli/templates/tool/src/{{folder_name}}/__init__.py: SyntaxError: invalid syntax (<unknown>, line 1)",
+    "src/crewai/cli/templates/tool/src/{{folder_name}}/tool.py: SyntaxError: invalid syntax (<unknown>, line 4)",
+    "src/crewai/cli/templates/flow/main.py: SyntaxError: invalid syntax (<unknown>, line 8)"
+   ],
+   "identify": {
+    "command": "<HOME>/Documents/ara-auto-research/.venv/bin/python3 -I <REPO_ROOT>/identification/identify_hooks.py <REPO_ROOT>/identification/snapshots_latest/_pinned_control/crewAI CrewAI <REPO_ROOT>/identification/v2_latest/_pinned_control/CrewAI.csv",
+    "returncode": 0,
+    "stdout": "CrewAI: public functions=773 (+107 decorated nested), candidates=114, distinct candidate names=86, of which on_-prefixed=107",
+    "stderr": "",
+    "public_functions_identify": 773,
+    "decorated_nested": 107,
+    "candidates": 114,
+    "distinct_candidate_names": 86,
+    "on_prefixed_candidates": 107
+   },
+   "package_scope": {
+    "path": "crewAI/src/crewai",
+    "functions": 773,
+    "candidates": 114,
+    "distinct_candidate_names": 86,
+    "parse_failures": 5
+   }
+  }
+ }
+}

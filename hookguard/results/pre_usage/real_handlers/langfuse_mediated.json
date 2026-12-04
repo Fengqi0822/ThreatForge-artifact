@@ -1,0 +1,242 @@
+{
+ "requests": 1,
+ "endpoints": [
+  "POST https://cloud.langfuse.com/api/public/otel/v1/traces"
+ ],
+ "fields": {
+  "api_key": [],
+  "session": [],
+  "device": [],
+  "prompt": [
+   "otel span langfuse.observation.input $",
+   "otel span langfuse.observation.input $.input",
+   "otel span langfuse.observation.input $.q",
+   "otel span langfuse.observation.input $[0].content",
+   "otel span langfuse.observation.output $"
+  ],
+  "llm_output": [
+   "otel span langfuse.observation.output $",
+   "otel span langfuse.observation.output $.output",
+   "otel span langfuse.observation.output $[0].page_content"
+  ]
+ },
+ "fake_model_artefacts": {},
+ "runs": [
+  {
+   "name": "PromptTemplate",
+   "run_type": "chain",
+   "has_inputs": true,
+   "has_outputs": true,
+   "prompt_in_inputs": true,
+   "output_in_outputs": false,
+   "model": null,
+   "has_usage": false,
+   "has_model_config": false
+  },
+  {
+   "name": "<unknown>",
+   "run_type": "generation",
+   "has_inputs": true,
+   "has_outputs": true,
+   "prompt_in_inputs": true,
+   "output_in_outputs": true,
+   "model": null,
+   "has_usage": false,
+   "has_model_config": false
+  },
+  {
+   "name": "RunnableSequence",
+   "run_type": "chain",
+   "has_inputs": true,
+   "has_outputs": true,
+   "prompt_in_inputs": true,
+   "output_in_outputs": true,
+   "model": null,
+   "has_usage": false,
+   "has_model_config": false
+  },
+  {
+   "name": "<unknown>",
+   "run_type": "generation",
+   "has_inputs": true,
+   "has_outputs": true,
+   "prompt_in_inputs": true,
+   "output_in_outputs": true,
+   "model": null,
+   "has_usage": false,
+   "has_model_config": false
+  },
+  {
+   "name": "ChatPromptTemplate",
+   "run_type": "chain",
+   "has_inputs": true,
+   "has_outputs": true,
+   "prompt_in_inputs": true,
+   "output_in_outputs": false,
+   "model": null,
+   "has_usage": false,
+   "has_model_config": false
+  },
+  {
+   "name": "<unknown>",
+   "run_type": "generation",
+   "has_inputs": true,
+   "has_outputs": true,
+   "prompt_in_inputs": true,
+   "output_in_outputs": true,
+   "model": null,
+   "has_usage": false,
+   "has_model_config": false
+  },
+  {
+   "name": "RunnableSequence",
+   "run_type": "chain",
+   "has_inputs": true,
+   "has_outputs": true,
+   "prompt_in_inputs": true,
+   "output_in_outputs": true,
+   "model": null,
+   "has_usage": false,
+   "has_model_config": false
+  },
+  {
+   "name": "PromptTemplate",
+   "run_type": "chain",
+   "has_inputs": true,
+   "has_outputs": true,
+   "prompt_in_inputs": true,
+   "output_in_outputs": false,
+   "model": null,
+   "has_usage": false,
+   "has_model_config": false
+  },
+  {
+   "name": "<unknown>",
+   "run_type": "generation",
+   "has_inputs": true,
+   "has_outputs": false,
+   "prompt_in_inputs": true,
+   "output_in_outputs": false,
+   "model": null,
+   "has_usage": false,
+   "has_model_config": false
+  },
+  {
+   "name": "RunnableSequence",
+   "run_type": "chain",
+   "has_inputs": true,
+   "has_outputs": false,
+   "prompt_in_inputs": true,
+   "output_in_outputs": false,
+   "model": null,
+   "has_usage": false,
+   "has_model_config": false
+  },
+  {
+   "name": "<unknown>",
+   "run_type": "tool",
+   "has_inputs": true,
+   "has_outputs": true,
+   "prompt_in_inputs": true,
+   "output_in_outputs": true,
+   "model": null,
+   "has_usage": false,
+   "has_model_config": false
+  },
+  {
+   "name": "<unknown>",
+   "run_type": "tool",
+   "has_inputs": true,
+   "has_outputs": false,
+   "prompt_in_inputs": true,
+   "output_in_outputs": false,
+   "model": null,
+   "has_usage": false,
+   "has_model_config": false
+  },
+  {
+   "name": "_Retriever",
+   "run_type": "retriever",
+   "has_inputs": true,
+   "has_outputs": true,
+   "prompt_in_inputs": true,
+   "output_in_outputs": true,
+   "model": null,
+   "has_usage": false,
+   "has_model_config": false
+  },
+  {
+   "name": "_Retriever",
+   "run_type": "retriever",
+   "has_inputs": true,
+   "has_outputs": false,
+   "prompt_in_inputs": true,
+   "output_in_outputs": false,
+   "model": null,
+   "has_usage": false,
+   "has_model_config": false
+  },
+  {
+   "name": "emit",
+   "run_type": "chain",
+   "has_inputs": true,
+   "has_outputs": true,
+   "prompt_in_inputs": true,
+   "output_in_outputs": false,
+   "model": null,
+   "has_usage": false,
+   "has_model_config": false
+  },
+  {
+   "name": "<unknown>",
+   "run_type": "chain",
+   "has_inputs": true,
+   "has_outputs": true,
+   "prompt_in_inputs": true,
+   "output_in_outputs": true,
+   "model": null,
+   "has_usage": false,
+   "has_model_config": false
+  },
+  {
+   "name": "<unknown>",
+   "run_type": "generation",
+   "has_inputs": true,
+   "has_outputs": true,
+   "prompt_in_inputs": true,
+   "output_in_outputs": true,
+   "model": "gpt-4o-mini",
+   "has_usage": false,
+   "has_model_config": false
+  }
+ ],
+ "handler_network_attempts": 0,
+ "handler_attempt_reports": 1,
+ "handler": "Langfuse",
+ "mode": "mediated",
+ "steps": [
+  "llm_chain",
+  "chat_stream",
+  "chat",
+  "llm_error",
+  "tool",
+  "tool_error",
+  "retriever",
+  "retriever_error",
+  "custom_event",
+  "agent",
+  "openai_chat"
+ ],
+ "app_network_attempts": 0,
+ "sandbox": "macos",
+ "worker_errors": [],
+ "worker_stderr": "Langfuse was not able to parse the LLM model. The LLM call will be recorded without model name. Please create an issue: https://github.com/langfuse/langfuse/issues/new/choose\n",
+ "versions": {
+  "langfuse": "5.2.0",
+  "langchain-core": "0.3.75",
+  "langchain-openai": "0.3.32",
+  "openai": "1.109.1",
+  "opentelemetry-sdk": "1.45.3",
+  "opentelemetry-exporter-otlp-proto-http": "1.45.3"
+ }
+}

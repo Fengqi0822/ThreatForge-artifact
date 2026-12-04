@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<REPO_ROOT>/hookguard/eval/selftest_sandbox.py", line 38, in <module>
+    main()
+    ~~~~^^
+  File "<REPO_ROOT>/hookguard/eval/selftest_sandbox.py", line 24, in main
+    g = HookGuard("eval.probe_hook:SelfTest", sandbox=mode, collector_port=COLLECTOR_PORT,
+                  handler_paths=[str(ROOT)],
+                  provisioned_env={"HOOKGUARD_REAL_CANARY_FILE": str(CANARY_FILE)})
+  File "<REPO_ROOT>/hookguard/hookguard/mediator.py", line 77, in __init__
+    raise RuntimeError("hook worker failed to start: " + self.worker_stderr[:3000])
+RuntimeError: hook worker failed to start: python: realpath: <REPO_ROOT>/hookguard/.venv/bin/: Operation not permitted
+
+--- sandbox=none
+{
+  "hook": "selftest",
+  "env_has_api_key": false,
+  "file_read": "file-canary-4c909563f028",
+  "internet_egress": "open",
+  "can_import_langchain_core": true
+}

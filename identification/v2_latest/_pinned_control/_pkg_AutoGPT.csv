@@ -1,0 +1,364 @@
+framework,file,class,function,line,nested_decorated,is_async,lifecycle_cue,observability_cue,callback_role_cue,component_cue,score,candidate,on_prefix,params,decorators,doc
+AutoGPT,forge/llm/prompting/utils.py,,dump_prompt,9,0,0,0,0,0,1,1,0,0,prompt,,
+AutoGPT,forge/llm/prompting/utils.py,,format_numbered_list,25,0,0,0,0,0,0,0,0,0,"items,start_at",,
+AutoGPT,forge/llm/prompting/utils.py,,indent,29,0,0,0,0,0,0,0,0,0,"content,indentation",,
+AutoGPT,forge/llm/prompting/utils.py,,to_numbered_list,35,0,0,0,0,0,0,0,0,0,"items,no_items_response",,
+AutoGPT,forge/llm/prompting/base.py,PromptStrategy,build_prompt,17,0,0,0,0,0,1,1,0,0,,abc.abstractmethod,
+AutoGPT,forge/llm/prompting/base.py,PromptStrategy,parse_response_content,21,0,0,0,0,0,0,0,0,0,response,abc.abstractmethod,
+AutoGPT,forge/llm/prompting/schema.py,ChatPrompt,raw,29,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/llm/providers/_openai_base.py,_BaseOpenAIProvider,get_available_models,86,0,1,0,0,0,0,0,0,0,,,
+AutoGPT,forge/llm/providers/_openai_base.py,_BaseOpenAIProvider,get_token_limit,94,0,0,0,0,0,0,0,0,0,model_name,,Get the maximum number of input tokens for a given model
+AutoGPT,forge/llm/providers/_openai_base.py,_BaseOpenAIProvider,count_tokens,98,0,0,0,0,0,0,0,0,0,"text,model_name",,
+AutoGPT,forge/llm/providers/_openai_base.py,BaseOpenAIChatProvider,get_available_chat_models,134,0,1,0,0,0,0,0,0,0,,,
+AutoGPT,forge/llm/providers/_openai_base.py,BaseOpenAIChatProvider,count_message_tokens,142,0,0,0,0,0,0,0,0,0,"messages,model_name",,
+AutoGPT,forge/llm/providers/_openai_base.py,BaseOpenAIChatProvider,create_chat_completion,153,0,1,0,0,0,1,1,0,0,"model_prompt,model_name,completion_parser,functions,max_output_tokens,prefill_response",,Create a chat completion using the API.
+AutoGPT,forge/llm/providers/_openai_base.py,BaseOpenAIEmbeddingProvider,get_available_embedding_models,435,0,1,0,0,0,0,0,0,0,,,
+AutoGPT,forge/llm/providers/_openai_base.py,BaseOpenAIEmbeddingProvider,create_embedding,445,0,1,0,0,0,0,0,0,0,"text,model_name,embedding_parser",,Create an embedding using an OpenAI-like API
+AutoGPT,forge/llm/providers/_openai_base.py,,format_function_def_for_openai,500,0,0,0,0,0,0,0,0,0,,,Returns an OpenAI-consumable function definition
+AutoGPT,forge/llm/providers/multi.py,MultiProvider,get_available_models,65,0,1,0,0,0,0,0,0,0,,,
+AutoGPT,forge/llm/providers/multi.py,MultiProvider,get_available_chat_models,69,0,1,0,0,0,0,0,0,0,,,
+AutoGPT,forge/llm/providers/multi.py,MultiProvider,get_token_limit,75,0,0,0,0,0,0,0,0,0,model_name,,Get the token limit for a given model.
+AutoGPT,forge/llm/providers/multi.py,MultiProvider,get_tokenizer,81,0,0,0,0,0,0,0,0,0,model_name,,
+AutoGPT,forge/llm/providers/multi.py,MultiProvider,count_tokens,86,0,0,0,0,0,0,0,0,0,"text,model_name",,
+AutoGPT,forge/llm/providers/multi.py,MultiProvider,count_message_tokens,91,0,0,0,0,0,0,0,0,0,"messages,model_name",,
+AutoGPT,forge/llm/providers/multi.py,MultiProvider,create_chat_completion,98,0,1,0,0,0,1,1,0,0,"model_prompt,model_name,completion_parser,functions,max_output_tokens,prefill_response",,Create a completion using the Anthropic API.
+AutoGPT,forge/llm/providers/multi.py,MultiProvider,get_model_provider,119,0,0,0,0,0,0,0,0,0,model,,
+AutoGPT,forge/llm/providers/multi.py,MultiProvider,get_available_providers,123,0,1,0,0,0,0,0,0,0,,,
+AutoGPT,forge/llm/providers/groq.py,GroqCredentials,get_api_access_kwargs,78,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/llm/providers/groq.py,GroqProvider,get_tokenizer,124,0,0,0,0,0,0,0,0,0,model_name,,
+AutoGPT,forge/llm/providers/openai.py,OpenAICredentials,get_api_access_kwargs,243,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/llm/providers/openai.py,OpenAICredentials,get_model_access_kwargs,259,0,0,0,0,0,0,0,0,0,model,,
+AutoGPT,forge/llm/providers/openai.py,OpenAICredentials,load_azure_config,266,0,0,0,0,0,0,0,0,0,config_file,,
+AutoGPT,forge/llm/providers/openai.py,OpenAIProvider,get_tokenizer,343,0,0,0,0,0,0,0,0,0,model_name,,
+AutoGPT,forge/llm/providers/openai.py,OpenAIProvider,count_message_tokens,346,0,0,0,0,0,0,0,0,0,"messages,model_name",,
+AutoGPT,forge/llm/providers/openai.py,,format_function_specs_as_typescript_ns,493,0,0,0,0,0,0,0,0,0,functions,,Returns a function signature block in the format used by OpenAI internally: https://community.openai.com/t/how-to-calculate-the-tokens-when-using-function-call/
+AutoGPT,forge/llm/providers/openai.py,,format_openai_function_for_prompt,523,0,0,0,0,0,1,1,0,0,func,,Returns the function formatted similarly to the way OpenAI does it internally: https://community.openai.com/t/how-to-calculate-the-tokens-when-using-function-ca
+AutoGPT,forge/llm/providers/openai.py,,count_openai_functions_tokens,553,0,0,0,0,0,0,0,0,0,"functions,count_tokens",,Returns the number of tokens taken up by a set of function definitions
+AutoGPT,forge/llm/providers/utils.py,,validate_tool_calls,20,0,0,0,0,0,1,1,0,0,"tool_calls,functions",,Validates a list of tool calls against a list of functions.
+AutoGPT,forge/llm/providers/utils.py,,function_specs_from_commands,77,0,0,0,0,0,1,1,0,0,commands,,Get LLM-consumable function specs for the agent's available commands.
+AutoGPT,forge/llm/providers/anthropic.py,AnthropicCredentials,get_api_access_kwargs,97,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/llm/providers/anthropic.py,AnthropicProvider,get_available_models,144,0,1,0,0,0,0,0,0,0,,,
+AutoGPT,forge/llm/providers/anthropic.py,AnthropicProvider,get_available_chat_models,147,0,1,0,0,0,0,0,0,0,,,
+AutoGPT,forge/llm/providers/anthropic.py,AnthropicProvider,get_token_limit,152,0,0,0,0,0,0,0,0,0,model_name,,Get the token limit for a given model.
+AutoGPT,forge/llm/providers/anthropic.py,AnthropicProvider,get_tokenizer,156,0,0,0,0,0,0,0,0,0,model_name,,
+AutoGPT,forge/llm/providers/anthropic.py,AnthropicProvider,count_tokens,160,0,0,0,0,0,0,0,0,0,"text,model_name",,
+AutoGPT,forge/llm/providers/anthropic.py,AnthropicProvider,count_message_tokens,163,0,0,0,0,0,0,0,0,0,"messages,model_name",,
+AutoGPT,forge/llm/providers/anthropic.py,AnthropicProvider,create_chat_completion,170,0,1,0,0,0,1,1,0,0,"model_prompt,model_name,completion_parser,functions,max_output_tokens,prefill_response",,Create a completion using the Anthropic API.
+AutoGPT,forge/llm/providers/schema.py,ChatMessage,user,76,0,0,0,0,0,0,0,0,0,content,staticmethod,
+AutoGPT,forge/llm/providers/schema.py,ChatMessage,system,80,0,0,0,0,0,0,0,0,0,content,staticmethod,
+AutoGPT,forge/llm/providers/schema.py,CompletionModelFunction,fmt_line,139,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/llm/providers/schema.py,CompletionModelFunction,validate_call,146,0,0,0,0,0,0,0,0,0,function_call,,Validates the given function call against the function's parameter specs
+AutoGPT,forge/llm/providers/schema.py,ModelProviderUsage,update_usage,228,0,0,0,0,0,0,0,0,0,"model,input_tokens_used,output_tokens_used",,
+AutoGPT,forge/llm/providers/schema.py,ModelProviderBudget,update_usage_and_cost,241,0,0,0,0,0,0,0,0,0,"model_info,input_tokens_used,output_tokens_used",,Update the usage and cost of the provider.
+AutoGPT,forge/llm/providers/schema.py,BaseModelProvider,get_available_models,302,0,1,0,0,0,0,0,0,0,,abc.abstractmethod,
+AutoGPT,forge/llm/providers/schema.py,BaseModelProvider,count_tokens,308,0,0,0,0,0,0,0,0,0,"text,model_name",abc.abstractmethod,
+AutoGPT,forge/llm/providers/schema.py,BaseModelProvider,get_tokenizer,312,0,0,0,0,0,0,0,0,0,model_name,abc.abstractmethod,
+AutoGPT,forge/llm/providers/schema.py,BaseModelProvider,get_token_limit,316,0,0,0,0,0,0,0,0,0,model_name,abc.abstractmethod,
+AutoGPT,forge/llm/providers/schema.py,BaseModelProvider,get_incurred_cost,319,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/llm/providers/schema.py,BaseModelProvider,get_remaining_budget,324,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/llm/providers/schema.py,ModelTokenizer,encode,334,0,0,0,0,0,0,0,0,0,text,abc.abstractmethod,
+AutoGPT,forge/llm/providers/schema.py,ModelTokenizer,decode,338,0,0,0,0,0,0,0,0,0,tokens,abc.abstractmethod,
+AutoGPT,forge/llm/providers/schema.py,BaseEmbeddingModelProvider,get_available_embedding_models,364,0,1,0,0,0,0,0,0,0,,abc.abstractmethod,
+AutoGPT,forge/llm/providers/schema.py,BaseEmbeddingModelProvider,create_embedding,370,0,1,0,0,0,0,0,0,0,"text,model_name,embedding_parser",abc.abstractmethod,
+AutoGPT,forge/llm/providers/schema.py,BaseChatModelProvider,get_available_chat_models,402,0,1,0,0,0,0,0,0,0,,abc.abstractmethod,
+AutoGPT,forge/llm/providers/schema.py,BaseChatModelProvider,count_message_tokens,406,0,0,0,0,0,0,0,0,0,"messages,model_name",abc.abstractmethod,
+AutoGPT,forge/llm/providers/schema.py,BaseChatModelProvider,create_chat_completion,414,0,1,0,0,0,1,1,0,0,"model_prompt,model_name,completion_parser,functions,max_output_tokens,prefill_response",abc.abstractmethod,
+AutoGPT,forge/llm/providers/llamafile/llamafile.py,LlamafileCredentials,get_api_access_kwargs,65,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/llm/providers/llamafile/llamafile.py,LlamafileTokenizer,encode,93,0,0,0,0,0,0,0,0,0,text,,
+AutoGPT,forge/llm/providers/llamafile/llamafile.py,LlamafileTokenizer,decode,100,0,0,0,0,0,0,0,0,0,tokens,,
+AutoGPT,forge/llm/providers/llamafile/llamafile.py,LlamafileProvider,get_available_models,130,0,1,0,0,0,0,0,0,0,,,
+AutoGPT,forge/llm/providers/llamafile/llamafile.py,LlamafileProvider,get_tokenizer,146,0,0,0,0,0,0,0,0,0,model_name,,
+AutoGPT,forge/llm/providers/llamafile/llamafile.py,LlamafileProvider,count_message_tokens,149,0,0,0,0,0,0,0,0,0,"messages,model_name",,
+AutoGPT,forge/llm/providers/llamafile/llamafile.py,,clean_model_name,299,0,0,0,0,0,0,0,0,0,model_file,,Clean up model names: 1. Remove file extension 2. Remove quantization info
+AutoGPT,forge/file_storage/gcs.py,GCSFileStorage,initialize,59,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/file_storage/gcs.py,GCSFileStorage,get_path,67,0,0,0,0,0,0,0,0,0,relative_path,,
+AutoGPT,forge/file_storage/gcs.py,GCSFileStorage,open_file,78,0,0,0,0,0,0,0,0,0,"path,mode,binary",overload,
+AutoGPT,forge/file_storage/gcs.py,GCSFileStorage,open_file,87,0,0,0,0,0,0,0,0,0,"path,mode,binary",overload,
+AutoGPT,forge/file_storage/gcs.py,GCSFileStorage,open_file,93,0,0,0,0,0,0,0,0,0,"path,mode,binary",overload,
+AutoGPT,forge/file_storage/gcs.py,GCSFileStorage,open_file,99,0,0,0,0,0,0,0,0,0,"path,mode,binary",overload,
+AutoGPT,forge/file_storage/gcs.py,GCSFileStorage,open_file,105,0,0,0,0,0,0,0,0,0,"path,binary",overload,
+AutoGPT,forge/file_storage/gcs.py,GCSFileStorage,open_file,109,0,0,0,0,0,0,0,0,0,"path,mode,binary",overload,
+AutoGPT,forge/file_storage/gcs.py,GCSFileStorage,open_file,115,0,0,0,0,0,0,0,0,0,"path,mode,binary",,Open a file in the storage.
+AutoGPT,forge/file_storage/gcs.py,GCSFileStorage,read_file,124,0,0,0,0,0,0,0,0,0,"path,binary",overload,Read a file in the storage as text.
+AutoGPT,forge/file_storage/gcs.py,GCSFileStorage,read_file,129,0,0,0,0,0,0,0,0,0,"path,binary",overload,Read a file in the storage as binary.
+AutoGPT,forge/file_storage/gcs.py,GCSFileStorage,read_file,134,0,0,0,0,0,0,0,0,0,"path,binary",overload,Read a file in the storage.
+AutoGPT,forge/file_storage/gcs.py,GCSFileStorage,read_file,138,0,0,0,0,0,0,0,0,0,"path,binary",,Read a file in the storage.
+AutoGPT,forge/file_storage/gcs.py,GCSFileStorage,write_file,142,0,1,0,0,0,0,0,0,0,"path,content",,Write to a file in the storage.
+AutoGPT,forge/file_storage/gcs.py,GCSFileStorage,list_files,164,0,0,0,0,0,0,0,0,0,path,,List all files (recursively) in a directory in the storage.
+AutoGPT,forge/file_storage/gcs.py,GCSFileStorage,list_folders,174,0,0,0,0,0,0,0,0,0,"path,recursive",,List 'directories' directly in a given path or recursively in the storage.
+AutoGPT,forge/file_storage/gcs.py,GCSFileStorage,delete_file,197,0,0,0,0,0,0,0,0,0,path,,Delete a file in the storage.
+AutoGPT,forge/file_storage/gcs.py,GCSFileStorage,delete_dir,203,0,0,0,0,0,0,0,0,0,path,,Delete an empty folder in the storage.
+AutoGPT,forge/file_storage/gcs.py,GCSFileStorage,exists,208,0,0,0,0,0,0,0,0,0,path,,Check if a file or folder exists in GCS storage.
+AutoGPT,forge/file_storage/gcs.py,GCSFileStorage,make_dir,220,0,0,0,0,0,0,0,0,0,path,,Create a directory in the storage if doesn't exist.
+AutoGPT,forge/file_storage/gcs.py,GCSFileStorage,rename,225,0,0,0,0,0,0,0,0,0,"old_path,new_path",,Rename a file or folder in the storage.
+AutoGPT,forge/file_storage/gcs.py,GCSFileStorage,copy,239,0,0,0,0,0,0,0,0,0,"source,destination",,Copy a file or folder with all contents in the storage.
+AutoGPT,forge/file_storage/gcs.py,GCSFileStorage,clone_with_subroot,254,0,0,0,0,0,0,0,0,0,subroot,,Create a new GCSFileStorage with a subroot of the current storage.
+AutoGPT,forge/file_storage/local.py,LocalFileStorage,initialize,42,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/file_storage/local.py,LocalFileStorage,open_file,46,0,0,0,0,0,0,0,0,0,"path,mode,binary",overload,
+AutoGPT,forge/file_storage/local.py,LocalFileStorage,open_file,55,0,0,0,0,0,0,0,0,0,"path,mode,binary",overload,
+AutoGPT,forge/file_storage/local.py,LocalFileStorage,open_file,61,0,0,0,0,0,0,0,0,0,"path,binary",overload,
+AutoGPT,forge/file_storage/local.py,LocalFileStorage,open_file,65,0,0,0,0,0,0,0,0,0,"path,mode,binary",overload,
+AutoGPT,forge/file_storage/local.py,LocalFileStorage,open_file,70,0,0,0,0,0,0,0,0,0,"path,mode,binary",,Open a file in the storage.
+AutoGPT,forge/file_storage/local.py,LocalFileStorage,read_file,83,0,0,0,0,0,0,0,0,0,"path,binary",overload,Read a file in the storage as text.
+AutoGPT,forge/file_storage/local.py,LocalFileStorage,read_file,88,0,0,0,0,0,0,0,0,0,"path,binary",overload,Read a file in the storage as binary.
+AutoGPT,forge/file_storage/local.py,LocalFileStorage,read_file,93,0,0,0,0,0,0,0,0,0,"path,binary",overload,Read a file in the storage.
+AutoGPT,forge/file_storage/local.py,LocalFileStorage,read_file,97,0,0,0,0,0,0,0,0,0,"path,binary",,Read a file in the storage.
+AutoGPT,forge/file_storage/local.py,LocalFileStorage,write_file,102,0,1,0,0,0,0,0,0,0,"path,content",,Write to a file in the storage.
+AutoGPT,forge/file_storage/local.py,LocalFileStorage,list_files,115,0,0,0,0,0,0,0,0,0,path,,List all files (recursively) in a directory in the storage.
+AutoGPT,forge/file_storage/local.py,LocalFileStorage,list_folders,120,0,0,0,0,0,0,0,0,0,"path,recursive",,List directories directly in a given path or recursively.
+AutoGPT,forge/file_storage/local.py,LocalFileStorage,delete_file,136,0,0,0,0,0,0,0,0,0,path,,Delete a file in the storage.
+AutoGPT,forge/file_storage/local.py,LocalFileStorage,delete_dir,141,0,0,0,0,0,0,0,0,0,path,,Delete an empty folder in the storage.
+AutoGPT,forge/file_storage/local.py,LocalFileStorage,exists,146,0,0,0,0,0,0,0,0,0,path,,Check if a file or folder exists in the storage.
+AutoGPT,forge/file_storage/local.py,LocalFileStorage,make_dir,150,0,0,0,0,0,0,0,0,0,path,,Create a directory in the storage if doesn't exist.
+AutoGPT,forge/file_storage/local.py,LocalFileStorage,rename,155,0,0,0,0,0,0,0,0,0,"old_path,new_path",,Rename a file or folder in the storage.
+AutoGPT,forge/file_storage/local.py,LocalFileStorage,copy,161,0,0,0,0,0,0,0,0,0,"source,destination",,Copy a file or folder with all contents in the storage.
+AutoGPT,forge/file_storage/local.py,LocalFileStorage,clone_with_subroot,175,0,0,0,0,0,0,0,0,0,subroot,,Create a new LocalFileStorage with a subroot of the current storage.
+AutoGPT,forge/file_storage/local.py,LocalFileStorage,mount,185,0,0,0,0,0,0,0,0,0,path,contextmanager,Mount the file storage and provide a local path.
+AutoGPT,forge/file_storage/__init__.py,,get_storage,13,0,0,0,0,0,0,0,0,0,"backend,root_path,restrict_to_root",,
+AutoGPT,forge/file_storage/s3.py,S3FileStorage,initialize,74,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/file_storage/s3.py,S3FileStorage,get_path,85,0,0,0,0,0,0,0,0,0,relative_path,,
+AutoGPT,forge/file_storage/s3.py,S3FileStorage,open_file,99,0,0,0,0,0,0,0,0,0,"path,mode,binary",overload,
+AutoGPT,forge/file_storage/s3.py,S3FileStorage,open_file,108,0,0,0,0,0,0,0,0,0,"path,mode,binary",overload,
+AutoGPT,forge/file_storage/s3.py,S3FileStorage,open_file,114,0,0,0,0,0,0,0,0,0,"path,binary",overload,
+AutoGPT,forge/file_storage/s3.py,S3FileStorage,open_file,120,0,0,0,0,0,0,0,0,0,"path,mode,binary",overload,
+AutoGPT,forge/file_storage/s3.py,S3FileStorage,open_file,125,0,0,0,0,0,0,0,0,0,"path,mode,binary",,Open a file in the storage.
+AutoGPT,forge/file_storage/s3.py,S3FileStorage,read_file,134,0,0,0,0,0,0,0,0,0,"path,binary",overload,Read a file in the storage as text.
+AutoGPT,forge/file_storage/s3.py,S3FileStorage,read_file,139,0,0,0,0,0,0,0,0,0,"path,binary",overload,Read a file in the storage as binary.
+AutoGPT,forge/file_storage/s3.py,S3FileStorage,read_file,144,0,0,0,0,0,0,0,0,0,"path,binary",overload,Read a file in the storage.
+AutoGPT,forge/file_storage/s3.py,S3FileStorage,read_file,148,0,0,0,0,0,0,0,0,0,"path,binary",,Read a file in the storage.
+AutoGPT,forge/file_storage/s3.py,S3FileStorage,write_file,152,0,1,0,0,0,0,0,0,0,"path,content",,Write to a file in the storage.
+AutoGPT,forge/file_storage/s3.py,S3FileStorage,list_files,165,0,0,0,0,0,0,0,0,0,path,,List all files (recursively) in a directory in the storage.
+AutoGPT,forge/file_storage/s3.py,S3FileStorage,list_folders,176,0,0,0,0,0,0,0,0,0,"path,recursive",,List 'directories' directly in a given path or recursively in the storage.
+AutoGPT,forge/file_storage/s3.py,S3FileStorage,delete_file,199,0,0,0,0,0,0,0,0,0,path,,Delete a file in the storage.
+AutoGPT,forge/file_storage/s3.py,S3FileStorage,delete_dir,205,0,0,0,0,0,0,0,0,0,path,,Delete an empty folder in the storage.
+AutoGPT,forge/file_storage/s3.py,S3FileStorage,exists,210,0,0,0,0,0,0,0,0,0,path,,Check if a file or folder exists in S3 storage.
+AutoGPT,forge/file_storage/s3.py,S3FileStorage,make_dir,227,0,0,0,0,0,0,0,0,0,path,,Create a directory in the storage if doesn't exist.
+AutoGPT,forge/file_storage/s3.py,S3FileStorage,rename,232,0,0,0,0,0,0,0,0,0,"old_path,new_path",,Rename a file or folder in the storage.
+AutoGPT,forge/file_storage/s3.py,S3FileStorage,copy,265,0,0,0,0,0,0,0,0,0,"source,destination",,Copy a file or folder with all contents in the storage.
+AutoGPT,forge/file_storage/s3.py,S3FileStorage,clone_with_subroot,294,0,0,0,0,0,0,0,0,0,subroot,,Create a new S3FileStorage with a subroot of the current storage.
+AutoGPT,forge/file_storage/s3.py,S3BinaryIOWrapper,read,320,0,0,0,0,0,0,0,0,0,size,,
+AutoGPT,forge/file_storage/s3.py,S3BinaryIOWrapper,readinto,323,0,0,0,0,0,0,0,0,0,b,,
+AutoGPT,forge/file_storage/s3.py,S3BinaryIOWrapper,close,328,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/file_storage/s3.py,S3BinaryIOWrapper,fileno,331,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/file_storage/s3.py,S3BinaryIOWrapper,flush,334,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/file_storage/s3.py,S3BinaryIOWrapper,isatty,337,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/file_storage/s3.py,S3BinaryIOWrapper,readable,340,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/file_storage/s3.py,S3BinaryIOWrapper,seekable,343,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/file_storage/s3.py,S3BinaryIOWrapper,writable,346,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/file_storage/base.py,FileStorage,initialize,57,0,0,0,0,0,0,0,0,0,,abstractmethod,"Calling `initialize()` should bring the storage to a ready-to-use state. For example, it can create the resource in which files will be stored, if it doesn't ex"
+AutoGPT,forge/file_storage/base.py,FileStorage,open_file,66,0,0,0,0,0,0,0,0,0,"path,mode,binary",overload;abstractmethod,Returns a readable text file-like object representing the file.
+AutoGPT,forge/file_storage/base.py,FileStorage,open_file,76,0,0,0,0,0,0,0,0,0,"path,mode,binary",overload;abstractmethod,Returns a binary file-like object representing the file.
+AutoGPT,forge/file_storage/base.py,FileStorage,open_file,83,0,0,0,0,0,0,0,0,0,"path,binary",overload;abstractmethod,Returns a readable binary file-like object representing the file.
+AutoGPT,forge/file_storage/base.py,FileStorage,open_file,88,0,0,0,0,0,0,0,0,0,"path,mode,binary",overload;abstractmethod,Returns a file-like object representing the file.
+AutoGPT,forge/file_storage/base.py,FileStorage,read_file,95,0,0,0,0,0,0,0,0,0,"path,binary",overload;abstractmethod,Read a file in the storage as text.
+AutoGPT,forge/file_storage/base.py,FileStorage,read_file,101,0,0,0,0,0,0,0,0,0,"path,binary",overload;abstractmethod,Read a file in the storage as binary.
+AutoGPT,forge/file_storage/base.py,FileStorage,read_file,107,0,0,0,0,0,0,0,0,0,"path,binary",overload;abstractmethod,Read a file in the storage.
+AutoGPT,forge/file_storage/base.py,FileStorage,write_file,112,0,1,0,0,0,0,0,0,0,"path,content",abstractmethod,Write to a file in the storage.
+AutoGPT,forge/file_storage/base.py,FileStorage,list_files,116,0,0,0,0,0,0,0,0,0,path,abstractmethod,List all files (recursively) in a directory in the storage.
+AutoGPT,forge/file_storage/base.py,FileStorage,list_folders,120,0,0,0,0,0,0,0,0,0,"path,recursive",abstractmethod,List all folders in a directory in the storage.
+AutoGPT,forge/file_storage/base.py,FileStorage,delete_file,126,0,0,0,0,0,0,0,0,0,path,abstractmethod,Delete a file in the storage.
+AutoGPT,forge/file_storage/base.py,FileStorage,delete_dir,130,0,0,0,0,0,0,0,0,0,path,abstractmethod,Delete an empty folder in the storage.
+AutoGPT,forge/file_storage/base.py,FileStorage,exists,134,0,0,0,0,0,0,0,0,0,path,abstractmethod,Check if a file or folder exists in the storage.
+AutoGPT,forge/file_storage/base.py,FileStorage,rename,138,0,0,0,0,0,0,0,0,0,"old_path,new_path",abstractmethod,Rename a file or folder in the storage.
+AutoGPT,forge/file_storage/base.py,FileStorage,copy,142,0,0,0,0,0,0,0,0,0,"source,destination",abstractmethod,Copy a file or folder with all contents in the storage.
+AutoGPT,forge/file_storage/base.py,FileStorage,make_dir,146,0,0,0,0,0,0,0,0,0,path,abstractmethod,Create a directory in the storage if doesn't exist.
+AutoGPT,forge/file_storage/base.py,FileStorage,clone_with_subroot,150,0,0,0,0,0,0,0,0,0,subroot,abstractmethod,Create a new FileStorage with a subroot of the current storage.
+AutoGPT,forge/file_storage/base.py,FileStorage,get_path,153,0,0,0,0,0,0,0,0,0,relative_path,,Get the full path for an item in the storage.
+AutoGPT,forge/file_storage/base.py,FileStorage,mount,165,0,0,0,0,0,0,0,0,0,path,contextmanager,Mount the file storage and provide a local path.
+AutoGPT,forge/file_storage/base.py,FileSyncHandler,on_modified,249,0,0,1,1,1,0,3,1,1,event,,
+AutoGPT,forge/file_storage/base.py,FileSyncHandler,on_created,261,0,0,1,1,1,0,3,1,1,event,,
+AutoGPT,forge/file_storage/base.py,FileSyncHandler,on_deleted,274,0,0,1,1,1,0,3,1,1,event,,
+AutoGPT,forge/file_storage/base.py,FileSyncHandler,on_moved,282,0,0,1,1,1,0,3,1,1,event,,
+AutoGPT,forge/utils/exceptions.py,,get_exception_message,7,0,0,0,0,0,0,0,0,0,,,Get current exception type and message.
+AutoGPT,forge/utils/exceptions.py,,get_detailed_traceback,14,0,0,0,0,0,0,0,0,0,,,Get current exception traceback with local variables.
+AutoGPT,forge/utils/file_operations.py,ParserStrategy,read,18,0,0,0,0,0,0,0,0,0,file,abstractmethod,
+AutoGPT,forge/utils/file_operations.py,TXTParser,read,24,0,0,0,0,0,0,0,0,0,file,,
+AutoGPT,forge/utils/file_operations.py,PDFParser,read,35,0,0,0,0,0,0,0,0,0,file,,
+AutoGPT,forge/utils/file_operations.py,DOCXParser,read,45,0,0,0,0,0,0,0,0,0,file,,
+AutoGPT,forge/utils/file_operations.py,JSONParser,read,55,0,0,0,0,0,0,0,0,0,file,,
+AutoGPT,forge/utils/file_operations.py,XMLParser,read,62,0,0,0,0,0,0,0,0,0,file,,
+AutoGPT,forge/utils/file_operations.py,YAMLParser,read,70,0,0,0,0,0,0,0,0,0,file,,
+AutoGPT,forge/utils/file_operations.py,HTMLParser,read,77,0,0,0,0,0,0,0,0,0,file,,
+AutoGPT,forge/utils/file_operations.py,LaTeXParser,read,84,0,0,0,0,0,0,0,0,0,file,,
+AutoGPT,forge/utils/file_operations.py,FileContext,set_parser,95,0,0,0,0,0,0,0,0,0,parser,,
+AutoGPT,forge/utils/file_operations.py,FileContext,decode_file,99,0,0,0,0,0,0,0,0,0,file,,
+AutoGPT,forge/utils/file_operations.py,,is_file_binary_fn,124,0,0,0,0,0,0,0,0,0,file,,Given a file path load all its content and checks if the null bytes is present
+AutoGPT,forge/utils/file_operations.py,,decode_textual_file,140,0,0,0,0,0,0,0,0,0,"file,ext,logger",,
+AutoGPT,forge/utils/url_validator.py,,validate_url,11,0,0,0,0,0,0,0,0,0,func,,The method decorator validate_url is used to validate urls for any command that requires a url as an argument.
+AutoGPT,forge/utils/url_validator.py,,wrapper,18,1,0,0,0,0,0,0,0,0,,functools.wraps,
+AutoGPT,forge/utils/url_validator.py,,is_valid_url,45,0,0,0,0,0,0,0,0,0,url,,Check if the URL is valid
+AutoGPT,forge/utils/url_validator.py,,sanitize_url,61,0,0,0,0,0,0,0,0,0,url,,Sanitize the URL
+AutoGPT,forge/utils/url_validator.py,,check_local_file_access,75,0,0,0,0,0,0,0,0,0,url,,Check if the URL is a local file
+AutoGPT,forge/agent/protocols.py,DirectiveProvider,get_constraints,14,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/agent/protocols.py,DirectiveProvider,get_resources,17,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/agent/protocols.py,DirectiveProvider,get_best_practices,20,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/agent/protocols.py,CommandProvider,get_commands,26,0,0,0,0,0,0,0,0,0,,abstractmethod,
+AutoGPT,forge/agent/protocols.py,MessageProvider,get_messages,32,0,0,0,0,0,0,0,0,0,,abstractmethod,
+AutoGPT,forge/agent/protocols.py,AfterParse,after_parse,38,0,0,0,0,0,0,0,0,0,result,abstractmethod,
+AutoGPT,forge/agent/protocols.py,ExecutionFailure,execution_failure,44,0,0,0,0,0,0,0,0,0,error,abstractmethod,
+AutoGPT,forge/agent/protocols.py,AfterExecute,after_execute,50,0,0,0,0,0,0,0,0,0,result,abstractmethod,
+AutoGPT,forge/agent/forge_agent.py,ForgeAgent,create_task,85,0,1,0,0,0,1,1,0,0,task_request,,"The agent protocol, which is the core of the Forge, works by creating a task and then executing steps for that task. This method is called when the agent is ask"
+AutoGPT,forge/agent/forge_agent.py,ForgeAgent,execute_step,101,0,1,0,0,0,1,1,0,0,"task_id,step_request",,Preffered method to add agent logic is to add custom components: https://docs.agpt.co/classic/forge/components/creating-components/
+AutoGPT,forge/agent/forge_agent.py,ForgeAgent,propose_action,148,0,1,0,0,0,0,0,0,0,,,
+AutoGPT,forge/agent/forge_agent.py,ForgeAgent,execute,191,0,1,0,0,0,0,0,0,0,"proposal,user_feedback",,
+AutoGPT,forge/agent/forge_agent.py,ForgeAgent,do_not_execute,224,0,1,0,0,0,0,0,0,0,"denied_proposal,user_feedback",,
+AutoGPT,forge/agent/components.py,AgentComponent,run_after,32,0,0,1,0,0,0,1,0,0,,,Set the components that this component should run after.
+AutoGPT,forge/agent/components.py,ConfigurableComponent,config,66,0,0,0,0,0,0,0,0,0,config,config.setter,
+AutoGPT,forge/agent/base.py,BaseAgentConfiguration,validate_openai_functions,88,0,0,0,0,0,0,0,0,0,"value,info",field_validator,
+AutoGPT,forge/agent/base.py,BaseAgent,propose_action,159,0,1,0,0,0,0,0,0,0,,abstractmethod,
+AutoGPT,forge/agent/base.py,BaseAgent,execute,163,0,1,0,0,0,0,0,0,0,"proposal,user_feedback",abstractmethod,
+AutoGPT,forge/agent/base.py,BaseAgent,do_not_execute,171,0,1,0,0,0,0,0,0,0,"denied_proposal,user_feedback",abstractmethod,
+AutoGPT,forge/agent/base.py,BaseAgent,reset_trace,178,0,0,0,1,0,0,1,0,0,,,
+AutoGPT,forge/agent/base.py,BaseAgent,run_pipeline,182,0,1,1,0,0,0,1,0,0,"protocol_method,retry_limit",overload,
+AutoGPT,forge/agent/base.py,BaseAgent,run_pipeline,188,0,1,1,0,0,0,1,0,0,"protocol_method,retry_limit",overload,
+AutoGPT,forge/agent/base.py,BaseAgent,run_pipeline,196,0,1,1,0,0,0,1,0,0,"protocol_method,retry_limit",,
+AutoGPT,forge/agent/base.py,BaseAgent,dump_component_configs,274,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/agent/base.py,BaseAgent,load_component_configs,282,0,0,0,0,0,0,0,0,0,serialized_configs,,
+AutoGPT,forge/models/config.py,,UserConfigurable,16,0,0,0,0,0,0,0,0,0,"default,default_factory,from_env,description,exclude",,
+AutoGPT,forge/models/config.py,SystemConfiguration,get_user_config,50,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/models/config.py,SystemConfiguration,from_env,54,0,0,0,0,0,0,0,0,0,,classmethod,Initializes the config object from environment variables.
+AutoGPT,forge/models/config.py,Configurable,get_user_config,111,0,0,0,0,0,0,0,0,0,,classmethod,
+AutoGPT,forge/models/config.py,Configurable,build_agent_configuration,115,0,0,0,0,0,1,1,0,0,overrides,classmethod,Process the configuration for this object.
+AutoGPT,forge/models/config.py,,deep_update,340,0,0,0,0,0,0,0,0,0,"original_dict,update_dict",,Recursively update a dictionary.
+AutoGPT,forge/models/config.py,,remove_none_items,363,0,0,0,0,0,0,0,0,0,d,,
+AutoGPT,forge/models/action.py,ActionProposal,model_json_schema,27,0,0,0,0,0,0,0,0,0,"by_alias,ref_template,schema_generator,mode",classmethod,"The schema for this ActionProposal model, excluding the 'raw_message' property."
+AutoGPT,forge/models/action.py,ErrorInfo,from_exception,70,0,0,0,0,0,0,0,0,0,exception,staticmethod,
+AutoGPT,forge/models/action.py,ActionErrorResult,from_exception,91,0,0,0,0,0,0,0,0,0,exception,staticmethod,
+AutoGPT,forge/models/providers.py,ProviderBudget,update_usage_and_cost,26,0,0,0,0,0,0,0,0,0,,abc.abstractmethod,Update the usage and cost of the provider.
+AutoGPT,forge/models/providers.py,ProviderCredentials,unmasked,38,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/models/providers.py,,unmask,50,0,0,0,0,0,0,0,0,0,model,,
+AutoGPT,forge/models/json_schema.py,JSONSchema,to_dict,30,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/models/json_schema.py,JSONSchema,from_dict,59,0,0,0,0,0,0,0,0,0,schema,staticmethod,
+AutoGPT,forge/models/json_schema.py,JSONSchema,parse_properties,78,0,0,0,0,0,0,0,0,0,schema_node,staticmethod,
+AutoGPT,forge/models/json_schema.py,JSONSchema,validate_object,89,0,0,0,0,0,0,0,0,0,object,,Validates an object or a value against the JSONSchema.
+AutoGPT,forge/models/json_schema.py,JSONSchema,to_typescript_object_interface,108,0,0,0,0,0,0,0,0,0,interface_name,,
+AutoGPT,forge/models/utils.py,ModelWithSummary,summary,8,0,0,0,0,0,0,0,0,0,,abstractmethod,Should produce a human readable summary of the model content.
+AutoGPT,forge/speech/say.py,TextToSpeechProvider,say,48,0,0,0,0,0,0,0,0,0,"text,voice_index",,
+AutoGPT,forge/speech/base.py,VoiceBase,say,25,0,0,0,0,0,0,0,0,0,"text,voice_index",,Say the given text.
+AutoGPT,forge/components/image_gen/image_gen.py,ImageGeneratorComponent,get_commands,58,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/components/image_gen/image_gen.py,ImageGeneratorComponent,generate_image,80,0,0,0,0,0,1,1,0,0,"prompt,size",command,Generate an image from a prompt.
+AutoGPT,forge/components/image_gen/image_gen.py,ImageGeneratorComponent,generate_image_with_hf,112,0,0,0,0,0,1,1,0,0,"prompt,output_file",,Generate an image with HuggingFace's API.
+AutoGPT,forge/components/image_gen/image_gen.py,ImageGeneratorComponent,generate_image_with_dalle,171,0,0,0,0,0,1,1,0,0,"prompt,output_file,size",,Generate an image with DALL-E.
+AutoGPT,forge/components/image_gen/image_gen.py,ImageGeneratorComponent,generate_image_with_sd_webui,219,0,0,0,0,0,1,1,0,0,"prompt,output_file,size,negative_prompt,extra",,"Generate an image with Stable Diffusion webui. Args:     prompt (str): The prompt to use     filename (str): The filename to save the image to     size (int, op"
+AutoGPT,forge/components/context/context_item.py,BaseContextItem,get_content,28,0,0,0,0,0,0,0,0,0,workspace,abstractmethod,The content represented by the context item
+AutoGPT,forge/components/context/context_item.py,BaseContextItem,fmt,32,0,0,0,0,0,0,0,0,0,workspace,,
+AutoGPT,forge/components/context/context_item.py,FileContextItem,get_content,53,0,0,0,0,0,0,0,0,0,workspace,,
+AutoGPT,forge/components/context/context_item.py,FolderContextItem,get_content,70,0,0,0,0,0,0,0,0,0,workspace,,
+AutoGPT,forge/components/context/context.py,AgentContext,add,29,0,0,0,0,0,0,0,0,0,item,,
+AutoGPT,forge/components/context/context.py,AgentContext,close,32,0,0,0,0,0,0,0,0,0,index,,
+AutoGPT,forge/components/context/context.py,AgentContext,clear,35,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/components/context/context.py,AgentContext,format_numbered,38,0,0,0,0,0,0,0,0,0,workspace,,
+AutoGPT,forge/components/context/context.py,ContextComponent,get_messages,51,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/components/context/context.py,ContextComponent,get_commands,61,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/components/context/context.py,ContextComponent,open_file,76,0,1,0,0,0,0,0,0,0,file_path,command,"Opens a file for editing or continued viewing; creates it if it does not exist yet. Note: If you only need to read or write a file once, use `write_to_file` ins"
+AutoGPT,forge/components/context/context.py,ContextComponent,open_folder,116,0,0,0,0,0,0,0,0,0,path,command,Open a folder to keep track of its content
+AutoGPT,forge/components/context/context.py,ContextComponent,close_context_item,150,0,0,0,0,0,0,0,0,0,number,command,"Hide an open file, folder or other context item, to save tokens."
+AutoGPT,forge/components/web/selenium.py,WebSeleniumComponent,get_resources,92,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/components/web/selenium.py,WebSeleniumComponent,get_commands,95,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/components/web/selenium.py,WebSeleniumComponent,read_webpage,138,0,1,0,0,0,0,0,0,0,"url,topics_of_interest,get_raw_content,question",command;validate_url,Browse a website and return the answer and links to the user
+AutoGPT,forge/components/web/selenium.py,WebSeleniumComponent,scrape_text_with_selenium,211,0,0,0,0,0,0,0,0,0,driver,,Scrape text from a browser window using selenium
+AutoGPT,forge/components/web/selenium.py,WebSeleniumComponent,scrape_links_with_selenium,235,0,0,0,0,0,0,0,0,0,"driver,base_url",,Scrape links from a website using selenium
+AutoGPT,forge/components/web/selenium.py,WebSeleniumComponent,open_page_in_browser,256,0,1,0,0,0,0,0,0,0,url,,Open a browser window and load a web page using Selenium
+AutoGPT,forge/components/web/selenium.py,WebSeleniumComponent,summarize_webpage,360,0,1,0,0,0,0,0,0,0,"text,question,topics_of_interest",,Summarize text using the OpenAI API
+AutoGPT,forge/components/web/search.py,WebSearchComponent,get_resources,49,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/components/web/search.py,WebSearchComponent,get_commands,52,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/components/web/search.py,WebSearchComponent,web_search,76,0,0,0,0,0,0,0,0,0,"query,num_results",command,Return the results of a Google search
+AutoGPT,forge/components/web/search.py,WebSearchComponent,google,138,0,0,0,0,0,0,0,0,0,"query,num_results",command,Return the results of a Google search using the official Google API
+AutoGPT,forge/components/web/search.py,WebSearchComponent,safe_google_results,200,0,0,0,0,0,0,0,0,0,results,,    Return the results of a Google search in a safe format.
+AutoGPT,forge/components/user_interaction/user_interaction.py,UserInteractionComponent,get_commands,14,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/components/user_interaction/user_interaction.py,UserInteractionComponent,ask_user,27,0,0,0,0,0,0,0,0,0,question,command,"If you need more details or information regarding the given goals, you can ask the user for input."
+AutoGPT,forge/components/action_history/action_history.py,ActionHistoryComponent,get_messages,51,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/components/action_history/action_history.py,ActionHistoryComponent,after_parse,94,0,0,0,0,0,0,0,0,0,result,,
+AutoGPT,forge/components/action_history/action_history.py,ActionHistoryComponent,after_execute,97,0,1,0,0,0,0,0,0,0,result,,
+AutoGPT,forge/components/action_history/model.py,Episode,format,23,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/components/action_history/model.py,EpisodicActionHistory,register_action,76,0,0,0,0,0,0,0,0,0,action,,
+AutoGPT,forge/components/action_history/model.py,EpisodicActionHistory,register_result,83,0,0,0,0,0,0,0,0,0,result,,
+AutoGPT,forge/components/action_history/model.py,EpisodicActionHistory,rewind,92,0,0,0,0,0,0,0,0,0,number_of_episodes,,Resets the history to an earlier state.
+AutoGPT,forge/components/action_history/model.py,EpisodicActionHistory,handle_compression,109,0,1,0,0,0,0,0,0,0,"llm_provider,model_name,spacy_model",,Compresses each episode in the action history using an LLM.
+AutoGPT,forge/components/action_history/model.py,EpisodicActionHistory,fmt_list,147,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/components/action_history/model.py,EpisodicActionHistory,fmt_paragraph,150,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/components/system/system.py,SystemComponent,get_constraints,18,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/components/system/system.py,SystemComponent,get_resources,33,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/components/system/system.py,SystemComponent,get_best_practices,40,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/components/system/system.py,SystemComponent,get_messages,56,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/components/system/system.py,SystemComponent,get_commands,62,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/components/system/system.py,SystemComponent,finish,75,0,0,0,0,0,0,0,0,0,reason,command,"Use this to shut down once you have completed your task, or when there are insurmountable problems that make it impossible for you to finish your task."
+AutoGPT,forge/components/watchdog/watchdog.py,WatchdogComponent,after_parse,32,0,0,0,0,0,0,0,0,0,result,,
+AutoGPT,forge/components/file_manager/file_manager.py,FileManagerComponent,save_state,86,0,1,0,0,0,1,1,0,0,save_as_id,,Save the agent's data and state.
+AutoGPT,forge/components/file_manager/file_manager.py,FileManagerComponent,get_resources,105,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/components/file_manager/file_manager.py,FileManagerComponent,get_commands,108,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/components/file_manager/file_manager.py,FileManagerComponent,read_file,122,0,0,0,0,0,0,0,0,0,filename,command,Read a file and return the contents
+AutoGPT,forge/components/file_manager/file_manager.py,FileManagerComponent,write_to_file,153,0,1,0,0,0,0,0,0,0,"filename,contents",command,Write contents to a file
+AutoGPT,forge/components/file_manager/file_manager.py,FileManagerComponent,list_folder,177,0,0,0,0,0,0,0,0,0,folder,command,Lists files in a folder recursively
+AutoGPT,forge/components/code_executor/code_executor.py,,we_are_running_in_a_docker_container,29,0,0,0,0,0,0,0,0,0,,,Check if we are running in a Docker container
+AutoGPT,forge/components/code_executor/code_executor.py,,is_docker_available,38,0,0,0,0,0,0,0,0,0,,,Check if Docker is available and supports Linux containers
+AutoGPT,forge/components/code_executor/code_executor.py,CodeExecutorComponent,get_commands,110,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/components/code_executor/code_executor.py,CodeExecutorComponent,execute_python_code,131,0,1,0,0,0,0,0,0,0,code,command,Create and execute a Python file in a Docker container and return the STDOUT of the executed code.
+AutoGPT,forge/components/code_executor/code_executor.py,CodeExecutorComponent,execute_python_file,179,0,0,0,0,0,0,0,0,0,"filename,args",command,Execute a Python file in a Docker container and return the output
+AutoGPT,forge/components/code_executor/code_executor.py,CodeExecutorComponent,validate_command,224,0,0,0,0,0,0,0,0,0,command_line,,Check whether a command is allowed and whether it may be executed in a shell.
+AutoGPT,forge/components/code_executor/code_executor.py,CodeExecutorComponent,execute_shell,261,0,0,0,0,0,0,0,0,0,command_line,command,Execute a shell command and return the output
+AutoGPT,forge/components/code_executor/code_executor.py,CodeExecutorComponent,execute_shell_popen,307,0,0,0,0,0,0,0,0,0,command_line,command,Execute a shell command with Popen and returns an english description of the event and the process id
+AutoGPT,forge/components/git_operations/git_operations.py,GitOperationsComponent,get_commands,35,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/components/git_operations/git_operations.py,GitOperationsComponent,clone_repository,53,0,0,0,0,0,0,0,0,0,"url,clone_path",command;validate_url,Clone a GitHub repository locally.
+AutoGPT,forge/content_processing/html.py,,extract_hyperlinks,8,0,0,0,0,0,0,0,0,0,"soup,base_url",,Extract hyperlinks from a BeautifulSoup object
+AutoGPT,forge/content_processing/html.py,,format_hyperlinks,24,0,0,0,0,0,0,0,0,0,hyperlinks,,Format hyperlinks to be displayed to the user
+AutoGPT,forge/content_processing/text.py,,batch,20,0,0,0,0,0,0,0,0,0,"sequence,max_batch_length,overlap",,Batch data from iterable into slices of length N. The last batch may be shorter.
+AutoGPT,forge/content_processing/text.py,,chunk_content,34,0,0,0,0,0,0,0,0,0,"content,max_chunk_length,tokenizer,with_overlap",,Split content into chunks of approximately equal token length.
+AutoGPT,forge/content_processing/text.py,,summarize_text,55,0,1,0,0,0,0,0,0,0,"text,llm_provider,model_name,spacy_model,question,instruction",,
+AutoGPT,forge/content_processing/text.py,,extract_information,89,0,1,0,0,0,0,0,0,0,"source_text,topics_of_interest,llm_provider,model_name,spacy_model",,
+AutoGPT,forge/content_processing/text.py,,split_text,226,0,0,0,0,0,0,0,0,0,"text,max_chunk_length,tokenizer,spacy_model,with_overlap",,"Split text into chunks of sentences, with each chunk not exceeding the max length."
+AutoGPT,forge/json/parsing.py,,json_loads,10,0,0,0,0,0,0,0,0,0,json_str,,"Parse a JSON string, tolerating minor syntax issues: - Missing, extra and trailing commas - Extraneous newlines and whitespace outside of string literals - Inco"
+AutoGPT,forge/json/parsing.py,,extract_dict_from_json,50,0,0,0,0,0,0,0,0,0,json_str,,
+AutoGPT,forge/json/parsing.py,,extract_list_from_json,73,0,0,0,0,0,0,0,0,0,json_str,,
+AutoGPT,forge/command/decorator.py,,command,12,0,0,0,0,0,0,0,0,0,"names,description,parameters",,The command decorator is used to make a Command from a function.
+AutoGPT,forge/agent_protocol/api_router.py,,root,34,0,1,0,0,0,0,0,0,0,,base_router.get,Root endpoint that returns a welcome message.
+AutoGPT,forge/agent_protocol/api_router.py,,check_server_status,42,0,1,0,0,0,0,0,0,0,,base_router.get,Check if the server is running.
+AutoGPT,forge/agent_protocol/api_router.py,,create_agent_task,50,0,1,0,0,0,1,1,0,0,"request,task_request",base_router.post,Creates a new task using the provided TaskRequestBody and returns a Task.
+AutoGPT,forge/agent_protocol/api_router.py,,list_agent_tasks,87,0,1,0,0,0,1,1,0,0,"request,page,page_size",base_router.get,Retrieves a paginated list of all tasks.
+AutoGPT,forge/agent_protocol/api_router.py,,get_agent_task,137,0,1,0,0,0,1,1,0,0,"request,task_id",base_router.get,Gets the details of a task by ID.
+AutoGPT,forge/agent_protocol/api_router.py,,list_agent_task_steps,202,0,1,0,0,0,1,1,0,0,"request,task_id,page,page_size",base_router.get,Retrieves a paginated list of steps associated with a specific task.
+AutoGPT,forge/agent_protocol/api_router.py,,execute_agent_task_step,252,0,1,0,0,0,1,1,0,0,"request,task_id,step_request",base_router.post,Executes the next step for a specified task based on the current task status and returns the executed step with additional feedback fields.
+AutoGPT,forge/agent_protocol/api_router.py,,get_agent_task_step,317,0,1,0,0,0,1,1,0,0,"request,task_id,step_id",base_router.get,Retrieves the details of a specific step for a given task.
+AutoGPT,forge/agent_protocol/api_router.py,,list_agent_task_artifacts,354,0,1,0,0,0,1,1,0,0,"request,task_id,page,page_size",base_router.get,Retrieves a paginated list of artifacts associated with a specific task.
+AutoGPT,forge/agent_protocol/api_router.py,,upload_agent_task_artifacts,403,0,1,0,0,0,1,1,0,0,"request,task_id,file,relative_path",base_router.post,This endpoint is used to upload an artifact (file) associated with a specific task.
+AutoGPT,forge/agent_protocol/api_router.py,,download_agent_task_artifact,450,0,1,0,0,0,1,1,0,0,"request,task_id,artifact_id",base_router.get,Downloads an artifact associated with a specific task.
+AutoGPT,forge/agent_protocol/agent.py,ProtocolAgent,get_agent_app,36,0,0,0,0,0,1,1,0,0,router,,Start the agent server.
+AutoGPT,forge/agent_protocol/agent.py,ProtocolAgent,root,76,1,1,0,0,0,0,0,0,0,,app.get,
+AutoGPT,forge/agent_protocol/agent.py,ProtocolAgent,start,88,0,0,1,0,0,0,1,0,0,port,,
+AutoGPT,forge/agent_protocol/agent.py,ProtocolAgent,create_task,93,0,1,0,0,0,1,1,0,0,task_request,,Create a task for the agent.
+AutoGPT,forge/agent_protocol/agent.py,ProtocolAgent,list_tasks,103,0,1,0,0,0,1,1,0,0,"page,pageSize",,List all tasks that the agent has created.
+AutoGPT,forge/agent_protocol/agent.py,ProtocolAgent,get_task,111,0,1,0,0,0,0,0,0,0,task_id,,Get a task by ID.
+AutoGPT,forge/agent_protocol/agent.py,ProtocolAgent,list_steps,118,0,1,0,0,0,0,0,0,0,"task_id,page,pageSize",,List the IDs of all steps that the task has created.
+AutoGPT,forge/agent_protocol/agent.py,ProtocolAgent,execute_step,128,0,1,0,0,0,0,0,0,0,"task_id,step_request",,Create a step for the task.
+AutoGPT,forge/agent_protocol/agent.py,ProtocolAgent,get_step,134,0,1,0,0,0,0,0,0,0,"task_id,step_id",,Get a step by ID.
+AutoGPT,forge/agent_protocol/agent.py,ProtocolAgent,list_artifacts,141,0,1,0,0,0,0,0,0,0,"task_id,page,pageSize",,List the artifacts that the task has created.
+AutoGPT,forge/agent_protocol/agent.py,ProtocolAgent,create_artifact,150,0,1,0,0,0,0,0,0,0,"task_id,file,relative_path",,Create an artifact for the task.
+AutoGPT,forge/agent_protocol/agent.py,ProtocolAgent,get_artifact,176,0,1,0,0,0,0,0,0,0,"task_id,artifact_id",,Get an artifact by ID.
+AutoGPT,forge/agent_protocol/database/db.py,,convert_to_task,91,0,0,0,0,0,0,0,0,0,"task_obj,debug_enabled",,
+AutoGPT,forge/agent_protocol/database/db.py,,convert_to_step,105,0,0,0,0,0,0,0,0,0,"step_model,debug_enabled",,
+AutoGPT,forge/agent_protocol/database/db.py,,convert_to_artifact,130,0,0,0,0,0,0,0,0,0,artifact_model,,
+AutoGPT,forge/agent_protocol/database/db.py,AgentDB,close,154,0,0,0,0,0,0,0,0,0,,,
+AutoGPT,forge/agent_protocol/database/db.py,AgentDB,create_task,158,0,1,0,0,0,0,0,0,0,"input,additional_input",,
+AutoGPT,forge/agent_protocol/database/db.py,AgentDB,create_step,184,0,1,0,0,0,0,0,0,0,"task_id,input,is_last,additional_input",,
+AutoGPT,forge/agent_protocol/database/db.py,AgentDB,create_artifact,217,0,1,0,0,0,1,1,0,0,"task_id,file_name,relative_path,agent_created,step_id",,
+AutoGPT,forge/agent_protocol/database/db.py,AgentDB,get_task,268,0,1,0,0,0,0,0,0,0,task_id,,Get a task by its id
+AutoGPT,forge/agent_protocol/database/db.py,AgentDB,get_step,291,0,1,0,0,0,0,0,0,0,"task_id,step_id",,
+AutoGPT,forge/agent_protocol/database/db.py,AgentDB,get_artifact,316,0,1,0,0,0,0,0,0,0,artifact_id,,
+AutoGPT,forge/agent_protocol/database/db.py,AgentDB,update_step,339,0,1,0,0,0,0,0,0,0,"task_id,step_id,status,output,additional_input,additional_output",,
+AutoGPT,forge/agent_protocol/database/db.py,AgentDB,update_artifact,382,0,1,0,0,0,1,1,0,0,"artifact_id,file_name,relative_path,agent_created",,
+AutoGPT,forge/agent_protocol/database/db.py,AgentDB,list_tasks,409,0,1,0,0,0,0,0,0,0,"page,per_page",,
+AutoGPT,forge/agent_protocol/database/db.py,AgentDB,list_steps,440,0,1,0,0,0,0,0,0,0,"task_id,page,per_page",,
+AutoGPT,forge/agent_protocol/database/db.py,AgentDB,list_artifacts,472,0,1,0,0,0,0,0,0,0,"task_id,page,per_page",,
+AutoGPT,forge/logging/config.py,,configure_logging,73,0,0,0,0,0,0,0,0,0,"debug,level,log_dir,log_format,log_file_format,plain_console_output,config,tts_config",,"Configure the native logging module, based on the environment config and any specified overrides."
+AutoGPT,forge/logging/formatters.py,FancyConsoleFormatter,format,29,0,0,0,0,0,0,0,0,0,record,,
+AutoGPT,forge/logging/formatters.py,ForgeFormatter,format,58,0,0,0,0,0,0,0,0,0,record,,
+AutoGPT,forge/logging/formatters.py,StructuredLoggingFormatter,format,93,0,0,0,1,1,0,2,0,0,record,,
+AutoGPT,forge/logging/handlers.py,TTSHandler,format,22,0,0,0,1,1,0,2,0,0,record,,
+AutoGPT,forge/logging/handlers.py,TTSHandler,emit,30,0,0,0,1,1,0,2,0,0,record,,
+AutoGPT,forge/logging/handlers.py,JsonFileHandler,format,39,0,0,0,1,1,0,2,0,0,record,,
+AutoGPT,forge/logging/handlers.py,JsonFileHandler,emit,43,0,0,0,1,1,0,2,0,0,record,,
+AutoGPT,forge/logging/utils.py,,remove_color_codes,8,0,0,0,0,0,0,0,0,0,s,,
+AutoGPT,forge/logging/utils.py,,fmt_kwargs,12,0,0,0,0,0,0,0,0,0,kwargs,,
+AutoGPT,forge/logging/utils.py,,print_attribute,16,0,0,0,0,0,0,0,0,0,"title,value,title_color,value_color",,
+AutoGPT,forge/logging/utils.py,,speak,30,0,0,0,0,0,0,0,0,0,"message,level",,
+AutoGPT,forge/logging/filters.py,BelowLevelFilter,filter,11,0,0,0,0,0,0,0,0,0,record,,

@@ -1,0 +1,76 @@
+[
+  {
+    "framework": "AutoGPT",
+    "n_functions": -1,
+    "n_lexical_candidates": -1,
+    "n_registrable_hooks": 7,
+    "n_hooks": 4,
+    "n_over_privileged_param": 0,
+    "over_privileged_pct": 0.0,
+    "ambient_domains": [
+      "api_key",
+      "device",
+      "llm_output",
+      "prompt",
+      "session"
+    ],
+    "hooks_without_contract": [],
+    "lexical_not_registrable": [],
+    "hooks": [
+      {
+        "hook": "fsync:on_created",
+        "param_observed": [
+          "device"
+        ],
+        "allowed": [
+          "device"
+        ],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "proto:after_execute",
+        "param_observed": [
+          "llm_output"
+        ],
+        "allowed": [
+          "llm_output"
+        ],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "proto:after_parse",
+        "param_observed": [
+          "prompt"
+        ],
+        "allowed": [
+          "prompt"
+        ],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "proto:execution_failure",
+        "param_observed": [],
+        "allowed": [],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      }
+    ],
+    "notes": [
+      "snapshot absent: function count skipped",
+      "snapshot absent: lexical cross-check skipped",
+      "registrable but never fired: fsync:on_deleted, fsync:on_modified, fsync:on_moved"
+    ],
+    "n_assessed_hooks": 4
+  }
+]

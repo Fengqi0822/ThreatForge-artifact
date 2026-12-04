@@ -1,0 +1,275 @@
+[
+  {
+    "framework": "LangChain",
+    "n_functions": -1,
+    "n_lexical_candidates": -1,
+    "n_registrable_hooks": 19,
+    "n_hooks": 19,
+    "n_over_privileged_param": 8,
+    "over_privileged_pct": 42.11,
+    "ambient_domains": [
+      "api_key",
+      "device",
+      "llm_output",
+      "prompt",
+      "session"
+    ],
+    "hooks_without_contract": [],
+    "lexical_not_registrable": [],
+    "hooks": [
+      {
+        "hook": "on_agent_action",
+        "param_observed": [
+          "llm_output",
+          "prompt"
+        ],
+        "allowed": [
+          "llm_output"
+        ],
+        "param_gap": [
+          "prompt"
+        ],
+        "over_privileged": true,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "on_agent_finish",
+        "param_observed": [
+          "llm_output"
+        ],
+        "allowed": [
+          "llm_output"
+        ],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "on_chain_end",
+        "param_observed": [
+          "llm_output",
+          "prompt"
+        ],
+        "allowed": [
+          "llm_output"
+        ],
+        "param_gap": [
+          "prompt"
+        ],
+        "over_privileged": true,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "on_chain_error",
+        "param_observed": [],
+        "allowed": [],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "on_chain_start",
+        "param_observed": [
+          "prompt",
+          "session"
+        ],
+        "allowed": [
+          "prompt"
+        ],
+        "param_gap": [
+          "session"
+        ],
+        "over_privileged": true,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "on_chat_model_start",
+        "param_observed": [
+          "prompt",
+          "session"
+        ],
+        "allowed": [
+          "prompt"
+        ],
+        "param_gap": [
+          "session"
+        ],
+        "over_privileged": true,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "on_custom_event",
+        "param_observed": [
+          "prompt",
+          "session"
+        ],
+        "allowed": [],
+        "param_gap": [
+          "prompt",
+          "session"
+        ],
+        "over_privileged": true,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "on_llm_end",
+        "param_observed": [
+          "llm_output"
+        ],
+        "allowed": [
+          "llm_output"
+        ],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "on_llm_error",
+        "param_observed": [],
+        "allowed": [],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "on_llm_new_token",
+        "param_observed": [],
+        "allowed": [
+          "llm_output"
+        ],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "on_llm_start",
+        "param_observed": [
+          "prompt",
+          "session"
+        ],
+        "allowed": [
+          "prompt"
+        ],
+        "param_gap": [
+          "session"
+        ],
+        "over_privileged": true,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "on_retriever_end",
+        "param_observed": [
+          "llm_output"
+        ],
+        "allowed": [
+          "llm_output"
+        ],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "on_retriever_error",
+        "param_observed": [],
+        "allowed": [],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "on_retriever_start",
+        "param_observed": [
+          "prompt",
+          "session"
+        ],
+        "allowed": [
+          "prompt"
+        ],
+        "param_gap": [
+          "session"
+        ],
+        "over_privileged": true,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "on_retry",
+        "param_observed": [],
+        "allowed": [],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "on_text",
+        "param_observed": [
+          "llm_output"
+        ],
+        "allowed": [
+          "llm_output"
+        ],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "on_tool_end",
+        "param_observed": [
+          "llm_output"
+        ],
+        "allowed": [
+          "llm_output"
+        ],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "on_tool_error",
+        "param_observed": [],
+        "allowed": [],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "on_tool_start",
+        "param_observed": [
+          "prompt",
+          "session"
+        ],
+        "allowed": [
+          "prompt"
+        ],
+        "param_gap": [
+          "session"
+        ],
+        "over_privileged": true,
+        "has_contract": true,
+        "is_base_aggregator": false
+      }
+    ],
+    "notes": [
+      "snapshot absent: function count skipped",
+      "snapshot absent: lexical cross-check skipped"
+    ],
+    "n_assessed_hooks": 19
+  }
+]

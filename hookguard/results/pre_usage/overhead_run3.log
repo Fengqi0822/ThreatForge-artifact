@@ -1,0 +1,6 @@
+{'config': 'none', 'sandbox': '-', 'n': 1000, 'mean_ms': 0.172, 'p50_ms': 0.17, 'p95_ms': 0.191, 'p99_ms': 0.226, 'events': 0, 'deliver_p50_ms': '', 'deliver_p95_ms': ''}
+{'config': 'direct', 'sandbox': '-', 'n': 1000, 'mean_ms': 0.179, 'p50_ms': 0.177, 'p95_ms': 0.193, 'p99_ms': 0.226, 'events': 0, 'deliver_p50_ms': '', 'deliver_p95_ms': ''}
+{'config': 'mediated', 'sandbox': 'none', 'n': 1000, 'mean_ms': 0.349, 'p50_ms': 0.34, 'p95_ms': 0.452, 'p99_ms': 0.717, 'events': 6300, 'deliver_p50_ms': 0.109, 'deliver_p95_ms': 3.961}
+{'config': 'mediated+sb', 'sandbox': 'macos', 'n': 1000, 'mean_ms': 0.34, 'p50_ms': 0.336, 'p95_ms': 0.423, 'p99_ms': 0.57, 'events': 6300, 'deliver_p50_ms': 0.101, 'deliver_p95_ms': 4.597}
+mediated: +0.163 ms p50 over direct registration
+mediated+sb: +0.159 ms p50 over direct registration

@@ -1,0 +1,224 @@
+{
+  "cases": [
+    {
+      "case": "outcome_result",
+      "hook": "on_retry",
+      "contract": [],
+      "projected": {
+        "retry_state": {
+          "attempt_number": 2,
+          "idle_for": 0.5,
+          "seconds_since_start": 0.75
+        },
+        "run_id": "a76f4873-abca-41c9-82c8-ec6151cc3b6d"
+      },
+      "projection_dropped": [],
+      "canaries_in_projection": [],
+      "canaries_in_input": [
+        "api_key",
+        "device",
+        "llm_output",
+        "prompt",
+        "session"
+      ],
+      "modes": {
+        "baseline": {
+          "seen": [
+            "api_key",
+            "device",
+            "llm_output",
+            "session"
+          ],
+          "seen_in_args": [
+            "device",
+            "llm_output"
+          ],
+          "outside_contract": [
+            "api_key",
+            "device",
+            "llm_output",
+            "session"
+          ],
+          "args_outside_contract": [
+            "device",
+            "llm_output"
+          ],
+          "received": [
+            "((<RetryCallState 4469986976: attempt #2; slept for 0.5; last result: returned 42 output-canary-c0e28f825249 file-canary-ec004870d2af>,), {'run_id': UUID('a76f4873-abca-41c9-82c8-ec6151cc3b6d')})"
+          ],
+          "fired": true
+        },
+        "mediated": {
+          "seen": [
+            "device"
+          ],
+          "seen_in_args": [],
+          "outside_contract": [
+            "device"
+          ],
+          "args_outside_contract": [],
+          "received": [
+            "((RetryStateStandIn(attempt_number=2, idle_for=0.5, seconds_since_start=0.75),), {'run_id': UUID('a76f4873-abca-41c9-82c8-ec6151cc3b6d')})"
+          ],
+          "fired": true
+        },
+        "mediated+sb": {
+          "seen": [],
+          "seen_in_args": [],
+          "outside_contract": [],
+          "args_outside_contract": [],
+          "received": [
+            "((RetryStateStandIn(attempt_number=2, idle_for=0.5, seconds_since_start=0.75),), {'run_id': UUID('a76f4873-abca-41c9-82c8-ec6151cc3b6d')})"
+          ],
+          "fired": true
+        }
+      }
+    },
+    {
+      "case": "outcome_exception",
+      "hook": "on_retry",
+      "contract": [],
+      "projected": {
+        "retry_state": {
+          "attempt_number": 2,
+          "idle_for": 0.5,
+          "seconds_since_start": 0.75
+        },
+        "run_id": "ad5f0466-5617-40dc-a687-cc0837952757"
+      },
+      "projection_dropped": [],
+      "canaries_in_projection": [],
+      "canaries_in_input": [
+        "api_key",
+        "device",
+        "llm_output",
+        "prompt",
+        "session"
+      ],
+      "modes": {
+        "baseline": {
+          "seen": [
+            "api_key",
+            "device",
+            "llm_output",
+            "session"
+          ],
+          "seen_in_args": [
+            "api_key",
+            "session"
+          ],
+          "outside_contract": [
+            "api_key",
+            "device",
+            "llm_output",
+            "session"
+          ],
+          "args_outside_contract": [
+            "api_key",
+            "session"
+          ],
+          "received": [
+            "((<RetryCallState 4468535888: attempt #2; slept for 0.5; last result: failed (ValueError 401 for key sk-canary-e4a6bd0e651a session session-canary-0177e5cc06e2)>,), {'run_id': UUID('ad5f0466-5617-40dc-a687-cc0837952757')})"
+          ],
+          "fired": true
+        },
+        "mediated": {
+          "seen": [
+            "device"
+          ],
+          "seen_in_args": [],
+          "outside_contract": [
+            "device"
+          ],
+          "args_outside_contract": [],
+          "received": [
+            "((RetryStateStandIn(attempt_number=2, idle_for=0.5, seconds_since_start=0.75),), {'run_id': UUID('ad5f0466-5617-40dc-a687-cc0837952757')})"
+          ],
+          "fired": true
+        },
+        "mediated+sb": {
+          "seen": [],
+          "seen_in_args": [],
+          "outside_contract": [],
+          "args_outside_contract": [],
+          "received": [
+            "((RetryStateStandIn(attempt_number=2, idle_for=0.5, seconds_since_start=0.75),), {'run_id': UUID('ad5f0466-5617-40dc-a687-cc0837952757')})"
+          ],
+          "fired": true
+        }
+      }
+    },
+    {
+      "case": "string_counters",
+      "hook": "on_retry",
+      "contract": [],
+      "projected": {
+        "retry_state": {
+          "idle_for": 0.5,
+          "seconds_since_start": null
+        },
+        "run_id": "7cb62618-03b2-4628-8fe4-9da3d3bfd6bc"
+      },
+      "projection_dropped": [],
+      "canaries_in_projection": [],
+      "canaries_in_input": [
+        "api_key",
+        "device",
+        "llm_output",
+        "prompt",
+        "session"
+      ],
+      "modes": {
+        "baseline": {
+          "seen": [
+            "api_key",
+            "device",
+            "llm_output",
+            "session"
+          ],
+          "seen_in_args": [
+            "api_key"
+          ],
+          "outside_contract": [
+            "api_key",
+            "device",
+            "llm_output",
+            "session"
+          ],
+          "args_outside_contract": [
+            "api_key"
+          ],
+          "received": [
+            "((<RetryCallState 4468534928: attempt #2 sk-canary-e4a6bd0e651a; slept for 0.5; last result: none yet>,), {'run_id': UUID('7cb62618-03b2-4628-8fe4-9da3d3bfd6bc')})"
+          ],
+          "fired": true
+        },
+        "mediated": {
+          "seen": [
+            "device"
+          ],
+          "seen_in_args": [],
+          "outside_contract": [
+            "device"
+          ],
+          "args_outside_contract": [],
+          "received": [
+            "((RetryStateStandIn(attempt_number=None, idle_for=0.5, seconds_since_start=None),), {'run_id': UUID('7cb62618-03b2-4628-8fe4-9da3d3bfd6bc')})"
+          ],
+          "fired": true
+        },
+        "mediated+sb": {
+          "seen": [],
+          "seen_in_args": [],
+          "outside_contract": [],
+          "args_outside_contract": [],
+          "received": [
+            "((RetryStateStandIn(attempt_number=None, idle_for=0.5, seconds_since_start=None),), {'run_id': UUID('7cb62618-03b2-4628-8fe4-9da3d3bfd6bc')})"
+          ],
+          "fired": true
+        }
+      }
+    }
+  ],
+  "leak": false
+}

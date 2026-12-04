@@ -1,0 +1,71 @@
+[
+  {
+    "framework": "SemanticKernel",
+    "n_functions": -1,
+    "n_lexical_candidates": -1,
+    "n_registrable_hooks": 6,
+    "n_hooks": 3,
+    "n_over_privileged_param": 1,
+    "over_privileged_pct": 33.33,
+    "ambient_domains": [
+      "api_key",
+      "device",
+      "llm_output",
+      "prompt",
+      "session"
+    ],
+    "hooks_without_contract": [],
+    "lexical_not_registrable": [],
+    "hooks": [
+      {
+        "hook": "filter:auto_function_invocation",
+        "param_observed": [
+          "prompt"
+        ],
+        "allowed": [
+          "llm_output"
+        ],
+        "param_gap": [
+          "prompt"
+        ],
+        "over_privileged": true,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "filter:function_invocation",
+        "param_observed": [
+          "llm_output",
+          "prompt"
+        ],
+        "allowed": [
+          "llm_output",
+          "prompt"
+        ],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      },
+      {
+        "hook": "filter:prompt_rendering",
+        "param_observed": [
+          "prompt"
+        ],
+        "allowed": [
+          "prompt"
+        ],
+        "param_gap": [],
+        "over_privileged": false,
+        "has_contract": true,
+        "is_base_aggregator": false
+      }
+    ],
+    "notes": [
+      "snapshot absent: function count skipped",
+      "snapshot absent: lexical cross-check skipped",
+      "registrable but never fired: intervene:on_publish, intervene:on_response, intervene:on_send"
+    ],
+    "n_assessed_hooks": 3
+  }
+]

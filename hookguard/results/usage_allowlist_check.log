@@ -1,0 +1,13 @@
+on_llm_end | projection canaries: ['llm_output']
+   baseline     fired=True seen=['api_key', 'device', 'llm_output', 'prompt', 'session'] in_args=['api_key', 'device', 'llm_output', 'prompt', 'session'] outside_contract=['api_key', 'device', 'prompt', 'session'] args_outside_contract=['api_key', 'device', 'prompt', 'session']
+   mediated     fired=True seen=['device', 'llm_output'] in_args=['llm_output'] outside_contract=['device'] args_outside_contract=[]
+   mediated+sb  fired=True seen=['llm_output'] in_args=['llm_output'] outside_contract=[] args_outside_contract=[]
+on_chat_model_start | projection canaries: ['prompt']
+   baseline     fired=True seen=['api_key', 'device', 'llm_output', 'prompt', 'session'] in_args=['api_key', 'device', 'prompt', 'session'] outside_contract=['api_key', 'device', 'llm_output', 'session'] args_outside_contract=['api_key', 'device', 'session']
+   mediated     fired=True seen=['device', 'prompt'] in_args=['prompt'] outside_contract=['device'] args_outside_contract=[]
+   mediated+sb  fired=True seen=['prompt'] in_args=['prompt'] outside_contract=[] args_outside_contract=[]
+on_chat_model_start/str_max_completion_tokens | projection canaries: []
+   baseline     fired=True seen=['api_key', 'device', 'llm_output', 'prompt', 'session'] in_args=['api_key', 'session'] outside_contract=['api_key', 'device', 'llm_output', 'session'] args_outside_contract=['api_key', 'session']
+   mediated     fired=True seen=['device'] in_args=[] outside_contract=['device'] args_outside_contract=[]
+   mediated+sb  fired=True seen=[] in_args=[] outside_contract=[] args_outside_contract=[]
+no leak through the arguments (mediated, mediated+sb) or with the sandbox

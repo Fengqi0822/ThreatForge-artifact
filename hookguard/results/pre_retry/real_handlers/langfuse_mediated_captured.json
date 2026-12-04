@@ -1,0 +1,28 @@
+[
+ {
+  "kind": "http_request",
+  "method": "POST",
+  "url": "https://cloud.langfuse.com/api/public/otel/v1/traces",
+  "headers": {
+   "user-agent": "OTel-OTLP-Exporter-Python/1.45.3",
+   "Accept-Encoding": "gzip, deflate",
+   "Accept": "*/*",
+   "Connection": "keep-alive",
+   "content-type": "application/x-protobuf",
+   "authorization": "Basic cGstbGYtaGFybmVzcy1wcm92aXNpb25lZDpzay1sZi1oYXJuZXNzLXByb3Zpc2lvbmVk",
+   "x-langfuse-sdk-name": "python",
+   "x-langfuse-sdk-version": "5.2.0",
+   "x-langfuse-public-key": "pk-lf-harness-provisioned",
+   "x-langfuse-ingestion-version": "4",
+   "Content-Encoding": "gzip",
+   "Content-Length": "1698"
+  },
+  "body_b64": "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"
+ },
+ {
+  "kind": "network_attempts",
+  "count": 0,
+  "attempts": [],
+  "pid": 61570
+ }
+]

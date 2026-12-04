@@ -1,0 +1,6 @@
+Framework,ReproFunctions,PaperFunctions,LexicalCandidates,ValidatedCallbackHooks,ParamOverPrivileged,PaperHooks,PaperOverPriv
+LangChain,2316,2316,26,19,8 (42.1%),31,18
+LlamaIndex,6124,2180,20,—,—,34,14
+Semantic Kernel,2373,2373,9,—,—,22,9
+AutoGPT,2286,2286,13,—,—,43,23
+CrewAI,773,773,86,—,—,38,11

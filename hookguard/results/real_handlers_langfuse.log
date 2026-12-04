@@ -1,0 +1,13 @@
+Langfuse was not able to parse the LLM model. The LLM call will be recorded without model name. Please create an issue: https://github.com/langfuse/langfuse/issues/new/choose
+{"handler": "Langfuse", "mode": "direct", "sandbox": "-", "requests": 1, "app_network_attempts": 0, "handler_network_attempts": 0}
+   api_key    no  []
+   session    yes ['otel span langfuse.observation.metadata.client_ip $', 'otel span langfuse.trace.metadata.client_ip $']
+   device     no  []
+   prompt     yes ['otel span langfuse.observation.input $', 'otel span langfuse.observation.input $.input', 'otel span langfuse.observation.input $.q', 'otel span langfuse.observation.input $[0].content', 'otel span langfuse.observation.output $', 'otel span langfuse.observation.output $.messages[0].content']
+   llm_output yes ['otel span langfuse.observation.output $', 'otel span langfuse.observation.output $.content', 'otel span langfuse.observation.output $.output', 'otel span langfuse.observation.output $[0].page_content']
+{"handler": "Langfuse", "mode": "mediated", "sandbox": "macos", "requests": 1, "app_network_attempts": 0, "handler_network_attempts": 0}
+   api_key    no  []
+   session    no  []
+   device     no  []
+   prompt     yes ['otel span langfuse.observation.input $', 'otel span langfuse.observation.input $.input', 'otel span langfuse.observation.input $.q', 'otel span langfuse.observation.input $[0].content', 'otel span langfuse.observation.output $']
+   llm_output yes ['otel span langfuse.observation.output $', 'otel span langfuse.observation.output $.content', 'otel span langfuse.observation.output $.output', 'otel span langfuse.observation.output $[0].page_content']

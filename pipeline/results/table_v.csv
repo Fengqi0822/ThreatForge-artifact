@@ -1,0 +1,6 @@
+Framework,Functions,LexicalCandidates,RegistrableHooks,ValidatedHooks,AssessedHooks,ParamOverPrivileged,ParamOverPrivPct,AmbientDomains
+AutoGPT,-1,-1,7,4,4,0,0.0,api_key|device|llm_output|prompt|session
+CrewAI,-1,-1,67,38,25,10,40.0,api_key|device|llm_output|prompt|session
+SemanticKernel,-1,-1,6,3,3,1,33.33,api_key|device|llm_output|prompt|session
+LangChain,-1,-1,19,19,19,8,42.11,api_key|device|llm_output|prompt|session
+LlamaIndex,-1,-1,52,25,23,7,30.43,api_key|device|llm_output|prompt|session

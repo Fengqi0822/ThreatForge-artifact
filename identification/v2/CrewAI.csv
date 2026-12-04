@@ -1,0 +1,881 @@
+framework,file,class,function,line,nested_decorated,is_async,lifecycle_cue,observability_cue,callback_role_cue,component_cue,score,candidate,on_prefix,params,decorators,doc
+CrewAI,src/crewai/task.py,Task,validate_guardrail_function,183,0,0,0,0,0,0,0,0,0,v,field_validator;classmethod,"If v is a callable, validate that the guardrail function has the correct signature and behavior. If v is a string, return it as is."
+CrewAI,src/crewai/task.py,Task,process_model_config,248,0,0,0,0,0,0,0,0,0,values,model_validator;classmethod,
+CrewAI,src/crewai/task.py,Task,validate_required_fields,252,0,0,0,0,0,0,0,0,0,,model_validator,
+CrewAI,src/crewai/task.py,Task,ensure_guardrail_is_callable,262,0,0,0,0,0,0,0,0,0,,model_validator,
+CrewAI,src/crewai/task.py,Task,output_file_validation,285,0,0,0,0,0,0,0,0,0,value,field_validator;classmethod,Validate the output file path.
+CrewAI,src/crewai/task.py,Task,set_attributes_based_on_config,336,0,0,0,0,0,1,1,0,0,,model_validator,Set attributes based on the agent configuration.
+CrewAI,src/crewai/task.py,Task,check_tools,344,0,0,0,0,0,1,1,0,0,,model_validator,Check if the tools are set.
+CrewAI,src/crewai/task.py,Task,check_output,351,0,0,0,0,0,0,0,0,0,,model_validator,Check if an output type is set.
+CrewAI,src/crewai/task.py,Task,handle_max_retries_deprecation,363,0,0,0,0,0,0,0,0,0,,model_validator,
+CrewAI,src/crewai/task.py,Task,execute_sync,374,0,0,0,0,0,1,1,0,0,"agent,context,tools",,Execute the task synchronously.
+CrewAI,src/crewai/task.py,Task,execute_async,397,0,0,0,0,0,1,1,0,0,"agent,context,tools",,Execute the task asynchronously.
+CrewAI,src/crewai/task.py,Task,prompt,566,0,0,0,0,0,1,1,0,0,,,Generates the task prompt with optional markdown formatting.
+CrewAI,src/crewai/task.py,Task,interpolate_inputs_and_add_conversation_history,606,0,0,0,0,0,0,0,0,0,inputs,,"Interpolate inputs into the task description, expected output, and output file path.    Add conversation history if present."
+CrewAI,src/crewai/task.py,Task,increment_tools_errors,680,0,0,1,0,0,1,2,0,0,,,Increment the tools errors counter.
+CrewAI,src/crewai/task.py,Task,increment_delegations,684,0,0,0,0,0,1,1,0,0,agent_name,,Increment the delegations counter.
+CrewAI,src/crewai/task.py,Task,copy,690,0,0,0,0,0,1,1,0,0,"agents,task_mapping",,Creates a deep copy of the Task while preserving its original class type.
+CrewAI,src/crewai/llm.py,FilteredStream,write,72,0,0,0,0,0,0,0,0,0,s,,
+CrewAI,src/crewai/llm.py,FilteredStream,flush,89,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/llm.py,FilteredStream,isatty,110,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/llm.py,FilteredStream,fileno,113,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/llm.py,FilteredStream,writable,116,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/llm.py,,suppress_warnings,260,0,0,0,0,0,0,0,0,0,,contextmanager,
+CrewAI,src/crewai/llm.py,LLM,call,959,0,0,0,0,0,1,1,0,0,"messages,tools,callbacks,available_functions,from_task,from_agent",,High-level LLM call method.
+CrewAI,src/crewai/llm.py,LLM,supports_function_calling,1203,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/llm.py,LLM,supports_stop_words,1213,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/llm.py,LLM,get_context_window_size,1221,0,0,0,0,0,0,0,0,0,,,"Returns the context window size, using 75% of the maximum to avoid cutting off messages mid-thread."
+CrewAI,src/crewai/llm.py,LLM,set_callbacks,1250,0,0,0,1,1,0,2,0,0,callbacks,,Attempt to keep a single set of callbacks in litellm by removing old duplicates and adding new ones.
+CrewAI,src/crewai/llm.py,LLM,set_env_callbacks,1267,0,0,0,1,1,0,2,0,0,,,Sets the success and failure callbacks for the LiteLLM library from environment variables.
+CrewAI,src/crewai/crew.py,Crew,check_config_type,269,0,0,0,0,0,0,0,0,0,v,field_validator;classmethod,Validates that the config is a valid type. Args:     v: The config to be validated. Returns:     The config if it is valid.
+CrewAI,src/crewai/crew.py,Crew,set_private_attrs,283,0,0,0,0,0,0,0,0,0,,model_validator,Set private attributes.
+CrewAI,src/crewai/crew.py,Crew,create_crew_memory,314,0,0,0,0,0,1,1,0,0,,model_validator,Initialize private memory attributes.
+CrewAI,src/crewai/crew.py,Crew,create_crew_knowledge,331,0,0,0,0,0,0,0,0,0,,model_validator,Create the knowledge for the crew.
+CrewAI,src/crewai/crew.py,Crew,check_manager_llm,352,0,0,0,0,0,0,0,0,0,,model_validator,Validates that the language model is set when using hierarchical process.
+CrewAI,src/crewai/crew.py,Crew,check_config,374,0,0,0,0,0,1,1,0,0,,model_validator,Validates that the crew is properly configured with agents and tasks.
+CrewAI,src/crewai/crew.py,Crew,validate_tasks,395,0,0,0,0,0,0,0,0,0,,model_validator,
+CrewAI,src/crewai/crew.py,Crew,validate_end_with_at_most_one_async_task,408,0,0,1,0,0,0,1,0,0,,model_validator,Validates that the crew ends with at most one asynchronous task.
+CrewAI,src/crewai/crew.py,Crew,validate_must_have_non_conditional_task,429,0,0,0,0,0,0,0,0,0,,model_validator,Ensure that a crew has at least one non-conditional task.
+CrewAI,src/crewai/crew.py,Crew,validate_first_task,445,0,0,0,0,0,0,0,0,0,,model_validator,Ensure the first task is not a ConditionalTask.
+CrewAI,src/crewai/crew.py,Crew,validate_async_tasks_not_async,456,0,0,0,0,0,0,0,0,0,,model_validator,Ensure that ConditionalTask is not async.
+CrewAI,src/crewai/crew.py,Crew,validate_async_task_cannot_include_sequential_async_tasks_in_context,468,0,0,0,0,0,0,0,0,0,,model_validator,"Validates that if a task is set to be executed asynchronously, it cannot include other asynchronous tasks in its context unless separated by a synchronous task."
+CrewAI,src/crewai/crew.py,Crew,validate_context_no_future_tasks,488,0,0,0,0,0,0,0,0,0,,model_validator,Validates that a task's context does not include future tasks.
+CrewAI,src/crewai/crew.py,Crew,train,561,0,0,0,0,0,0,0,0,0,"n_iterations,filename,inputs",,Trains the crew for a given number of iterations.
+CrewAI,src/crewai/crew.py,Crew,kickoff,612,0,0,0,0,0,0,0,0,0,inputs,,
+CrewAI,src/crewai/crew.py,Crew,kickoff_for_each,685,0,0,0,0,0,0,0,0,0,inputs,,Executes the Crew's workflow for each input in the list and aggregates results.
+CrewAI,src/crewai/crew.py,Crew,kickoff_async,706,0,1,0,0,0,0,0,0,0,inputs,,Asynchronous kickoff method to start the crew execution.
+CrewAI,src/crewai/crew.py,Crew,kickoff_for_each_async,713,0,1,0,0,0,0,0,0,0,inputs,,
+CrewAI,src/crewai/crew.py,Crew,replay,1116,0,0,0,0,0,0,0,0,0,"task_id,inputs",,
+CrewAI,src/crewai/crew.py,Crew,query_knowledge,1157,0,0,0,0,0,0,0,0,0,"query,results_limit,score_threshold",,
+CrewAI,src/crewai/crew.py,Crew,fetch_inputs,1166,0,0,0,0,0,1,1,0,0,,,"Gathers placeholders (e.g., {something}) referenced in tasks or agents. Scans each task's 'description' + 'expected_output', and each agent's 'role', 'goal', an"
+CrewAI,src/crewai/crew.py,Crew,copy,1191,0,0,0,0,0,0,0,0,0,,,Creates a deep copy of the Crew instance.
+CrewAI,src/crewai/crew.py,Crew,calculate_usage_metrics,1294,0,0,0,0,0,0,0,0,0,,,Calculates and returns the usage metrics.
+CrewAI,src/crewai/crew.py,Crew,test,1307,0,0,0,0,0,0,0,0,0,"n_iterations,eval_llm,inputs",,Test and evaluate the Crew with the given inputs for n iterations concurrently using concurrent.futures.
+CrewAI,src/crewai/crew.py,Crew,reset_memories,1355,0,0,0,0,0,0,0,0,0,command_type,,Reset specific or all memories for the crew.
+CrewAI,src/crewai/crew.py,Crew,reset_knowledge,1509,0,0,0,0,0,1,1,0,0,knowledges,,Reset crew and agent knowledge storage.
+CrewAI,src/crewai/lite_agent.py,LiteAgentOutput,to_dict,93,0,0,0,0,0,0,0,0,0,,,Convert pydantic_output to a dictionary.
+CrewAI,src/crewai/lite_agent.py,LiteAgent,setup_llm,204,0,0,0,0,0,0,0,0,0,,model_validator,Set up the LLM and other components after initialization.
+CrewAI,src/crewai/lite_agent.py,LiteAgent,parse_tools,219,0,0,0,0,0,1,1,0,0,,model_validator,Parse the tools and convert them to CrewStructuredTool instances.
+CrewAI,src/crewai/lite_agent.py,LiteAgent,ensure_guardrail_is_callable,226,0,0,0,0,0,0,0,0,0,,model_validator,
+CrewAI,src/crewai/lite_agent.py,LiteAgent,validate_guardrail_function,243,0,0,0,0,0,0,0,0,0,v,field_validator;classmethod,Validate that the guardrail function has the correct signature.
+CrewAI,src/crewai/lite_agent.py,LiteAgent,kickoff,293,0,0,0,0,0,1,1,0,0,messages,,Execute the agent with the given messages.
+CrewAI,src/crewai/lite_agent.py,LiteAgent,kickoff_async,430,0,1,0,0,0,1,1,0,0,messages,,Execute the agent asynchronously with the given messages.
+CrewAI,src/crewai/agent.py,Agent,validate_from_repository,183,0,0,0,0,0,0,0,0,0,v,model_validator,
+CrewAI,src/crewai/agent.py,Agent,post_init_setup,189,0,0,0,0,0,0,0,0,0,,model_validator,
+CrewAI,src/crewai/agent.py,Agent,set_knowledge,211,0,0,0,0,0,0,0,0,0,crew_embedder,,
+CrewAI,src/crewai/agent.py,Agent,execute_task,244,0,0,0,0,0,1,1,0,0,"task,context,tools",,Execute a task with the agent.
+CrewAI,src/crewai/agent.py,Agent,create_agent_executor,556,0,0,0,0,0,1,1,0,0,"tools,task",,Create an agent executor for the agent.
+CrewAI,src/crewai/agent.py,Agent,get_delegation_tools,606,0,0,0,0,0,1,1,0,0,agents,,
+CrewAI,src/crewai/agent.py,Agent,get_multimodal_tools,611,0,0,0,0,0,1,1,0,0,,,
+CrewAI,src/crewai/agent.py,Agent,get_code_execution_tools,616,0,0,0,0,0,1,1,0,0,,,
+CrewAI,src/crewai/agent.py,Agent,get_output_converter,628,0,0,0,0,0,0,0,0,0,"llm,text,model,instructions",,
+CrewAI,src/crewai/agent.py,Agent,set_fingerprint,739,0,0,0,0,0,0,0,0,0,fingerprint,,
+CrewAI,src/crewai/agent.py,Agent,kickoff,797,0,0,0,0,0,1,1,0,0,"messages,response_format",,Execute the agent with the given messages using a LiteAgent instance.
+CrewAI,src/crewai/agent.py,Agent,kickoff_async,837,0,1,0,0,0,1,1,0,0,"messages,response_format",,Execute the agent asynchronously with the given messages using a LiteAgent instance.
+CrewAI,src/crewai/types/usage_metrics.py,UsageMetrics,add_usage_metrics,30,0,0,0,0,0,0,0,0,0,usage_metrics,,Add the usage metrics from another UsageMetrics object.
+CrewAI,src/crewai/flow/legend_generator.py,,get_legend_items,2,0,0,0,0,0,0,0,0,0,colors,,
+CrewAI,src/crewai/flow/legend_generator.py,,generate_legend_items_html,28,0,0,0,0,0,0,0,0,0,legend_items,,
+CrewAI,src/crewai/flow/flow.py,,ensure_state_type,67,0,0,0,0,0,0,0,0,0,"state,expected_type",,Ensure state matches expected type with proper validation.
+CrewAI,src/crewai/flow/flow.py,,start,107,0,0,1,0,0,0,1,0,0,condition,,Marks a method as a flow's starting point.
+CrewAI,src/crewai/flow/flow.py,,listen,174,0,0,0,0,0,0,0,0,0,condition,,Creates a listener that executes when specified conditions are met.
+CrewAI,src/crewai/flow/flow.py,,router,234,0,0,0,0,0,0,0,0,0,condition,,Creates a routing method that directs flow execution based on conditions.
+CrewAI,src/crewai/flow/flow.py,,or_,300,0,0,0,0,0,0,0,0,0,,,Combines multiple conditions with OR logic for flow control.
+CrewAI,src/crewai/flow/flow.py,,and_,346,0,0,0,0,0,0,0,0,0,,,Combines multiple conditions with AND logic for flow control.
+CrewAI,src/crewai/flow/flow.py,Flow,reload,728,0,0,0,0,0,0,0,0,0,execution_data,,Reloads the flow from an execution data dict.
+CrewAI,src/crewai/flow/flow.py,Flow,kickoff,795,0,0,0,0,0,0,0,0,0,inputs,,Start the flow execution in a synchronous context.
+CrewAI,src/crewai/flow/flow.py,Flow,kickoff_async,808,0,1,0,0,0,0,0,0,0,inputs,,Start the flow execution asynchronously.
+CrewAI,src/crewai/flow/flow.py,Flow,plot,1254,0,0,0,0,0,0,0,0,0,filename,,
+CrewAI,src/crewai/flow/visualization_utils.py,,method_calls_crew,30,0,0,0,0,0,0,0,0,0,method,,Check if the method contains a call to `.crew()`.
+CrewAI,src/crewai/flow/visualization_utils.py,,add_nodes_to_network,73,0,0,0,0,0,0,0,0,0,"net,flow,node_positions,node_styles",,Add nodes to the network visualization with appropriate styling.
+CrewAI,src/crewai/flow/visualization_utils.py,,compute_positions,139,0,0,0,0,0,0,0,0,0,"flow,node_levels,y_spacing,x_spacing",,"Compute the (x, y) positions for each node in the flow graph."
+CrewAI,src/crewai/flow/visualization_utils.py,,add_edges,180,0,0,0,0,0,0,0,0,0,"net,flow,node_positions,colors",,
+CrewAI,src/crewai/flow/path_utils.py,,safe_path_join,13,0,0,0,0,0,0,0,0,0,root,,Safely join path components and ensure the result is within allowed boundaries.
+CrewAI,src/crewai/flow/path_utils.py,,validate_path_exists,64,0,0,0,0,0,0,0,0,0,"path,file_type",,Validate that a path exists and is of the expected type.
+CrewAI,src/crewai/flow/path_utils.py,,list_files,104,0,0,0,0,0,0,0,0,0,"directory,pattern",,Safely list files in a directory matching a pattern.
+CrewAI,src/crewai/flow/flow_visualizer.py,FlowPlot,plot,48,0,0,0,0,0,0,0,0,0,filename,,Generate and save an HTML visualization of the flow.
+CrewAI,src/crewai/flow/flow_visualizer.py,,plot_flow,207,0,0,0,0,0,0,0,0,0,"flow,filename",,Convenience function to create and save a flow visualization.
+CrewAI,src/crewai/flow/html_template_handler.py,HTMLTemplateHandler,read_template,33,0,0,0,1,1,0,2,0,0,,,Read and return the HTML template file contents.
+CrewAI,src/crewai/flow/html_template_handler.py,HTMLTemplateHandler,encode_logo,38,0,0,0,1,1,0,2,0,0,,,Convert the logo SVG file to base64 encoded string.
+CrewAI,src/crewai/flow/html_template_handler.py,HTMLTemplateHandler,extract_body_content,44,0,0,0,1,1,0,2,0,0,html,,Extract and return content between body tags from HTML string.
+CrewAI,src/crewai/flow/html_template_handler.py,HTMLTemplateHandler,generate_legend_items_html,49,0,0,0,1,1,0,2,0,0,legend_items,,Generate HTML markup for the legend items.
+CrewAI,src/crewai/flow/html_template_handler.py,HTMLTemplateHandler,generate_final_html,77,0,0,0,1,1,0,2,0,0,"network_body,legend_items_html,title",,Combine all components into final HTML document with network visualization.
+CrewAI,src/crewai/flow/utils.py,,get_possible_return_constants,23,0,0,0,0,0,0,0,0,0,function,,
+CrewAI,src/crewai/flow/utils.py,,calculate_node_levels,97,0,0,0,0,0,0,0,0,0,flow,,Calculate the hierarchical level of each node in the flow.
+CrewAI,src/crewai/flow/utils.py,,count_outgoing_edges,175,0,0,0,0,0,0,0,0,0,flow,,Count the number of outgoing edges for each method in the flow.
+CrewAI,src/crewai/flow/utils.py,,build_ancestor_dict,200,0,0,0,0,0,0,0,0,0,flow,,Build a dictionary mapping each node to its ancestor nodes.
+CrewAI,src/crewai/flow/utils.py,,dfs_ancestors,222,0,0,0,0,0,0,0,0,0,"node,ancestors,visited,flow",,Perform depth-first search to build ancestor relationships.
+CrewAI,src/crewai/flow/utils.py,,is_ancestor,267,0,0,0,0,0,0,0,0,0,"node,ancestor_candidate,ancestors",,Check if one node is an ancestor of another.
+CrewAI,src/crewai/flow/utils.py,,build_parent_children_dict,290,0,0,0,0,0,0,0,0,0,flow,,Build a dictionary mapping parent nodes to their children.
+CrewAI,src/crewai/flow/utils.py,,get_child_index,334,0,0,0,0,0,0,0,0,0,"parent,child,parent_children",,Get the index of a child node in its parent's sorted children list.
+CrewAI,src/crewai/flow/utils.py,,process_router_paths,359,0,0,0,0,0,0,0,0,0,"flow,current,current_level,levels,queue",,Handle the router connections for the current node.
+CrewAI,src/crewai/flow/persistence/decorators.py,PersistenceDecorator,persist_state,61,0,0,0,0,0,0,0,0,0,"flow_instance,method_name,persistence_instance,verbose",classmethod,Persist flow state with proper error handling and logging.
+CrewAI,src/crewai/flow/persistence/decorators.py,,persist,120,0,0,0,0,0,0,0,0,0,"persistence,verbose",,Decorator to persist flow state.
+CrewAI,src/crewai/flow/persistence/decorators.py,,new_init,156,1,0,0,0,0,0,0,0,0,,functools.wraps,
+CrewAI,src/crewai/flow/persistence/decorators.py,,method_wrapper,182,1,1,0,0,0,0,0,0,0,,functools.wraps,
+CrewAI,src/crewai/flow/persistence/decorators.py,,method_wrapper,202,1,0,0,0,0,0,0,0,0,,functools.wraps,
+CrewAI,src/crewai/flow/persistence/decorators.py,,method_async_wrapper,227,1,1,0,0,0,0,0,0,0,flow_instance,functools.wraps,
+CrewAI,src/crewai/flow/persistence/decorators.py,,method_sync_wrapper,243,1,0,0,0,0,0,0,0,0,flow_instance,functools.wraps,
+CrewAI,src/crewai/flow/persistence/base.py,FlowPersistence,init_db,17,0,0,0,0,0,0,0,0,0,,abc.abstractmethod,Initialize the persistence backend.
+CrewAI,src/crewai/flow/persistence/base.py,FlowPersistence,save_state,28,0,0,0,0,0,0,0,0,0,"flow_uuid,method_name,state_data",abc.abstractmethod,Persist the flow state after method completion.
+CrewAI,src/crewai/flow/persistence/base.py,FlowPersistence,load_state,44,0,0,0,0,0,0,0,0,0,flow_uuid,abc.abstractmethod,Load the most recent state for a given flow UUID.
+CrewAI,src/crewai/flow/persistence/sqlite.py,SQLiteFlowPersistence,init_db,47,0,0,0,0,0,0,0,0,0,,,Create the necessary tables if they don't exist.
+CrewAI,src/crewai/flow/persistence/sqlite.py,SQLiteFlowPersistence,save_state,69,0,0,0,0,0,0,0,0,0,"flow_uuid,method_name,state_data",,Save the current flow state to SQLite.
+CrewAI,src/crewai/flow/persistence/sqlite.py,SQLiteFlowPersistence,load_state,110,0,0,0,0,0,0,0,0,0,flow_uuid,,Load the most recent state for a given flow UUID.
+CrewAI,src/crewai/utilities/paths.py,,db_storage_path,8,0,0,0,0,0,0,0,0,0,,,Returns the path for SQLite database storage.
+CrewAI,src/crewai/utilities/paths.py,,get_project_directory_name,22,0,0,0,0,0,0,0,0,0,,,Returns the current project directory name.
+CrewAI,src/crewai/utilities/crew_json_encoder.py,CrewJSONEncoder,default,14,0,0,0,0,0,0,0,0,0,obj,,
+CrewAI,src/crewai/utilities/errors.py,DatabaseError,format_error,30,0,0,1,0,0,0,1,0,0,"template,error",classmethod,Format an error message with the given template and error.
+CrewAI,src/crewai/utilities/i18n.py,I18N,load_prompts,18,0,0,0,0,0,1,1,0,0,,model_validator,Load prompts from a JSON file.
+CrewAI,src/crewai/utilities/i18n.py,I18N,slice,40,0,0,0,0,0,0,0,0,0,slice,,
+CrewAI,src/crewai/utilities/i18n.py,I18N,errors,43,0,0,1,0,0,0,1,0,0,error,,
+CrewAI,src/crewai/utilities/i18n.py,I18N,tools,46,0,0,0,0,0,1,1,0,0,tool,,
+CrewAI,src/crewai/utilities/i18n.py,I18N,retrieve,49,0,0,0,0,0,0,0,0,0,"kind,key",,
+CrewAI,src/crewai/utilities/internal_instructor.py,InternalInstructor,set_instructor,22,0,0,0,0,0,0,0,0,0,,,Set instructor.
+CrewAI,src/crewai/utilities/internal_instructor.py,InternalInstructor,to_json,34,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/utilities/internal_instructor.py,InternalInstructor,to_pydantic,38,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/utilities/printer.py,Printer,print,9,0,0,0,0,0,0,0,0,0,"content,color",,
+CrewAI,src/crewai/utilities/config.py,,process_config,6,0,0,0,0,0,0,0,0,0,"values,model_class",,Process the config dictionary and update the values accordingly.
+CrewAI,src/crewai/utilities/chromadb.py,,is_ipv4_pattern,18,0,0,0,0,0,0,0,0,0,name,,Check if a string matches an IPv4 address pattern.
+CrewAI,src/crewai/utilities/chromadb.py,,sanitize_collection_name,31,0,0,0,0,0,0,0,0,0,"name,max_collection_length",,Sanitize a collection name to meet ChromaDB requirements: 1. 3-63 characters long 2. Starts and ends with alphanumeric character 3. Contains only alphanumeric c
+CrewAI,src/crewai/utilities/chromadb.py,,create_persistent_client,72,0,0,0,0,0,0,0,0,0,path,,Creates a persistent client for ChromaDB with a lock file to prevent concurrent creations. Works for both multi-threads and multi-processes environments.
+CrewAI,src/crewai/utilities/pydantic_schema_parser.py,PydanticSchemaParser,get_schema,9,0,0,0,0,0,0,0,0,0,,,Public method to get the schema of a Pydantic model.
+CrewAI,src/crewai/utilities/training_converter.py,TrainingConverter,to_pydantic,16,0,0,0,0,0,0,0,0,0,current_attempt,,
+CrewAI,src/crewai/utilities/converter.py,Converter,to_pydantic,23,0,0,0,0,0,0,0,0,0,current_attempt,,Convert text to pydantic.
+CrewAI,src/crewai/utilities/converter.py,Converter,to_json,71,0,0,0,0,0,0,0,0,0,current_attempt,,Convert text to json.
+CrewAI,src/crewai/utilities/converter.py,,convert_to_model,117,0,0,0,0,0,1,1,0,0,"result,output_pydantic,output_json,agent,converter_cls",,
+CrewAI,src/crewai/utilities/converter.py,,validate_model,148,0,0,0,0,0,0,0,0,0,"result,model,is_json_output",,
+CrewAI,src/crewai/utilities/converter.py,,handle_partial_json,157,0,0,0,0,0,1,1,0,0,"result,model,is_json_output,agent,converter_cls",,
+CrewAI,src/crewai/utilities/converter.py,,convert_with_instructions,186,0,0,0,0,0,1,1,0,0,"result,model,is_json_output,agent,converter_cls",,
+CrewAI,src/crewai/utilities/converter.py,,get_conversion_instructions,217,0,0,0,0,0,0,0,0,0,"model,llm",,
+CrewAI,src/crewai/utilities/converter.py,,create_converter,234,0,0,0,0,0,1,1,0,0,"agent,converter_cls",,
+CrewAI,src/crewai/utilities/converter.py,,generate_model_description,256,0,0,0,0,0,0,0,0,0,model,,Generate a string description of a Pydantic model's fields and their types.
+CrewAI,src/crewai/utilities/tool_utils.py,,execute_tool_and_check_finality,11,0,0,0,0,0,1,1,0,0,"agent_action,tools,i18n,agent_key,agent_role,tools_handler,task,agent,function_calling_llm,fingerprint_context",,Execute a tool and check if the result should be treated as a final answer.
+CrewAI,src/crewai/utilities/logger_utils.py,,suppress_logging,10,0,0,0,0,0,0,0,0,0,"logger_name,level",contextlib.contextmanager,Suppress verbose logging output from specified logger.
+CrewAI,src/crewai/utilities/parser.py,YamlParser,parse,6,0,0,0,0,0,0,0,0,0,file,staticmethod,"Parses a YAML file, modifies specific patterns, and checks for unsupported 'context' usage. Args:     file (file object): The YAML file to parse. Returns:     s"
+CrewAI,src/crewai/utilities/token_counter_callback.py,TokenCalcHandler,log_success_event,14,0,0,1,1,1,0,3,1,0,"kwargs,response_obj,start_time,end_time",,
+CrewAI,src/crewai/utilities/import_utils.py,,require,13,0,0,0,0,0,0,0,0,0,"name,purpose",,"Import a module, raising a helpful error if it's not installed."
+CrewAI,src/crewai/utilities/agent_utils.py,,parse_tools,29,0,0,0,0,0,1,1,0,0,tools,,Parse tools to be used for the task.
+CrewAI,src/crewai/utilities/agent_utils.py,,get_tool_names,42,0,0,0,0,0,1,1,0,0,tools,,Get the names of the tools.
+CrewAI,src/crewai/utilities/agent_utils.py,,render_text_description_and_args,47,0,0,0,0,0,1,1,0,0,tools,,"Render the tool name, description, and args in plain text."
+CrewAI,src/crewai/utilities/agent_utils.py,,has_reached_max_iterations,63,0,0,0,0,0,0,0,0,0,"iterations,max_iterations",,Check if the maximum number of iterations has been reached.
+CrewAI,src/crewai/utilities/agent_utils.py,,handle_max_iterations_exceeded,68,0,0,0,0,0,0,0,0,0,"formatted_answer,printer,i18n,messages,llm,callbacks",,Handles the case when the maximum number of iterations is exceeded. Performs one more LLM call to get the final answer.
+CrewAI,src/crewai/utilities/agent_utils.py,,format_message_for_llm,118,0,0,0,0,0,1,1,0,0,"prompt,role",,
+CrewAI,src/crewai/utilities/agent_utils.py,,format_answer,123,0,0,0,0,0,1,1,0,0,answer,,Format a response from the LLM into an AgentAction or AgentFinish.
+CrewAI,src/crewai/utilities/agent_utils.py,,enforce_rpm_limit,136,0,0,0,0,0,0,0,0,0,request_within_rpm_limit,,Enforce the requests per minute (RPM) limit if applicable.
+CrewAI,src/crewai/utilities/agent_utils.py,,get_llm_response,144,0,0,0,0,0,1,1,0,0,"llm,messages,callbacks,printer,from_task,from_agent",,"Call the LLM and return the response, handling any invalid responses."
+CrewAI,src/crewai/utilities/agent_utils.py,,process_llm_response,172,0,0,0,0,0,1,1,0,0,"answer,use_stop_words",,Process the LLM response and format it into an AgentAction or AgentFinish.
+CrewAI,src/crewai/utilities/agent_utils.py,,handle_agent_action_core,187,0,0,0,0,0,1,1,0,0,"formatted_answer,tool_result,messages,step_callback,show_logs",,Core logic for handling agent actions and tool results.
+CrewAI,src/crewai/utilities/agent_utils.py,,handle_unknown_error,225,0,0,1,0,0,0,1,0,0,"printer,exception",,Handle unknown errors by informing the user.
+CrewAI,src/crewai/utilities/agent_utils.py,,handle_output_parser_exception,247,0,0,0,0,0,0,0,0,0,"e,messages,iterations,log_error_after,printer",,Handle OutputParserException by updating messages and formatted_answer.
+CrewAI,src/crewai/utilities/agent_utils.py,,is_context_length_exceeded,284,0,0,0,0,0,0,0,0,0,exception,,Check if the exception is due to context length exceeding.
+CrewAI,src/crewai/utilities/agent_utils.py,,handle_context_length,298,0,0,0,0,0,0,0,0,0,"respect_context_window,printer,messages,llm,callbacks,i18n",,Handle context length exceeded by either summarizing or raising an error.
+CrewAI,src/crewai/utilities/agent_utils.py,,summarize_messages,332,0,0,0,0,0,0,0,0,0,"messages,llm,callbacks,i18n",,Summarize messages to fit within context window.
+CrewAI,src/crewai/utilities/agent_utils.py,,show_agent_logs,385,0,0,0,1,0,1,2,0,0,"printer,agent_role,formatted_answer,task_description,verbose",,Show agent logs for both start and execution states.
+CrewAI,src/crewai/utilities/agent_utils.py,,load_agent_from_repository,461,0,0,0,0,0,1,1,0,0,from_repository,,
+CrewAI,src/crewai/utilities/prompts.py,Prompts,task_execution,19,0,0,0,0,0,1,1,0,0,,,Generate a standard prompt for task execution.
+CrewAI,src/crewai/utilities/serialization.py,,to_serializable,14,0,0,0,0,0,0,0,0,0,"obj,exclude,max_depth,_current_depth",,Converts a Python object into a JSON-compatible representation.
+CrewAI,src/crewai/utilities/serialization.py,,to_string,80,0,0,0,0,0,0,0,0,0,obj,,Serializes an object into a JSON string.
+CrewAI,src/crewai/utilities/file_handler.py,FileHandler,log,31,0,0,0,1,1,0,2,0,0,,,
+CrewAI,src/crewai/utilities/file_handler.py,PickleHandler,initialize_file,76,0,0,0,1,1,0,2,0,0,,,Initialize the file with an empty dictionary and overwrite any existing data.
+CrewAI,src/crewai/utilities/file_handler.py,PickleHandler,save,82,0,0,0,1,1,0,2,0,0,data,,Save the data to the specified file using pickle.
+CrewAI,src/crewai/utilities/file_handler.py,PickleHandler,load,92,0,0,0,1,1,0,2,0,0,,,Load the data from the specified file using pickle.
+CrewAI,src/crewai/utilities/guardrail.py,GuardrailResult,validate_result_error_exclusivity,25,0,0,1,0,0,0,1,0,0,"v,info",field_validator;classmethod,
+CrewAI,src/crewai/utilities/guardrail.py,GuardrailResult,from_tuple,39,0,0,0,0,0,0,0,0,0,result,classmethod,Create a GuardrailResult from a validation tuple.
+CrewAI,src/crewai/utilities/guardrail.py,,process_guardrail,57,0,0,0,0,0,1,1,0,0,"output,guardrail,retry_count",,Process the guardrail for the agent output.
+CrewAI,src/crewai/utilities/llm_utils.py,,create_llm,8,0,0,0,0,0,0,0,0,0,llm_value,,Creates or returns an LLM instance based on the given llm_value.
+CrewAI,src/crewai/utilities/rpm_controller.py,RPMController,reset_counter,23,0,0,0,0,0,0,0,0,0,,model_validator,
+CrewAI,src/crewai/utilities/rpm_controller.py,RPMController,check_or_wait,30,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/utilities/rpm_controller.py,RPMController,stop_rpm_counter,53,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/utilities/crew_pydantic_output_parser.py,CrewPydanticOutputParser,parse_result,16,0,0,0,0,0,0,0,0,0,result,,
+CrewAI,src/crewai/utilities/reasoning_handler.py,AgentReasoning,handle_agent_reasoning,54,0,0,0,0,1,1,2,0,0,,,Public method for the reasoning process that creates and refines a plan for the task until the agent is ready to execute it.
+CrewAI,src/crewai/utilities/task_output_storage_handler.py,TaskOutputStorageHandler,update,36,0,0,0,1,1,0,2,0,0,"task_index,log",,
+CrewAI,src/crewai/utilities/task_output_storage_handler.py,TaskOutputStorageHandler,add,56,0,0,0,1,1,0,2,0,0,"task,output,task_index,inputs,was_replayed",,
+CrewAI,src/crewai/utilities/task_output_storage_handler.py,TaskOutputStorageHandler,reset,67,0,0,0,1,1,0,2,0,0,,,
+CrewAI,src/crewai/utilities/task_output_storage_handler.py,TaskOutputStorageHandler,load,70,0,0,0,1,1,0,2,0,0,,,
+CrewAI,src/crewai/utilities/string_utils.py,,interpolate_only,5,0,0,0,0,0,0,0,0,0,"input_string,inputs",,"Interpolate placeholders (e.g., {key}) in a string while leaving JSON untouched. Only interpolates placeholders that follow the pattern {variable_name} where va"
+CrewAI,src/crewai/utilities/formatter.py,,aggregate_raw_outputs_from_task_outputs,9,0,0,0,0,0,0,0,0,0,task_outputs,,Generate string context from the task outputs.
+CrewAI,src/crewai/utilities/formatter.py,,aggregate_raw_outputs_from_tasks,18,0,0,0,0,0,0,0,0,0,tasks,,Generate string context from the tasks.
+CrewAI,src/crewai/utilities/logger.py,Logger,log,13,0,0,0,1,0,0,1,0,0,"level,message,color",,
+CrewAI,src/crewai/utilities/training_handler.py,CrewTrainingHandler,save_trained_data,7,0,0,0,1,1,1,3,0,0,"agent_id,trained_data",,Save the trained data for a specific agent.
+CrewAI,src/crewai/utilities/training_handler.py,CrewTrainingHandler,append,19,0,0,0,1,1,1,3,0,0,"train_iteration,agent_id,new_data",,Append new data to the existing pickle file.
+CrewAI,src/crewai/utilities/training_handler.py,CrewTrainingHandler,clear,35,0,0,0,1,1,0,2,0,0,,,Clear the training data by removing the file or resetting its contents.
+CrewAI,src/crewai/utilities/events/__init__.py,crewai_event_bus,on,34,0,0,0,0,0,0,0,0,0,event_type,classmethod,Delegate to the actual event bus instance.
+CrewAI,src/crewai/utilities/events/__init__.py,crewai_event_bus,emit,41,0,0,0,0,0,0,0,0,0,"source,event",classmethod,Delegate to the actual event bus instance.
+CrewAI,src/crewai/utilities/events/__init__.py,crewai_event_bus,register_handler,46,0,0,0,1,1,0,2,0,0,"event_type,handler",classmethod,Delegate to the actual event bus instance.
+CrewAI,src/crewai/utilities/events/__init__.py,crewai_event_bus,scoped_handlers,53,0,0,0,1,1,0,2,0,0,,classmethod,Delegate to the actual event bus instance.
+CrewAI,src/crewai/utilities/crew/crew_context.py,,get_crew_context,10,0,0,0,0,0,0,0,0,0,,,Get the current crew context from OpenTelemetry baggage.
+CrewAI,src/crewai/utilities/evaluators/crew_evaluator_handler.py,CrewEvaluator,set_iteration,75,0,0,0,0,1,0,1,0,0,iteration,,
+CrewAI,src/crewai/utilities/evaluators/crew_evaluator_handler.py,CrewEvaluator,print_crew_evaluation_result,78,0,0,0,0,1,0,1,0,0,,,Prints the evaluation result of the crew in a table. A Crew with 2 tasks using the command crewai test -n 3 will output the following table:
+CrewAI,src/crewai/utilities/evaluators/crew_evaluator_handler.py,CrewEvaluator,evaluate,161,0,0,0,0,1,1,2,0,0,task_output,,Evaluates the performance of the agents in the crew based on the tasks they have performed.
+CrewAI,src/crewai/utilities/evaluators/task_evaluator.py,TaskEvaluator,evaluate,48,0,0,0,0,0,0,0,0,0,"task,output",,
+CrewAI,src/crewai/utilities/evaluators/task_evaluator.py,TaskEvaluator,evaluate_training_data,78,0,0,0,0,0,1,1,0,0,"training_data,agent_id",,"Evaluate the training data based on the llm output, human feedback, and improved output."
+CrewAI,src/crewai/telemetry/telemetry.py,,suppress_warnings,35,0,0,0,0,0,0,0,0,0,,contextmanager,
+CrewAI,src/crewai/telemetry/telemetry.py,SafeOTLPSpanExporter,export,47,0,0,0,0,0,0,0,0,0,spans,,
+CrewAI,src/crewai/telemetry/telemetry.py,Telemetry,set_tracer,127,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/telemetry/telemetry.py,Telemetry,crew_creation,146,0,0,0,0,0,0,0,0,0,"crew,inputs",,Records the creation of a crew.
+CrewAI,src/crewai/telemetry/telemetry.py,Telemetry,task_started,351,0,0,0,0,0,0,0,0,0,"crew,task",,Records task started in a crew.
+CrewAI,src/crewai/telemetry/telemetry.py,Telemetry,task_ended,441,0,0,0,0,0,0,0,0,0,"span,task,crew",,Records the completion of a task execution in a crew.
+CrewAI,src/crewai/telemetry/telemetry.py,Telemetry,tool_repeated_usage,470,0,0,0,0,0,1,1,0,0,"llm,tool_name,attempts",,"Records when a tool is used repeatedly, which might indicate an issue."
+CrewAI,src/crewai/telemetry/telemetry.py,Telemetry,tool_usage,496,0,0,0,0,0,1,1,0,0,"llm,tool_name,attempts,agent",,Records the usage of a tool by an agent.
+CrewAI,src/crewai/telemetry/telemetry.py,Telemetry,tool_usage_error,532,0,0,1,0,0,1,2,0,0,"llm,agent,tool_name",,Records when a tool usage results in an error.
+CrewAI,src/crewai/telemetry/telemetry.py,Telemetry,individual_test_result_span,570,0,0,0,0,0,0,0,0,0,"crew,quality,exec_time,model_name",,Records individual test results for a crew execution.
+CrewAI,src/crewai/telemetry/telemetry.py,Telemetry,test_execution_span,601,0,0,0,0,0,0,0,0,0,"crew,iterations,inputs,model_name",,Records the execution of a test suite for a crew.
+CrewAI,src/crewai/telemetry/telemetry.py,Telemetry,deploy_signup_error_span,641,0,0,1,0,0,0,1,0,0,,,Records when an error occurs during the deployment signup process.
+CrewAI,src/crewai/telemetry/telemetry.py,Telemetry,start_deployment_span,652,0,0,1,0,0,0,1,0,0,uuid,,Records the start of a deployment process.
+CrewAI,src/crewai/telemetry/telemetry.py,Telemetry,create_crew_deployment_span,669,0,0,0,0,0,0,0,0,0,,,Records the creation of a new crew deployment.
+CrewAI,src/crewai/telemetry/telemetry.py,Telemetry,get_crew_logs_span,680,0,0,0,1,0,0,1,0,0,"uuid,log_type",,Records the retrieval of crew logs.
+CrewAI,src/crewai/telemetry/telemetry.py,Telemetry,remove_crew_span,699,0,0,0,0,0,0,0,0,0,uuid,,Records the removal of a crew.
+CrewAI,src/crewai/telemetry/telemetry.py,Telemetry,crew_execution_span,716,0,0,0,0,0,0,0,0,0,"crew,inputs",,Records the complete execution of a crew. This is only collected if the user has opted-in to share the crew.
+CrewAI,src/crewai/telemetry/telemetry.py,Telemetry,end_crew,793,0,0,1,0,0,0,1,0,0,"crew,final_string_output",,
+CrewAI,src/crewai/telemetry/telemetry.py,Telemetry,flow_creation_span,831,0,0,0,0,0,0,0,0,0,flow_name,,Records the creation of a new flow.
+CrewAI,src/crewai/telemetry/telemetry.py,Telemetry,flow_plotting_span,847,0,0,0,0,0,0,0,0,0,"flow_name,node_names",,Records flow visualization/plotting activity.
+CrewAI,src/crewai/telemetry/telemetry.py,Telemetry,flow_execution_span,865,0,0,0,0,0,0,0,0,0,"flow_name,node_names",,Records the execution of a flow.
+CrewAI,src/crewai/agents/parser.py,,parse,63,0,0,0,0,0,1,1,0,0,text,,Parse agent output text into AgentAction or AgentFinish.
+CrewAI,src/crewai/agents/crew_agent_executor.py,CrewAgentExecutor,invoke,126,0,0,0,0,0,1,1,0,0,inputs,,Execute the agent with given inputs.
+CrewAI,src/crewai/agents/tools_handler.py,ToolsHandler,on_tool_use,25,0,0,1,1,1,1,4,1,1,"calling,output,should_cache",,Run when tool ends running.
+CrewAI,src/crewai/agents/cache/cache_handler.py,CacheHandler,add,11,0,0,0,1,1,1,3,0,0,"tool,input,output",,
+CrewAI,src/crewai/agents/cache/cache_handler.py,CacheHandler,read,14,0,0,0,1,1,1,3,0,0,"tool,input",,
+CrewAI,src/crewai/agents/agent_adapters/base_agent_adapter.py,BaseAgentAdapter,configure_tools,28,0,0,0,0,0,1,1,0,0,tools,abstractmethod,Configure and adapt tools for the specific agent implementation.
+CrewAI,src/crewai/agents/agent_adapters/base_agent_adapter.py,BaseAgentAdapter,configure_structured_output,36,0,0,0,0,0,1,1,0,0,structured_output,,Configure the structured output for the specific agent implementation.
+CrewAI,src/crewai/agents/agent_adapters/base_converter_adapter.py,BaseConverterAdapter,configure_structured_output,15,0,0,0,0,0,1,1,0,0,task,abstractmethod,Configure agents to return structured output. Must support json and pydantic output.
+CrewAI,src/crewai/agents/agent_adapters/base_converter_adapter.py,BaseConverterAdapter,enhance_system_prompt,22,0,0,0,0,0,1,1,0,0,base_prompt,abstractmethod,Enhance the system prompt with structured output instructions.
+CrewAI,src/crewai/agents/agent_adapters/base_converter_adapter.py,BaseConverterAdapter,post_process_result,27,0,0,0,0,0,0,0,0,0,result,abstractmethod,Post-process the result to ensure it matches the expected format: string.
+CrewAI,src/crewai/agents/agent_adapters/base_tool_adapter.py,BaseToolAdapter,configure_tools,23,0,0,0,0,0,1,1,0,0,tools,abstractmethod,Configure and convert tools for the specific implementation.
+CrewAI,src/crewai/agents/agent_adapters/base_tool_adapter.py,BaseToolAdapter,tools,31,0,0,0,0,0,1,1,0,0,,,Return all converted tools.
+CrewAI,src/crewai/agents/agent_adapters/base_tool_adapter.py,BaseToolAdapter,sanitize_tool_name,35,0,0,0,0,0,1,1,0,0,tool_name,,Sanitize tool name for API compatibility.
+CrewAI,src/crewai/agents/agent_adapters/openai_agents/openai_agent_tool_adapter.py,OpenAIAgentToolAdapter,configure_tools,16,0,0,0,0,0,1,1,0,0,tools,,Configure tools for the OpenAI Assistant
+CrewAI,src/crewai/agents/agent_adapters/openai_agents/openai_adapter.py,OpenAIAgentAdapter,execute_task,84,0,0,0,0,0,1,1,0,0,"task,context,tools",,Execute a task using the OpenAI Assistant
+CrewAI,src/crewai/agents/agent_adapters/openai_agents/openai_adapter.py,OpenAIAgentAdapter,create_agent_executor,134,0,0,0,0,0,1,1,0,0,tools,,"Configure the OpenAI agent for execution. While OpenAI handles execution differently through Runner, we can use this method to set up tools and configurations."
+CrewAI,src/crewai/agents/agent_adapters/openai_agents/openai_adapter.py,OpenAIAgentAdapter,configure_tools,155,0,0,0,0,0,1,1,0,0,tools,,Configure tools for the OpenAI Assistant
+CrewAI,src/crewai/agents/agent_adapters/openai_agents/openai_adapter.py,OpenAIAgentAdapter,handle_execution_result,162,0,0,0,0,0,0,0,0,0,result,,Process OpenAI Assistant execution result converting any structured output to a string
+CrewAI,src/crewai/agents/agent_adapters/openai_agents/openai_adapter.py,OpenAIAgentAdapter,get_delegation_tools,166,0,0,0,0,0,1,1,0,0,agents,,Implement delegation tools support
+CrewAI,src/crewai/agents/agent_adapters/openai_agents/openai_adapter.py,OpenAIAgentAdapter,configure_structured_output,172,0,0,0,0,0,1,1,0,0,task,,Configure the structured output for the specific agent implementation.
+CrewAI,src/crewai/agents/agent_adapters/openai_agents/structured_output_converter.py,OpenAIConverterAdapter,configure_structured_output,29,0,0,0,0,0,1,1,0,0,task,,Configure the structured output for OpenAI agent based on task requirements.
+CrewAI,src/crewai/agents/agent_adapters/openai_agents/structured_output_converter.py,OpenAIConverterAdapter,enhance_system_prompt,57,0,0,0,0,0,1,1,0,0,base_prompt,,Enhance the base system prompt with structured output requirements if needed.
+CrewAI,src/crewai/agents/agent_adapters/openai_agents/structured_output_converter.py,OpenAIConverterAdapter,post_process_result,78,0,0,0,0,0,0,0,0,0,result,,Post-process the result to ensure it matches the expected format.
+CrewAI,src/crewai/agents/agent_adapters/langgraph/langgraph_tool_adapter.py,LangGraphToolAdapter,configure_tools,15,0,0,0,0,0,1,1,0,0,tools,,Configure and convert CrewAI tools to LangGraph-compatible format. LangGraph expects tools in langchain_core.tools format.
+CrewAI,src/crewai/agents/agent_adapters/langgraph/langgraph_tool_adapter.py,LangGraphToolAdapter,tools,60,0,0,0,0,0,1,1,0,0,,,
+CrewAI,src/crewai/agents/agent_adapters/langgraph/langgraph_adapter.py,LangGraphAgentAdapter,execute_task,123,0,0,0,0,0,1,1,0,0,"task,context,tools",,Execute a task using the LangGraph workflow.
+CrewAI,src/crewai/agents/agent_adapters/langgraph/langgraph_adapter.py,LangGraphAgentAdapter,create_agent_executor,200,0,0,0,0,0,1,1,0,0,tools,,Configure the LangGraph agent for execution.
+CrewAI,src/crewai/agents/agent_adapters/langgraph/langgraph_adapter.py,LangGraphAgentAdapter,configure_tools,204,0,0,0,0,0,1,1,0,0,tools,,Configure tools for the LangGraph agent.
+CrewAI,src/crewai/agents/agent_adapters/langgraph/langgraph_adapter.py,LangGraphAgentAdapter,get_delegation_tools,212,0,0,0,0,0,1,1,0,0,agents,,Implement delegation tools support for LangGraph.
+CrewAI,src/crewai/agents/agent_adapters/langgraph/langgraph_adapter.py,LangGraphAgentAdapter,get_output_converter,217,0,0,0,0,0,0,0,0,0,"llm,text,model,instructions",,Convert output format if needed.
+CrewAI,src/crewai/agents/agent_adapters/langgraph/langgraph_adapter.py,LangGraphAgentAdapter,configure_structured_output,223,0,0,0,0,0,0,0,0,0,task,,Configure the structured output for LangGraph.
+CrewAI,src/crewai/agents/agent_adapters/langgraph/structured_output_converter.py,LangGraphConverterAdapter,configure_structured_output,17,0,0,0,0,0,0,0,0,0,task,,Configure the structured output for LangGraph.
+CrewAI,src/crewai/agents/agent_adapters/langgraph/structured_output_converter.py,LangGraphConverterAdapter,enhance_system_prompt,48,0,0,0,0,0,1,1,0,0,original_prompt,,Add structured output instructions to the system prompt if needed
+CrewAI,src/crewai/agents/agent_adapters/langgraph/structured_output_converter.py,LangGraphConverterAdapter,post_process_result,55,0,0,0,0,0,0,0,0,0,result,,Post-process the result to ensure it matches the expected format
+CrewAI,src/crewai/agents/agent_builder/base_agent.py,BaseAgent,process_model_config,166,0,0,0,0,0,0,0,0,0,values,model_validator;classmethod,
+CrewAI,src/crewai/agents/agent_builder/base_agent.py,BaseAgent,validate_tools,171,0,0,0,0,0,1,1,0,0,tools,field_validator;classmethod,Validate and process the tools provided to the agent.
+CrewAI,src/crewai/agents/agent_builder/base_agent.py,BaseAgent,validate_and_set_attributes,199,0,0,0,0,0,0,0,0,0,,model_validator,
+CrewAI,src/crewai/agents/agent_builder/base_agent.py,BaseAgent,set_private_attrs,231,0,0,0,0,0,0,0,0,0,,model_validator,Set private attributes.
+CrewAI,src/crewai/agents/agent_builder/base_agent.py,BaseAgent,execute_task,252,0,0,0,0,0,1,1,0,0,"task,context,tools",abstractmethod,
+CrewAI,src/crewai/agents/agent_builder/base_agent.py,BaseAgent,create_agent_executor,261,0,0,0,0,0,1,1,0,0,tools,abstractmethod,
+CrewAI,src/crewai/agents/agent_builder/base_agent.py,BaseAgent,get_delegation_tools,265,0,0,0,0,0,1,1,0,0,agents,abstractmethod,Set the task tools that init BaseAgenTools class.
+CrewAI,src/crewai/agents/agent_builder/base_agent.py,BaseAgent,copy,269,0,0,0,0,0,1,1,0,0,,,Create a deep copy of the Agent.
+CrewAI,src/crewai/agents/agent_builder/base_agent.py,BaseAgent,interpolate_inputs,323,0,0,0,0,0,1,1,0,0,inputs,,Interpolate inputs into the agent description and backstory.
+CrewAI,src/crewai/agents/agent_builder/base_agent.py,BaseAgent,set_cache_handler,343,0,0,0,1,1,1,3,0,0,cache_handler,,Set the cache handler for the agent.
+CrewAI,src/crewai/agents/agent_builder/base_agent.py,BaseAgent,set_rpm_controller,355,0,0,0,0,0,1,1,0,0,rpm_controller,,Set the rpm controller for the agent.
+CrewAI,src/crewai/agents/agent_builder/base_agent.py,BaseAgent,set_knowledge,365,0,0,0,0,0,0,0,0,0,crew_embedder,,
+CrewAI,src/crewai/agents/agent_builder/utilities/base_token_process.py,TokenProcess,sum_prompt_tokens,12,0,0,0,0,0,1,1,0,0,tokens,,
+CrewAI,src/crewai/agents/agent_builder/utilities/base_token_process.py,TokenProcess,sum_completion_tokens,16,0,0,0,0,0,0,0,0,0,tokens,,
+CrewAI,src/crewai/agents/agent_builder/utilities/base_token_process.py,TokenProcess,sum_cached_prompt_tokens,20,0,0,0,0,0,1,1,0,0,tokens,,
+CrewAI,src/crewai/agents/agent_builder/utilities/base_token_process.py,TokenProcess,sum_successful_requests,23,0,0,0,0,0,0,0,0,0,requests,,
+CrewAI,src/crewai/agents/agent_builder/utilities/base_token_process.py,TokenProcess,get_summary,26,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/agents/agent_builder/utilities/base_output_converter.py,OutputConverter,to_pydantic,34,0,0,0,0,0,0,0,0,0,current_attempt,abstractmethod,Convert text to pydantic.
+CrewAI,src/crewai/agents/agent_builder/utilities/base_output_converter.py,OutputConverter,to_json,39,0,0,0,0,0,0,0,0,0,current_attempt,abstractmethod,Convert text to json.
+CrewAI,src/crewai/tasks/conditional_task.py,ConditionalTask,should_execute,29,0,0,0,0,0,0,0,0,0,context,,Determines whether the conditional task should be executed based on the provided context.
+CrewAI,src/crewai/tasks/conditional_task.py,ConditionalTask,get_skipped_task_output,41,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/tasks/task_output.py,TaskOutput,set_summary,31,0,0,0,0,0,0,0,0,0,,model_validator,Set the summary field based on the description.
+CrewAI,src/crewai/tasks/task_output.py,TaskOutput,to_dict,50,0,0,0,0,0,0,0,0,0,,,Convert json_output and pydantic_output to a dictionary.
+CrewAI,src/crewai/rag/factory.py,,create_client,14,0,0,0,0,0,0,0,0,0,config,,Create a client from configuration using the appropriate factory.
+CrewAI,src/crewai/rag/config/utils.py,,set_rag_config,29,0,0,0,0,0,0,0,0,0,config,,Set global RAG client configuration and instantiate the client.
+CrewAI,src/crewai/rag/config/utils.py,,get_rag_config,40,0,0,0,0,0,0,0,0,0,,,Get current RAG configuration.
+CrewAI,src/crewai/rag/config/utils.py,,get_rag_client,62,0,0,0,0,0,0,0,0,0,,,Get the current RAG client instance.
+CrewAI,src/crewai/rag/config/utils.py,,clear_rag_config,84,0,0,0,0,0,0,0,0,0,,,"Clear the current RAG configuration and client, reverting to defaults."
+CrewAI,src/crewai/rag/config/optional_imports/protocols.py,ChromaFactoryModule,create_client,17,0,0,0,0,0,0,0,0,0,config,,Creates a ChromaDB client from configuration.
+CrewAI,src/crewai/rag/config/optional_imports/protocols.py,QdrantFactoryModule,create_client,25,0,0,0,0,0,0,0,0,0,config,,Creates a Qdrant client from configuration.
+CrewAI,src/crewai/rag/chromadb/client.py,ChromaDBClient,create_collection,60,0,0,0,0,0,0,0,0,0,,,Create a new collection in ChromaDB.
+CrewAI,src/crewai/rag/chromadb/client.py,ChromaDBClient,acreate_collection,113,0,1,0,0,0,0,0,0,0,,,Create a new collection in ChromaDB asynchronously.
+CrewAI,src/crewai/rag/chromadb/client.py,ChromaDBClient,get_or_create_collection,170,0,0,0,0,0,0,0,0,0,,,Get an existing collection or create it if it doesn't exist.
+CrewAI,src/crewai/rag/chromadb/client.py,ChromaDBClient,aget_or_create_collection,220,0,1,0,0,0,0,0,0,0,,,Get an existing collection or create it if it doesn't exist asynchronously.
+CrewAI,src/crewai/rag/chromadb/client.py,ChromaDBClient,add_documents,273,0,0,0,0,0,0,0,0,0,,,Add documents with their embeddings to a collection.
+CrewAI,src/crewai/rag/chromadb/client.py,ChromaDBClient,aadd_documents,315,0,1,0,0,0,0,0,0,0,,,Add documents with their embeddings to a collection asynchronously.
+CrewAI,src/crewai/rag/chromadb/client.py,ChromaDBClient,search,356,0,0,0,0,0,0,0,0,0,,,Search for similar documents using a query.
+CrewAI,src/crewai/rag/chromadb/client.py,ChromaDBClient,asearch,414,0,1,0,0,0,0,0,0,0,,,Search for similar documents using a query asynchronously.
+CrewAI,src/crewai/rag/chromadb/client.py,ChromaDBClient,delete_collection,472,0,0,0,0,0,0,0,0,0,,,Delete a collection and all its data.
+CrewAI,src/crewai/rag/chromadb/client.py,ChromaDBClient,adelete_collection,499,0,1,0,0,0,0,0,0,0,,,Delete a collection and all its data asynchronously.
+CrewAI,src/crewai/rag/chromadb/client.py,ChromaDBClient,reset,531,0,0,0,0,0,0,0,0,0,,,Reset the vector database by deleting all collections and data.
+CrewAI,src/crewai/rag/chromadb/client.py,ChromaDBClient,areset,554,0,1,0,0,0,0,0,0,0,,,Reset the vector database by deleting all collections and data asynchronously.
+CrewAI,src/crewai/rag/chromadb/factory.py,,create_client,12,0,0,0,0,0,0,0,0,0,config,,Create a ChromaDBClient from configuration.
+CrewAI,src/crewai/rag/qdrant/client.py,QdrantClient,create_collection,57,0,0,0,0,0,0,0,0,0,,,Create a new collection in Qdrant.
+CrewAI,src/crewai/rag/qdrant/client.py,QdrantClient,acreate_collection,95,0,1,0,0,0,0,0,0,0,,,Create a new collection in Qdrant asynchronously.
+CrewAI,src/crewai/rag/qdrant/client.py,QdrantClient,get_or_create_collection,135,0,0,0,0,0,0,0,0,0,,,Get an existing collection or create it if it doesn't exist.
+CrewAI,src/crewai/rag/qdrant/client.py,QdrantClient,aget_or_create_collection,179,0,1,0,0,0,0,0,0,0,,,Get an existing collection or create it if it doesn't exist asynchronously.
+CrewAI,src/crewai/rag/qdrant/client.py,QdrantClient,add_documents,223,0,0,0,0,0,0,0,0,0,,,Add documents with their embeddings to a collection.
+CrewAI,src/crewai/rag/qdrant/client.py,QdrantClient,aadd_documents,265,0,1,0,0,0,0,0,0,0,,,Add documents with their embeddings to a collection asynchronously.
+CrewAI,src/crewai/rag/qdrant/client.py,QdrantClient,search,306,0,0,0,0,0,0,0,0,0,,,Search for similar documents using a query.
+CrewAI,src/crewai/rag/qdrant/client.py,QdrantClient,asearch,361,0,1,0,0,0,0,0,0,0,,,Search for similar documents using a query asynchronously.
+CrewAI,src/crewai/rag/qdrant/client.py,QdrantClient,delete_collection,415,0,0,0,0,0,0,0,0,0,,,Delete a collection and all its data.
+CrewAI,src/crewai/rag/qdrant/client.py,QdrantClient,adelete_collection,440,0,1,0,0,0,0,0,0,0,,,Delete a collection and all its data asynchronously.
+CrewAI,src/crewai/rag/qdrant/client.py,QdrantClient,reset,465,0,0,0,0,0,0,0,0,0,,,Reset the vector database by deleting all collections and data.
+CrewAI,src/crewai/rag/qdrant/client.py,QdrantClient,areset,484,0,1,0,0,0,0,0,0,0,,,Reset the vector database by deleting all collections and data asynchronously.
+CrewAI,src/crewai/rag/qdrant/factory.py,,create_client,8,0,0,0,0,0,0,0,0,0,config,,Create a Qdrant client from configuration.
+CrewAI,src/crewai/rag/storage/base_rag_storage.py,BaseRAGStorage,save,38,0,0,0,0,0,0,0,0,0,"value,metadata",abstractmethod,Save a value with metadata to the storage.
+CrewAI,src/crewai/rag/storage/base_rag_storage.py,BaseRAGStorage,search,43,0,0,0,0,0,0,0,0,0,"query,limit,filter,score_threshold",abstractmethod,Search for entries in the storage.
+CrewAI,src/crewai/rag/storage/base_rag_storage.py,BaseRAGStorage,reset,54,0,0,0,0,0,0,0,0,0,,abstractmethod,Reset the storage.
+CrewAI,src/crewai/rag/storage/base_rag_storage.py,BaseRAGStorage,setup_config,70,0,0,0,0,0,0,0,0,0,config,,Setup the config of the storage.
+CrewAI,src/crewai/rag/storage/base_rag_storage.py,BaseRAGStorage,initialize_client,74,0,0,0,0,0,0,0,0,0,,,Initialize the client of the storage. This should setup the app and the db collection
+CrewAI,src/crewai/rag/core/base_client.py,BaseClient,create_collection,113,0,0,0,0,0,0,0,0,0,,abstractmethod,Create a new collection/index in the vector database.
+CrewAI,src/crewai/rag/core/base_client.py,BaseClient,acreate_collection,127,0,1,0,0,0,0,0,0,0,,abstractmethod,Create a new collection/index in the vector database asynchronously.
+CrewAI,src/crewai/rag/core/base_client.py,BaseClient,get_or_create_collection,141,0,0,0,0,0,0,0,0,0,,abstractmethod,Get an existing collection or create it if it doesn't exist.
+CrewAI,src/crewai/rag/core/base_client.py,BaseClient,aget_or_create_collection,161,0,1,0,0,0,0,0,0,0,,abstractmethod,Get an existing collection or create it if it doesn't exist asynchronously.
+CrewAI,src/crewai/rag/core/base_client.py,BaseClient,add_documents,179,0,0,0,0,0,0,0,0,0,,abstractmethod,Add documents with their embeddings to a collection.
+CrewAI,src/crewai/rag/core/base_client.py,BaseClient,aadd_documents,231,0,1,0,0,0,0,0,0,0,,abstractmethod,Add documents with their embeddings to a collection asynchronously.
+CrewAI,src/crewai/rag/core/base_client.py,BaseClient,search,272,0,0,0,0,0,0,0,0,0,,abstractmethod,Search for similar documents using a query.
+CrewAI,src/crewai/rag/core/base_client.py,BaseClient,asearch,321,0,1,0,0,0,0,0,0,0,,abstractmethod,Search for similar documents using a query asynchronously.
+CrewAI,src/crewai/rag/core/base_client.py,BaseClient,delete_collection,362,0,0,0,0,0,0,0,0,0,,abstractmethod,Delete a collection and all its data.
+CrewAI,src/crewai/rag/core/base_client.py,BaseClient,adelete_collection,384,0,1,0,0,0,0,0,0,0,,abstractmethod,Delete a collection and all its data asynchronously.
+CrewAI,src/crewai/rag/core/base_client.py,BaseClient,reset,408,0,0,0,0,0,0,0,0,0,,abstractmethod,Reset the vector database by deleting all collections and data.
+CrewAI,src/crewai/rag/core/base_client.py,BaseClient,areset,428,0,1,0,0,0,0,0,0,0,,abstractmethod,Reset the vector database by deleting all collections and data asynchronously.
+CrewAI,src/crewai/rag/embeddings/factory.py,,get_embedding_function,49,0,0,0,0,0,0,0,0,0,config,,Get embedding function - delegates to ChromaDB.
+CrewAI,src/crewai/rag/embeddings/configurator.py,EmbeddingConfigurator,configure_embedder,24,0,0,0,0,0,0,0,0,0,embedder_config,,Configures and returns an embedding function based on the provided config.
+CrewAI,src/crewai/experimental/evaluation/json_parser.py,,extract_json_from_llm_response,8,0,0,0,0,0,0,0,0,0,text,,
+CrewAI,src/crewai/experimental/evaluation/agent_evaluator.py,AgentEvaluator,set_iteration,183,0,0,0,0,0,0,0,0,0,iteration,,
+CrewAI,src/crewai/experimental/evaluation/agent_evaluator.py,AgentEvaluator,reset_iterations_results,186,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/experimental/evaluation/agent_evaluator.py,AgentEvaluator,get_evaluation_results,189,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/experimental/evaluation/agent_evaluator.py,AgentEvaluator,display_results_with_iterations,200,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/experimental/evaluation/agent_evaluator.py,AgentEvaluator,get_agent_evaluation,205,0,0,0,0,0,1,1,0,0,"strategy,include_evaluation_feedback",,
+CrewAI,src/crewai/experimental/evaluation/agent_evaluator.py,AgentEvaluator,display_evaluation_with_feedback,240,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/experimental/evaluation/agent_evaluator.py,AgentEvaluator,evaluate,245,0,0,0,0,0,1,1,0,0,"agent,execution_trace,final_output,state,task",,
+CrewAI,src/crewai/experimental/evaluation/agent_evaluator.py,AgentEvaluator,emit_evaluation_started_event,292,0,0,1,0,0,1,2,0,0,"agent_role,agent_id,task_id",,
+CrewAI,src/crewai/experimental/evaluation/agent_evaluator.py,AgentEvaluator,emit_evaluation_completed_event,305,0,0,1,0,0,1,2,0,0,"agent_role,agent_id,task_id,metric_category,score",,
+CrewAI,src/crewai/experimental/evaluation/agent_evaluator.py,AgentEvaluator,emit_evaluation_failed_event,325,0,0,1,0,0,1,2,0,0,"agent_role,agent_id,error,task_id",,
+CrewAI,src/crewai/experimental/evaluation/agent_evaluator.py,,create_default_evaluator,340,0,0,0,0,0,1,1,0,0,"agents,llm",,
+CrewAI,src/crewai/experimental/evaluation/evaluation_listener.py,EvaluationTraceCallback,setup_listeners,50,0,0,0,1,1,0,2,0,0,event_bus,,
+CrewAI,src/crewai/experimental/evaluation/evaluation_listener.py,EvaluationTraceCallback,on_agent_started,52,1,0,1,1,1,1,4,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/experimental/evaluation/evaluation_listener.py,EvaluationTraceCallback,on_lite_agent_started,56,1,0,1,1,1,1,4,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/experimental/evaluation/evaluation_listener.py,EvaluationTraceCallback,on_agent_completed,60,1,0,1,1,1,1,4,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/experimental/evaluation/evaluation_listener.py,EvaluationTraceCallback,on_lite_agent_completed,64,1,0,1,1,1,1,4,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/experimental/evaluation/evaluation_listener.py,EvaluationTraceCallback,on_tool_completed,68,1,0,1,1,1,1,4,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/experimental/evaluation/evaluation_listener.py,EvaluationTraceCallback,on_tool_usage_error,74,1,0,1,1,1,1,4,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/experimental/evaluation/evaluation_listener.py,EvaluationTraceCallback,on_tool_execution_error,84,1,0,1,1,1,1,4,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/experimental/evaluation/evaluation_listener.py,EvaluationTraceCallback,on_tool_selection_error,94,1,0,1,1,1,1,4,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/experimental/evaluation/evaluation_listener.py,EvaluationTraceCallback,on_tool_validate_input_error,104,1,0,1,1,1,1,4,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/experimental/evaluation/evaluation_listener.py,EvaluationTraceCallback,on_llm_call_started,114,1,0,1,1,1,0,3,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/experimental/evaluation/evaluation_listener.py,EvaluationTraceCallback,on_llm_call_completed,118,1,0,1,1,1,0,3,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/experimental/evaluation/evaluation_listener.py,EvaluationTraceCallback,on_lite_agent_start,121,0,0,1,1,1,1,4,1,1,agent_info,,
+CrewAI,src/crewai/experimental/evaluation/evaluation_listener.py,EvaluationTraceCallback,on_agent_start,139,0,0,1,1,1,1,4,1,1,"agent,task",,
+CrewAI,src/crewai/experimental/evaluation/evaluation_listener.py,EvaluationTraceCallback,on_agent_finish,154,0,0,1,1,1,1,4,1,1,"agent,task,output",,
+CrewAI,src/crewai/experimental/evaluation/evaluation_listener.py,EvaluationTraceCallback,on_lite_agent_finish,166,0,0,1,1,1,1,4,1,1,output,,
+CrewAI,src/crewai/experimental/evaluation/evaluation_listener.py,EvaluationTraceCallback,on_tool_use,174,0,0,1,1,1,1,4,1,1,"tool_name,tool_args,result,success,error_type",,
+CrewAI,src/crewai/experimental/evaluation/evaluation_listener.py,EvaluationTraceCallback,on_llm_call_start,202,0,0,1,1,1,1,4,1,1,"messages,tools",,
+CrewAI,src/crewai/experimental/evaluation/evaluation_listener.py,EvaluationTraceCallback,on_llm_call_end,222,0,0,1,1,1,0,3,1,1,"messages,response",,
+CrewAI,src/crewai/experimental/evaluation/evaluation_listener.py,EvaluationTraceCallback,get_trace,256,0,0,0,1,1,1,3,0,0,"agent_id,task_id",,
+CrewAI,src/crewai/experimental/evaluation/evaluation_listener.py,,create_evaluation_callbacks,261,0,0,0,1,1,0,2,0,0,,,
+CrewAI,src/crewai/experimental/evaluation/base_evaluator.py,MetricCategory,title,21,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/experimental/evaluation/base_evaluator.py,BaseEvaluator,evaluate,57,0,0,0,0,0,1,1,0,0,"agent,execution_trace,final_output,task",abc.abstractmethod,
+CrewAI,src/crewai/experimental/evaluation/evaluation_display.py,EvaluationDisplayFormatter,display_evaluation_with_feedback,21,0,0,0,0,0,0,0,0,0,iterations_results,,
+CrewAI,src/crewai/experimental/evaluation/evaluation_display.py,EvaluationDisplayFormatter,display_summary_results,100,0,0,0,0,0,0,0,0,0,iterations_results,,
+CrewAI,src/crewai/experimental/evaluation/testing.py,,assert_experiment_successfully,8,0,0,0,0,0,0,0,0,0,"experiment_results,baseline_filepath",,
+CrewAI,src/crewai/experimental/evaluation/testing.py,,assert_experiment_no_regression,26,0,0,0,0,0,0,0,0,0,comparison_result,,
+CrewAI,src/crewai/experimental/evaluation/testing.py,,run_experiment,38,0,0,1,0,0,1,2,0,0,"dataset,crew,agents,verbose",,
+CrewAI,src/crewai/experimental/evaluation/metrics/reasoning_metrics.py,ReasoningEfficiencyEvaluator,evaluate,36,0,0,0,0,0,1,1,0,0,"agent,execution_trace,final_output,task",,
+CrewAI,src/crewai/experimental/evaluation/metrics/goal_metrics.py,GoalAlignmentEvaluator,evaluate,14,0,0,0,0,0,1,1,0,0,"agent,execution_trace,final_output,task",,
+CrewAI,src/crewai/experimental/evaluation/metrics/semantic_quality_metrics.py,SemanticQualityEvaluator,evaluate,14,0,0,0,0,0,1,1,0,0,"agent,execution_trace,final_output,task",,
+CrewAI,src/crewai/experimental/evaluation/metrics/tools_metrics.py,ToolSelectionEvaluator,evaluate,16,0,0,0,0,0,1,1,0,0,"agent,execution_trace,final_output,task",,
+CrewAI,src/crewai/experimental/evaluation/metrics/tools_metrics.py,ParameterExtractionEvaluator,evaluate,132,0,0,0,0,0,1,1,0,0,"agent,execution_trace,final_output,task",,
+CrewAI,src/crewai/experimental/evaluation/metrics/tools_metrics.py,ToolInvocationEvaluator,evaluate,274,0,0,0,0,0,1,1,0,0,"agent,execution_trace,final_output,task",,
+CrewAI,src/crewai/experimental/evaluation/experiment/result_display.py,ExperimentResultsDisplay,summary,11,0,0,0,0,0,0,0,0,0,experiment_results,,
+CrewAI,src/crewai/experimental/evaluation/experiment/result_display.py,ExperimentResultsDisplay,comparison_summary,26,0,0,0,0,0,0,0,0,0,"comparison,baseline_timestamp",,
+CrewAI,src/crewai/experimental/evaluation/experiment/runner.py,ExperimentRunner,run,17,0,0,1,0,0,1,2,0,0,"crew,agents,print_summary",,
+CrewAI,src/crewai/experimental/evaluation/experiment/result.py,ExperimentResults,to_json,24,0,0,0,0,0,0,0,0,0,filepath,,
+CrewAI,src/crewai/experimental/evaluation/experiment/result.py,ExperimentResults,compare_with_baseline,38,0,0,0,0,0,0,0,0,0,"baseline_filepath,save_current,print_summary",,
+CrewAI,src/crewai/events/base_events.py,BaseEvent,to_json,19,0,0,0,0,0,0,0,0,0,exclude,,Converts the event to a JSON-serializable dictionary.
+CrewAI,src/crewai/events/base_event_listener.py,BaseEventListener,setup_listeners,14,0,0,0,0,1,0,1,0,0,crewai_event_bus,abstractmethod,
+CrewAI,src/crewai/events/event_listener.py,EventListener,setup_listeners,108,0,0,0,0,1,0,1,0,0,crewai_event_bus,,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_crew_started,110,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_crew_completed,115,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_crew_failed,129,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_crew_train_started,138,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_crew_train_completed,144,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_crew_train_failed,150,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_crew_test_result,154,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_task_started,165,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_task_completed,175,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_task_failed,193,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_agent_execution_started,213,1,0,1,0,1,1,3,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_agent_execution_completed,221,1,0,1,0,1,1,3,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_lite_agent_execution_started,231,1,0,1,0,1,1,3,1,1,"source,event",crewai_event_bus.on,Handle LiteAgent execution started event.
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_lite_agent_execution_completed,240,1,0,1,0,1,1,3,1,1,"source,event",crewai_event_bus.on,Handle LiteAgent execution completed event.
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_lite_agent_execution_error,249,1,0,1,0,1,1,3,1,1,"source,event",crewai_event_bus.on,Handle LiteAgent execution error event.
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_flow_created,261,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_flow_started,266,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_flow_finished,273,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_method_execution_started,279,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_method_execution_finished,288,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_method_execution_failed,297,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_tool_usage_started,308,1,0,1,0,1,1,3,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_tool_usage_finished,322,1,0,1,0,1,1,3,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_tool_usage_error,335,1,0,1,0,1,1,3,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_llm_call_started,352,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_llm_call_completed,363,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_llm_call_failed,371,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_llm_stream_chunk,379,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_llm_guardrail_started,392,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_llm_guardrail_completed,401,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_crew_test_started,407,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_crew_test_completed,421,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_crew_test_failed,428,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_knowledge_retrieval_started,432,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_knowledge_retrieval_completed,446,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_knowledge_query_started,460,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_knowledge_query_failed,464,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_knowledge_query_completed,472,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_knowledge_search_query_failed,476,1,0,1,0,1,0,2,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_agent_reasoning_started,488,1,0,1,0,1,1,3,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_agent_reasoning_completed,496,1,0,1,0,1,1,3,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_agent_reasoning_failed,504,1,0,1,0,1,1,3,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_agent_logs_started,513,1,0,1,1,1,1,4,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_listener.py,EventListener,on_agent_logs_execution,521,1,0,1,1,1,1,4,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/event_bus.py,CrewAIEventsBus,on,37,0,0,0,1,0,0,1,0,0,event_type,,Decorator to register an event handler for a specific event type.
+CrewAI,src/crewai/events/event_bus.py,CrewAIEventsBus,emit,64,0,0,0,1,0,0,1,0,0,"source,event",,Emit an event to all registered handlers
+CrewAI,src/crewai/events/event_bus.py,CrewAIEventsBus,register_handler,84,0,0,0,1,1,0,2,0,0,"event_type,handler",,Register an event handler for a specific event type
+CrewAI,src/crewai/events/event_bus.py,CrewAIEventsBus,scoped_handlers,95,0,0,0,1,1,0,2,0,0,,contextmanager,Context manager for temporary event handling scope. Useful for testing or temporary event handling.
+CrewAI,src/crewai/events/types/crew_events.py,CrewBaseEvent,set_crew_fingerprint,21,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/events/types/crew_events.py,CrewBaseEvent,to_json,31,0,0,0,0,0,0,0,0,0,exclude,,
+CrewAI,src/crewai/events/types/agent_events.py,AgentExecutionStartedEvent,set_fingerprint_data,27,0,0,0,0,0,1,1,0,0,,model_validator,Set fingerprint data from the agent if available.
+CrewAI,src/crewai/events/types/agent_events.py,AgentExecutionCompletedEvent,set_fingerprint_data,51,0,0,0,0,0,1,1,0,0,,model_validator,Set fingerprint data from the agent if available.
+CrewAI,src/crewai/events/types/agent_events.py,AgentExecutionErrorEvent,set_fingerprint_data,75,0,0,0,0,0,1,1,0,0,,model_validator,Set fingerprint data from the agent if available.
+CrewAI,src/crewai/events/listeners/memory_listener.py,MemoryListener,setup_listeners,20,0,0,0,0,1,0,1,0,0,crewai_event_bus,,
+CrewAI,src/crewai/events/listeners/memory_listener.py,MemoryListener,on_memory_retrieval_started,22,1,0,1,0,1,1,3,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/listeners/memory_listener.py,MemoryListener,on_memory_retrieval_completed,34,1,0,1,0,1,1,3,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/listeners/memory_listener.py,MemoryListener,on_memory_query_completed,47,1,0,1,0,1,1,3,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/listeners/memory_listener.py,MemoryListener,on_memory_query_failed,59,1,0,1,0,1,1,3,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/listeners/memory_listener.py,MemoryListener,on_memory_save_started,71,1,0,1,0,1,1,3,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/listeners/memory_listener.py,MemoryListener,on_memory_save_completed,83,1,0,1,0,1,1,3,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/listeners/memory_listener.py,MemoryListener,on_memory_save_failed,97,1,0,1,0,1,1,3,1,1,"source,event",crewai_event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,setup_listeners,124,0,0,0,1,1,0,2,0,0,crewai_event_bus,,Setup event listeners - delegates to specific handlers
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_flow_created,140,1,0,1,1,1,0,3,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_flow_started,144,1,0,1,1,1,0,3,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_method_started,150,1,0,1,1,1,0,3,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_method_finished,154,1,0,1,1,1,0,3,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_method_failed,158,1,0,1,1,1,0,3,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_flow_finished,162,1,0,1,1,1,0,3,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_flow_plot,168,1,0,1,1,1,0,3,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_crew_started,175,1,0,1,1,1,0,3,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_crew_completed,181,1,0,1,1,1,0,3,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_crew_failed,187,1,0,1,1,1,0,3,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_task_started,192,1,0,1,1,1,0,3,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_task_completed,196,1,0,1,1,1,0,3,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_task_failed,200,1,0,1,1,1,0,3,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_agent_started,204,1,0,1,1,1,1,4,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_agent_completed,208,1,0,1,1,1,1,4,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_lite_agent_started,212,1,0,1,1,1,1,4,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_lite_agent_completed,216,1,0,1,1,1,1,4,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_lite_agent_error,220,1,0,1,1,1,1,4,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_agent_error,224,1,0,1,1,1,1,4,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_guardrail_started,228,1,0,1,1,1,0,3,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_guardrail_completed,232,1,0,1,1,1,0,3,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_llm_call_started,239,1,0,1,1,1,0,3,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_llm_call_completed,243,1,0,1,1,1,0,3,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_llm_call_failed,247,1,0,1,1,1,0,3,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_tool_started,251,1,0,1,1,1,1,4,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_tool_finished,255,1,0,1,1,1,1,4,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_tool_error,259,1,0,1,1,1,1,4,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_memory_query_started,263,1,0,1,1,1,1,4,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_memory_query_completed,267,1,0,1,1,1,1,4,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_memory_query_failed,271,1,0,1,1,1,1,4,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_memory_save_started,275,1,0,1,1,1,1,4,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_memory_save_completed,279,1,0,1,1,1,1,4,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_memory_save_failed,283,1,0,1,1,1,1,4,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_agent_reasoning_started,287,1,0,1,1,1,1,4,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_agent_reasoning_completed,291,1,0,1,1,1,1,4,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_listener.py,TraceCollectionListener,on_agent_reasoning_failed,295,1,0,1,1,1,1,4,1,1,"source,event",event_bus.on,
+CrewAI,src/crewai/events/listeners/tracing/trace_batch_manager.py,TraceBatch,to_dict,30,0,0,0,1,1,0,2,0,0,,,
+CrewAI,src/crewai/events/listeners/tracing/trace_batch_manager.py,TraceBatchManager,initialize_batch,59,0,0,0,1,1,0,2,0,0,"user_context,execution_metadata,use_ephemeral",,Initialize a new trace batch
+CrewAI,src/crewai/events/listeners/tracing/trace_batch_manager.py,TraceBatchManager,add_event,149,0,0,1,1,1,0,3,1,0,trace_event,,Add event to buffer
+CrewAI,src/crewai/events/listeners/tracing/trace_batch_manager.py,TraceBatchManager,finalize_batch,193,0,0,0,1,1,0,2,0,0,,,Finalize batch and return it for sending
+CrewAI,src/crewai/events/listeners/tracing/trace_batch_manager.py,TraceBatchManager,has_events,282,0,0,1,1,1,0,3,1,0,,,Check if there are events in the buffer
+CrewAI,src/crewai/events/listeners/tracing/trace_batch_manager.py,TraceBatchManager,get_event_count,286,0,0,1,1,1,0,3,1,0,,,Get number of events in buffer
+CrewAI,src/crewai/events/listeners/tracing/trace_batch_manager.py,TraceBatchManager,is_batch_initialized,290,0,0,0,1,1,0,2,0,0,,,Check if batch is initialized
+CrewAI,src/crewai/events/listeners/tracing/trace_batch_manager.py,TraceBatchManager,record_start_time,294,0,0,1,1,1,0,3,1,0,key,,Record start time for duration calculation
+CrewAI,src/crewai/events/listeners/tracing/trace_batch_manager.py,TraceBatchManager,calculate_duration,298,0,0,0,1,1,0,2,0,0,key,,Calculate duration in milliseconds from recorded start time
+CrewAI,src/crewai/events/listeners/tracing/trace_batch_manager.py,TraceBatchManager,get_trace_id,309,0,0,0,1,1,0,2,0,0,,,Get current trace ID
+CrewAI,src/crewai/events/listeners/tracing/types.py,TraceEvent,to_dict,18,0,0,0,1,1,0,2,0,0,,,
+CrewAI,src/crewai/events/listeners/tracing/utils.py,,is_tracing_enabled,17,0,0,0,0,1,0,1,0,0,,,
+CrewAI,src/crewai/events/listeners/tracing/utils.py,,on_first_execution_tracing_confirmation,21,0,0,1,0,1,0,2,1,1,,,
+CrewAI,src/crewai/events/listeners/tracing/utils.py,,get_user_id,113,0,0,0,0,1,0,1,0,0,,,"Stable, anonymized user identifier with caching."
+CrewAI,src/crewai/events/listeners/tracing/utils.py,,is_first_execution,133,0,0,0,0,1,0,1,0,0,,,True if this is the first execution for this user.
+CrewAI,src/crewai/events/listeners/tracing/utils.py,,mark_first_execution_done,139,0,0,0,0,1,0,1,0,0,,,Mark that the first execution has been completed.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,create_panel,34,0,0,0,0,0,0,0,0,0,"content,title,style",,Create a standardized panel with consistent styling.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,create_status_content,43,0,0,0,0,0,1,1,0,0,"title,name,status_style,tool_args",,Create standardized status content with consistent formatting.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,update_tree_label,67,0,0,0,0,0,0,0,0,0,"tree,prefix,name,style,status",,Update tree label with consistent formatting.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,add_tree_node,84,0,0,0,0,0,0,0,0,0,"parent,text,style",,Add a node to the tree with consistent styling.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,print,88,0,0,0,0,0,0,0,0,0,,,Custom print that replaces consecutive Tree renders.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,pause_live_updates,131,0,0,0,0,0,0,0,0,0,,,Pause Live session updates to allow for human input without interference.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,resume_live_updates,139,0,0,0,0,0,0,0,0,0,,,Resume Live session updates after human input is complete.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,print_panel,144,0,0,0,0,0,0,0,0,0,"content,title,style,is_flow",,Print a panel with consistent formatting if verbose is enabled.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,update_crew_tree,157,0,0,0,0,0,0,0,0,0,"tree,crew_name,source_id,status,final_string_output",,Handle crew tree updates with consistent formatting.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,create_crew_tree,199,0,0,0,0,0,0,0,0,0,"crew_name,source_id",,Create and initialize a new crew tree with initial status.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,create_task_branch,222,0,0,0,0,0,0,0,0,0,"crew_tree,task_id,task_name",,Create and initialize a task branch.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,update_task_status,256,0,0,0,0,0,1,1,0,0,"crew_tree,task_id,agent_role,status,task_name",,Update task status in the tree.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,create_agent_branch,308,0,0,0,0,0,1,1,0,0,"task_branch,agent_role,crew_tree",,Create and initialize an agent branch.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,update_agent_status,326,0,0,0,0,0,1,1,0,0,"agent_branch,agent_role,crew_tree,status",,Update agent status in the tree.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,create_flow_tree,339,0,0,0,0,0,0,0,0,0,"flow_name,flow_id",,Create and initialize a flow tree.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,start_flow,359,0,0,1,0,0,0,1,0,0,"flow_name,flow_id",,Initialize a flow execution tree.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,update_flow_status,377,0,0,0,0,0,0,0,0,0,"flow_tree,flow_name,flow_id,status",,Update flow status in the tree.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,update_method_status,424,0,0,0,0,0,0,0,0,0,"method_branch,flow_tree,method_name,status",,Update method status in the flow tree.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,get_llm_tree,469,0,0,0,0,0,1,1,0,0,tool_name,,
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_llm_tool_usage_started,480,0,0,0,0,0,1,1,0,0,"tool_name,tool_args",,
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_llm_tool_usage_finished,497,0,0,0,0,0,1,1,0,0,tool_name,,
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_llm_tool_usage_error,506,0,0,1,0,0,1,2,0,0,"tool_name,error",,
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_tool_usage_started,521,0,0,0,0,0,1,1,0,0,"agent_branch,tool_name,crew_tree,tool_args",,Handle tool usage started event.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_tool_usage_finished,570,0,0,0,0,0,1,1,0,0,"tool_branch,tool_name,crew_tree",,Handle tool usage finished event.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_tool_usage_error,601,0,0,1,0,0,1,2,0,0,"tool_branch,tool_name,error,crew_tree",,Handle tool usage error event.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_llm_call_started,632,0,0,0,0,0,1,1,0,0,"agent_branch,crew_tree",,Handle LLM call started event.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_llm_call_completed,673,0,0,0,0,0,1,1,0,0,"tool_branch,agent_branch,crew_tree",,Handle LLM call completed event.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_llm_call_failed,738,0,0,0,0,0,1,1,0,0,"tool_branch,error,crew_tree",,Handle LLM call failed event.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_crew_test_started,790,0,0,0,0,0,0,0,0,0,"crew_name,source_id,n_iterations",,Handle crew test started event.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_crew_test_completed,825,0,0,0,0,0,0,0,0,0,"flow_tree,crew_name",,Handle crew test completed event.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_crew_train_started,860,0,0,0,0,0,0,0,0,0,"crew_name,timestamp",,Handle crew train started event.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_crew_train_completed,875,0,0,0,0,0,0,0,0,0,"crew_name,timestamp",,Handle crew train completed event.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_crew_train_failed,890,0,0,0,0,0,0,0,0,0,crew_name,,Handle crew train failed event.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_crew_test_failed,903,0,0,0,0,0,0,0,0,0,crew_name,,Handle crew test failed event.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,create_lite_agent_branch,916,0,0,0,0,0,1,1,0,0,lite_agent_role,,Create and initialize a lite agent branch.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,update_lite_agent_status,936,0,0,0,0,0,1,1,0,0,"lite_agent_branch,lite_agent_role,status",,Update lite agent status in the tree.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_lite_agent_execution,979,0,0,0,0,0,1,1,0,0,"lite_agent_role,status,error",,Handle lite agent execution events with consistent formatting.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_knowledge_retrieval_started,1007,0,0,0,0,0,1,1,0,0,"agent_branch,crew_tree",,Handle knowledge retrieval started event.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_knowledge_retrieval_completed,1035,0,0,0,0,0,1,1,0,0,"agent_branch,crew_tree,retrieved_knowledge",,Handle knowledge retrieval completed event.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_knowledge_query_started,1112,0,0,0,0,0,1,1,0,0,"agent_branch,task_prompt,crew_tree",,Handle knowledge query generated event.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_knowledge_query_failed,1135,0,0,0,0,0,1,1,0,0,"agent_branch,error,crew_tree",,Handle knowledge query failed event.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_knowledge_query_completed,1160,0,0,0,0,0,1,1,0,0,"agent_branch,crew_tree",,Handle knowledge query completed event.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_knowledge_search_query_failed,1181,0,0,0,0,0,1,1,0,0,"agent_branch,error,crew_tree",,Handle knowledge search query failed event.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_reasoning_started,1208,0,0,0,0,0,1,1,0,0,"agent_branch,attempt,crew_tree",,Handle agent reasoning started (or refinement) event.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_reasoning_completed,1248,0,0,0,0,0,1,1,0,0,"plan,ready,crew_tree",,Handle agent reasoning completed event.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_reasoning_failed,1292,0,0,0,0,0,1,1,0,0,"error,crew_tree",,Handle agent reasoning failure event.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_agent_logs_started,1329,0,0,0,1,0,1,2,0,0,"agent_role,task_description,verbose",,Handle agent logs started event.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_agent_logs_execution,1360,0,0,0,1,0,1,2,0,0,"agent_role,formatted_answer,verbose",,Handle agent logs execution event.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_memory_retrieval_started,1474,0,0,0,0,0,1,1,0,0,"agent_branch,crew_tree",,
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_memory_retrieval_completed,1498,0,0,0,0,0,1,1,0,0,"agent_branch,crew_tree,memory_content,retrieval_time_ms",,
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_memory_query_completed,1566,0,0,0,0,0,1,1,0,0,"agent_branch,source_type,query_time_ms,crew_tree",,
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_memory_query_failed,1599,0,0,0,0,0,1,1,0,0,"agent_branch,crew_tree,error,source_type",,
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_memory_save_started,1632,0,0,0,0,0,1,1,0,0,"agent_branch,crew_tree",,
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_memory_save_completed,1656,0,0,0,0,0,1,1,0,0,"agent_branch,crew_tree,save_time_ms,source_type",,
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_memory_save_failed,1686,0,0,0,0,0,1,1,0,0,"agent_branch,error,source_type,crew_tree",,
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_guardrail_started,1715,0,0,0,0,0,0,0,0,0,"guardrail_name,retry_count",,Display guardrail evaluation started status.
+CrewAI,src/crewai/events/utils/console_formatter.py,ConsoleFormatter,handle_guardrail_completed,1738,0,0,0,0,0,0,0,0,0,"success,error,retry_count",,Display guardrail evaluation result.
+CrewAI,src/crewai/crews/crew_output.py,CrewOutput,to_dict,35,0,0,0,0,0,0,0,0,0,,,Convert json_output and pydantic_output to a dictionary.
+CrewAI,src/crewai/project/annotations.py,,before_kickoff,10,0,0,0,0,0,0,0,0,0,func,,Marks a method to execute before crew kickoff.
+CrewAI,src/crewai/project/annotations.py,,after_kickoff,16,0,0,0,0,0,0,0,0,0,func,,Marks a method to execute after crew kickoff.
+CrewAI,src/crewai/project/annotations.py,,task,22,0,0,0,0,0,0,0,0,0,func,,Marks a method as a crew task.
+CrewAI,src/crewai/project/annotations.py,,wrapper,27,1,0,0,0,0,0,0,0,0,,wraps,
+CrewAI,src/crewai/project/annotations.py,,agent,36,0,0,0,0,0,1,1,0,0,func,,Marks a method as a crew agent.
+CrewAI,src/crewai/project/annotations.py,,llm,43,0,0,0,0,0,0,0,0,0,func,,Marks a method as an LLM provider.
+CrewAI,src/crewai/project/annotations.py,,output_json,50,0,0,0,0,0,0,0,0,0,,,Marks a class as JSON output format.
+CrewAI,src/crewai/project/annotations.py,,output_pydantic,56,0,0,0,0,0,0,0,0,0,,,Marks a class as Pydantic output format.
+CrewAI,src/crewai/project/annotations.py,,tool,62,0,0,0,0,0,1,1,0,0,func,,Marks a method as a crew tool.
+CrewAI,src/crewai/project/annotations.py,,callback,68,0,0,0,1,1,0,2,0,0,func,,Marks a method as a crew callback.
+CrewAI,src/crewai/project/annotations.py,,cache_handler,74,0,0,0,1,1,0,2,0,0,func,,Marks a method as a cache handler.
+CrewAI,src/crewai/project/annotations.py,,crew,80,0,0,0,0,0,0,0,0,0,func,,Marks a method as the main crew execution point.
+CrewAI,src/crewai/project/annotations.py,,wrapper,84,1,0,0,0,0,0,0,0,0,,wraps,
+CrewAI,src/crewai/project/crew_base.py,,CrewBase,17,0,0,0,0,0,0,0,0,0,,,Wraps a class with crew functionality and configuration management.
+CrewAI,src/crewai/project/crew_base.py,WrappedClass,load_yaml,141,1,0,0,0,0,0,0,0,0,config_path,staticmethod,
+CrewAI,src/crewai/project/utils.py,,memoize,4,0,0,0,0,0,0,0,0,0,func,,
+CrewAI,src/crewai/project/utils.py,,memoized_func,8,1,0,0,0,0,0,0,0,0,,wraps,
+CrewAI,src/crewai/cli/plot_flow.py,,plot_flow,6,0,0,0,0,0,0,0,0,0,,,Plot the flow by running a command in the UV environment.
+CrewAI,src/crewai/cli/cli.py,,crewai,33,0,0,0,0,0,0,0,0,0,,click.group;click.version_option,Top-level command group for crewai.
+CrewAI,src/crewai/cli/cli.py,,create,42,0,0,0,0,0,0,0,0,0,"type,name,provider,skip_provider",crewai.command;click.argument;click.argument;click.option;click.option,"Create a new crew, or flow."
+CrewAI,src/crewai/cli/cli.py,,version,56,0,0,0,0,0,1,1,0,0,tools,crewai.command;click.option,Show the installed version of crewai.
+CrewAI,src/crewai/cli/cli.py,,train,87,0,0,0,0,0,0,0,0,0,"n_iterations,filename",crewai.command;click.option;click.option,Train the crew.
+CrewAI,src/crewai/cli/cli.py,,replay,100,0,0,0,0,0,0,0,0,0,task_id,crewai.command;click.option,Replay the crew execution from a specific task.
+CrewAI,src/crewai/cli/cli.py,,log_tasks_outputs,115,0,0,0,1,0,0,1,0,0,,crewai.command,Retrieve your latest crew.kickoff() task outputs.
+CrewAI,src/crewai/cli/cli.py,,reset_memories,150,0,0,0,0,0,1,1,0,0,"long,short,entities,knowledge,kickoff_outputs,agent_knowledge,all",crewai.command;click.option;click.option;click.option;click.option;click.option;click.option;click.option,"Reset the crew memories (long, short, entity, latest_crew_kickoff_ouputs, knowledge, agent_knowledge). This will delete all the data saved."
+CrewAI,src/crewai/cli/cli.py,,test,199,0,0,0,0,0,0,0,0,0,"n_iterations,model",crewai.command;click.option;click.option,Test the crew and evaluate the results.
+CrewAI,src/crewai/cli/cli.py,,install,212,0,0,0,0,0,0,0,0,0,context,crewai.command;click.pass_context,Install the Crew.
+CrewAI,src/crewai/cli/cli.py,,run,218,0,0,1,0,0,0,1,0,0,,crewai.command,Run the Crew.
+CrewAI,src/crewai/cli/cli.py,,update,224,0,0,0,0,0,0,0,0,0,,crewai.command,Update the pyproject.toml of the Crew project to use uv.
+CrewAI,src/crewai/cli/cli.py,,login,230,0,0,0,0,0,0,0,0,0,,crewai.command,Sign Up/Login to CrewAI Enterprise.
+CrewAI,src/crewai/cli/cli.py,,deploy,238,0,0,0,0,0,0,0,0,0,,crewai.group,Deploy the Crew CLI group.
+CrewAI,src/crewai/cli/cli.py,,tool,244,0,0,0,0,0,1,1,0,0,,crewai.group,Tool Repository related commands.
+CrewAI,src/crewai/cli/cli.py,,deploy_create,251,0,0,0,0,0,0,0,0,0,yes,deploy.command;click.option,Create a Crew deployment.
+CrewAI,src/crewai/cli/cli.py,,deploy_list,258,0,0,0,0,0,0,0,0,0,,deploy.command,List all deployments.
+CrewAI,src/crewai/cli/cli.py,,deploy_push,266,0,0,0,0,0,0,0,0,0,uuid,deploy.command;click.option,Deploy the Crew.
+CrewAI,src/crewai/cli/cli.py,,deply_status,274,0,0,0,0,0,0,0,0,0,uuid,deploy.command;click.option,Get the status of a deployment.
+CrewAI,src/crewai/cli/cli.py,,deploy_logs,282,0,0,0,1,0,0,1,0,0,uuid,deploy.command;click.option,Get the logs of a deployment.
+CrewAI,src/crewai/cli/cli.py,,deploy_remove,290,0,0,0,0,0,0,0,0,0,uuid,deploy.command;click.option,Remove a deployment.
+CrewAI,src/crewai/cli/cli.py,,tool_create,298,0,0,0,0,0,1,1,0,0,handle,tool.command;click.argument,
+CrewAI,src/crewai/cli/cli.py,,tool_install,305,0,0,0,0,0,1,1,0,0,handle,tool.command;click.argument,
+CrewAI,src/crewai/cli/cli.py,,tool_publish,321,0,0,0,0,0,1,1,0,0,"is_public,force",tool.command;click.option;click.option;click.option,
+CrewAI,src/crewai/cli/cli.py,,flow,328,0,0,0,0,0,0,0,0,0,,crewai.group,Flow related commands.
+CrewAI,src/crewai/cli/cli.py,,flow_run,334,0,0,1,0,0,0,1,0,0,,flow.command,Kickoff the Flow.
+CrewAI,src/crewai/cli/cli.py,,flow_plot,341,0,0,0,0,0,0,0,0,0,,flow.command,Plot the Flow.
+CrewAI,src/crewai/cli/cli.py,,flow_add_crew,349,0,0,0,0,0,0,0,0,0,crew_name,flow.command;click.argument,Add a crew to an existing flow.
+CrewAI,src/crewai/cli/cli.py,,chat,356,0,0,0,0,0,0,0,0,0,,crewai.command,"Start a conversation with the Crew, collecting user-supplied inputs, and using the Chat LLM to generate responses."
+CrewAI,src/crewai/cli/cli.py,,org,369,0,0,0,0,0,0,0,0,0,,crewai.group,Organization management commands.
+CrewAI,src/crewai/cli/cli.py,,org_list,375,0,0,0,0,0,0,0,0,0,,org.command,List available organizations.
+CrewAI,src/crewai/cli/cli.py,,switch,383,0,0,0,0,0,0,0,0,0,id,org.command;click.argument,Switch to a specific organization.
+CrewAI,src/crewai/cli/cli.py,,current,390,0,0,0,0,0,0,0,0,0,,org.command,Show current organization when 'crewai org' is called without subcommands.
+CrewAI,src/crewai/cli/cli.py,,enterprise,397,0,0,0,0,0,0,0,0,0,,crewai.group,Enterprise Configuration commands.
+CrewAI,src/crewai/cli/cli.py,,enterprise_configure,404,0,0,0,0,0,0,0,0,0,enterprise_url,enterprise.command;click.argument,Configure CrewAI Enterprise OAuth2 settings from the provided Enterprise URL.
+CrewAI,src/crewai/cli/cli.py,,config,411,0,0,0,0,0,0,0,0,0,,crewai.group,CLI Configuration commands.
+CrewAI,src/crewai/cli/cli.py,,config_list,417,0,0,0,0,0,0,0,0,0,,config.command,List all CLI configuration parameters.
+CrewAI,src/crewai/cli/cli.py,,config_set,426,0,0,0,0,0,0,0,0,0,"key,value",config.command;click.argument;click.argument,Set a CLI configuration parameter.
+CrewAI,src/crewai/cli/cli.py,,config_reset,433,0,0,0,0,0,0,0,0,0,,config.command,Reset all CLI configuration parameters to default values.
+CrewAI,src/crewai/cli/evaluate_crew.py,,evaluate_crew,6,0,0,0,0,0,0,0,0,0,"n_iterations,model",,Test and Evaluate the crew by running a command in the UV environment.
+CrewAI,src/crewai/cli/update_crew.py,,update_crew,9,0,0,0,0,0,0,0,0,0,,,Update the pyproject.toml of the Crew project to use uv.
+CrewAI,src/crewai/cli/update_crew.py,,migrate_pyproject,14,0,0,0,0,0,0,0,0,0,"input_file,output_file",,Migrate the pyproject.toml to the new format.
+CrewAI,src/crewai/cli/update_crew.py,,parse_version,115,0,0,0,0,0,0,0,0,0,version,,Parse and convert version specifiers.
+CrewAI,src/crewai/cli/provider.py,,select_choice,14,0,0,0,0,0,1,1,0,0,"prompt_message,choices",,Presents a list of choices to the user and prompts them to select one.
+CrewAI,src/crewai/cli/provider.py,,select_provider,55,0,0,0,0,0,1,1,0,0,provider_models,,Presents a list of providers to the user and prompts them to select one.
+CrewAI,src/crewai/cli/provider.py,,select_model,83,0,0,0,0,0,1,1,0,0,"provider,provider_models",,Presents a list of models for a given provider to the user and prompts them to select one.
+CrewAI,src/crewai/cli/provider.py,,load_provider_data,111,0,0,0,0,0,0,0,0,0,"cache_file,cache_expiry",,"Loads provider data from a cache file if it exists and is not expired. If the cache is expired or corrupted, it fetches the data from the web."
+CrewAI,src/crewai/cli/provider.py,,read_cache_file,141,0,0,0,0,0,0,0,0,0,cache_file,,Reads and returns the JSON content from a cache file. Returns None if the file contains invalid JSON.
+CrewAI,src/crewai/cli/provider.py,,fetch_provider_data,158,0,0,0,0,0,0,0,0,0,cache_file,,Fetches provider data from a specified URL and caches it to a file.
+CrewAI,src/crewai/cli/provider.py,,download_data,184,0,0,0,0,0,0,0,0,0,response,,Downloads data from a given HTTP response and returns the JSON content.
+CrewAI,src/crewai/cli/provider.py,,get_provider_data,208,0,0,0,0,0,0,0,0,0,,,"Retrieves provider data from a cache file, filters out models based on provider criteria, and returns a dictionary of providers mapped to their models."
+CrewAI,src/crewai/cli/config.py,Settings,clear_user_settings,112,0,0,0,0,0,0,0,0,0,,,Clear all user settings
+CrewAI,src/crewai/cli/config.py,Settings,reset,117,0,0,0,0,0,0,0,0,0,,,Reset all settings to default values
+CrewAI,src/crewai/cli/config.py,Settings,dump,124,0,0,0,0,0,0,0,0,0,,,Save current settings to settings.json
+CrewAI,src/crewai/cli/create_flow.py,,create_flow,8,0,0,0,0,0,0,0,0,0,name,,Create a new flow.
+CrewAI,src/crewai/cli/git.py,Repository,is_git_installed,17,0,0,0,0,0,0,0,0,0,,,Check if Git is installed and available in the system.
+CrewAI,src/crewai/cli/git.py,Repository,fetch,27,0,0,0,0,0,0,0,0,0,,,Fetch latest updates from the remote.
+CrewAI,src/crewai/cli/git.py,Repository,status,31,0,0,0,0,0,0,0,0,0,,,Get the git status in porcelain format.
+CrewAI,src/crewai/cli/git.py,Repository,is_git_repo,40,0,0,0,0,0,0,0,0,0,,lru_cache,Check if the current directory is a git repository.
+CrewAI,src/crewai/cli/git.py,Repository,has_uncommitted_changes,52,0,0,0,0,0,0,0,0,0,,,Check if the repository has uncommitted changes.
+CrewAI,src/crewai/cli/git.py,Repository,is_ahead_or_behind,56,0,0,0,0,0,0,0,0,0,,,Check if the repository is ahead or behind the remote.
+CrewAI,src/crewai/cli/git.py,Repository,is_synced,63,0,0,0,0,0,0,0,0,0,,,"Return True if the Git repository is fully synced with the remote, False otherwise."
+CrewAI,src/crewai/cli/git.py,Repository,origin_url,70,0,0,0,0,0,0,0,0,0,,,Get the Git repository's remote URL.
+CrewAI,src/crewai/cli/train_crew.py,,train_crew,6,0,0,0,0,0,0,0,0,0,"n_iterations,filename",,Train the crew by running a command in the UV environment.
+CrewAI,src/crewai/cli/plus_api.py,PlusAPI,login_to_tool_repository,45,0,0,0,0,0,1,1,0,0,,,
+CrewAI,src/crewai/cli/plus_api.py,PlusAPI,get_tool,48,0,0,0,0,0,1,1,0,0,handle,,
+CrewAI,src/crewai/cli/plus_api.py,PlusAPI,get_agent,51,0,0,0,0,0,1,1,0,0,handle,,
+CrewAI,src/crewai/cli/plus_api.py,PlusAPI,publish_tool,54,0,0,0,0,0,1,1,0,0,"handle,is_public,version,description,encoded_file,available_exports",,
+CrewAI,src/crewai/cli/plus_api.py,PlusAPI,deploy_by_name,73,0,0,0,0,0,0,0,0,0,project_name,,
+CrewAI,src/crewai/cli/plus_api.py,PlusAPI,deploy_by_uuid,78,0,0,0,0,0,0,0,0,0,uuid,,
+CrewAI,src/crewai/cli/plus_api.py,PlusAPI,crew_status_by_name,81,0,0,0,0,0,0,0,0,0,project_name,,
+CrewAI,src/crewai/cli/plus_api.py,PlusAPI,crew_status_by_uuid,86,0,0,0,0,0,0,0,0,0,uuid,,
+CrewAI,src/crewai/cli/plus_api.py,PlusAPI,crew_by_name,89,0,0,0,0,0,0,0,0,0,"project_name,log_type",,
+CrewAI,src/crewai/cli/plus_api.py,PlusAPI,crew_by_uuid,96,0,0,0,0,0,0,0,0,0,"uuid,log_type",,
+CrewAI,src/crewai/cli/plus_api.py,PlusAPI,delete_crew_by_name,103,0,0,0,0,0,0,0,0,0,project_name,,
+CrewAI,src/crewai/cli/plus_api.py,PlusAPI,delete_crew_by_uuid,108,0,0,0,0,0,0,0,0,0,uuid,,
+CrewAI,src/crewai/cli/plus_api.py,PlusAPI,list_crews,111,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/cli/plus_api.py,PlusAPI,create_crew,114,0,0,0,0,0,0,0,0,0,payload,,
+CrewAI,src/crewai/cli/plus_api.py,PlusAPI,get_organizations,117,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/cli/plus_api.py,PlusAPI,initialize_trace_batch,120,0,0,0,1,0,0,1,0,0,payload,,
+CrewAI,src/crewai/cli/plus_api.py,PlusAPI,initialize_ephemeral_trace_batch,128,0,0,0,1,0,0,1,0,0,payload,,
+CrewAI,src/crewai/cli/plus_api.py,PlusAPI,send_trace_events,135,0,0,1,1,0,0,2,1,0,"trace_batch_id,payload",,
+CrewAI,src/crewai/cli/plus_api.py,PlusAPI,send_ephemeral_trace_events,143,0,0,1,1,0,0,2,1,0,"trace_batch_id,payload",,
+CrewAI,src/crewai/cli/plus_api.py,PlusAPI,finalize_trace_batch,153,0,0,0,1,0,0,1,0,0,"trace_batch_id,payload",,
+CrewAI,src/crewai/cli/plus_api.py,PlusAPI,finalize_ephemeral_trace_batch,161,0,0,0,1,0,0,1,0,0,"trace_batch_id,payload",,
+CrewAI,src/crewai/cli/add_crew_to_flow.py,,add_crew_to_flow,8,0,0,0,0,0,0,0,0,0,crew_name,,Add a new crew to the current flow.
+CrewAI,src/crewai/cli/add_crew_to_flow.py,,create_embedded_crew,33,0,0,0,0,0,0,0,0,0,"crew_name,parent_folder",,Create a new crew within an existing flow project.
+CrewAI,src/crewai/cli/run_crew.py,,run_crew,17,0,0,1,0,0,0,1,0,0,,,Run the crew or flow by running a command in the UV environment.
+CrewAI,src/crewai/cli/run_crew.py,,execute_command,50,0,0,0,0,0,0,0,0,0,crew_type,,Execute the appropriate command based on crew type.
+CrewAI,src/crewai/cli/run_crew.py,,handle_error,69,0,0,1,0,0,0,1,0,0,"error,crew_type",,Handle subprocess errors with appropriate messaging.
+CrewAI,src/crewai/cli/crew_chat.py,,check_conversational_crews_version,24,0,0,0,0,0,0,0,0,0,"crewai_version,pyproject_data",,Check if the installed crewAI version supports conversational crews.
+CrewAI,src/crewai/cli/crew_chat.py,,run_chat,51,0,0,1,0,0,1,2,0,0,,,"Runs an interactive chat loop using the Crew's chat LLM with function calling. Incorporates crew_name, crew_description, and input fields to build a tool schema"
+CrewAI,src/crewai/cli/crew_chat.py,,show_loading,111,0,0,0,0,0,0,0,0,0,event,,Display animated loading dots while processing.
+CrewAI,src/crewai/cli/crew_chat.py,,initialize_chat_llm,119,0,0,0,0,0,0,0,0,0,crew,,Initializes the chat LLM and handles exceptions.
+CrewAI,src/crewai/cli/crew_chat.py,,build_system_message,131,0,0,0,0,0,0,0,0,0,crew_chat_inputs,,Builds the initial system message for the chat.
+CrewAI,src/crewai/cli/crew_chat.py,,create_tool_function,160,0,0,0,0,0,1,1,0,0,"crew,messages",,Creates a wrapper function for running the crew tool with messages.
+CrewAI,src/crewai/cli/crew_chat.py,,flush_input,169,0,0,0,0,0,0,0,0,0,,,Flush any pending input from the user.
+CrewAI,src/crewai/cli/crew_chat.py,,chat_loop,184,0,0,0,0,0,1,1,0,0,"chat_llm,messages,crew_tool_schema,available_functions",,Main chat loop for interacting with the user.
+CrewAI,src/crewai/cli/crew_chat.py,,get_user_input,204,0,0,0,0,0,0,0,0,0,,,Collect multi-line user input with exit handling.
+CrewAI,src/crewai/cli/crew_chat.py,,handle_user_input,221,0,0,0,0,0,1,1,0,0,"user_input,chat_llm,messages,crew_tool_schema,available_functions",,
+CrewAI,src/crewai/cli/crew_chat.py,,generate_crew_tool_schema,253,0,0,0,0,0,1,1,0,0,crew_inputs,,Dynamically build a Littellm 'function' schema for the given crew.
+CrewAI,src/crewai/cli/crew_chat.py,,run_crew_tool,284,0,0,1,0,0,1,2,0,0,"crew,messages",,Runs the crew using crew.kickoff(inputs=kwargs) and returns the output.
+CrewAI,src/crewai/cli/crew_chat.py,,load_crew_and_name,317,0,0,0,0,0,0,0,0,0,,,Loads the crew by importing the crew class from the user's project.
+CrewAI,src/crewai/cli/crew_chat.py,,generate_crew_chat_inputs,369,0,0,0,0,0,1,1,0,0,"crew,crew_name,chat_llm",,Generates the ChatInputs required for the crew by analyzing the tasks and agents.
+CrewAI,src/crewai/cli/crew_chat.py,,fetch_required_inputs,398,0,0,0,0,0,1,1,0,0,crew,,Extracts placeholders from the crew's tasks and agents.
+CrewAI,src/crewai/cli/crew_chat.py,,generate_input_description_with_ai,424,0,0,0,0,0,0,0,0,0,"input_name,crew,chat_llm",,Generates an input description using AI based on the context of the crew.
+CrewAI,src/crewai/cli/crew_chat.py,,generate_crew_description_with_ai,487,0,0,0,0,0,0,0,0,0,"crew,chat_llm",,Generates a brief description of the crew using AI.
+CrewAI,src/crewai/cli/install_crew.py,,install_crew,10,0,0,0,0,0,0,0,0,0,proxy_options,,Install the crew by running the UV command to lock and install.
+CrewAI,src/crewai/cli/reset_memories_command.py,,reset_memories_command,8,0,0,0,0,0,1,1,0,0,"long,short,entity,knowledge,agent_knowledge,kickoff_outputs,all",,Reset the crew memories.
+CrewAI,src/crewai/cli/replay_from_task.py,,replay_task_command,6,0,0,0,0,0,0,0,0,0,task_id,,Replay the crew execution from a specific task.
+CrewAI,src/crewai/cli/create_crew.py,,create_folder_structure,16,0,0,0,0,0,0,0,0,0,"name,parent_folder",,
+CrewAI,src/crewai/cli/create_crew.py,,copy_template_files,93,0,0,0,0,0,0,0,0,0,"folder_path,name,class_name,parent_folder",,
+CrewAI,src/crewai/cli/create_crew.py,,create_crew,134,0,0,0,0,0,0,0,0,0,"name,provider,skip_provider,parent_folder",,
+CrewAI,src/crewai/cli/version.py,,get_crewai_version,4,0,0,0,0,0,0,0,0,0,,,Get the version number of CrewAI running the CLI
+CrewAI,src/crewai/cli/kickoff_flow.py,,kickoff_flow,6,0,0,0,0,0,0,0,0,0,,,Kickoff the flow by running a command in the UV environment.
+CrewAI,src/crewai/cli/utils.py,,copy_template,24,0,0,0,0,0,0,0,0,0,"src,dst,name,class_name,folder_name",,Copy a file from src to dst.
+CrewAI,src/crewai/cli/utils.py,,read_toml,41,0,0,0,0,0,0,0,0,0,file_path,,Read the content of a TOML file and return it as a dictionary.
+CrewAI,src/crewai/cli/utils.py,,parse_toml,48,0,0,0,0,0,0,0,0,0,content,,
+CrewAI,src/crewai/cli/utils.py,,get_project_name,54,0,0,0,0,0,0,0,0,0,"pyproject_path,require",,Get the project name from the pyproject.toml file.
+CrewAI,src/crewai/cli/utils.py,,get_project_version,61,0,0,0,0,0,0,0,0,0,"pyproject_path,require",,Get the project version from the pyproject.toml file.
+CrewAI,src/crewai/cli/utils.py,,get_project_description,70,0,0,0,0,0,0,0,0,0,"pyproject_path,require",,Get the project description from the pyproject.toml file.
+CrewAI,src/crewai/cli/utils.py,,fetch_and_json_env_file,124,0,0,0,0,0,0,0,0,0,env_file_path,,Fetch the environment variables from a .env file and return them as a dictionary.
+CrewAI,src/crewai/cli/utils.py,,tree_copy,148,0,0,0,0,0,0,0,0,0,"source,destination",,Copies the entire directory structure from the source to the destination.
+CrewAI,src/crewai/cli/utils.py,,tree_find_and_replace,159,0,0,0,0,0,0,0,0,0,"directory,find,replace",,"Recursively searches through a directory, replacing a target string in both file contents and filenames with a specified replacement string."
+CrewAI,src/crewai/cli/utils.py,,load_env_vars,185,0,0,0,0,0,0,0,0,0,folder_path,,Loads environment variables from a .env file in the specified folder path.
+CrewAI,src/crewai/cli/utils.py,,update_env_vars,206,0,0,0,0,0,0,0,0,0,"env_vars,provider,model",,Updates environment variables with the API key for the selected provider and model.
+CrewAI,src/crewai/cli/utils.py,,write_env_file,244,0,0,0,0,0,0,0,0,0,"folder_path,env_vars",,Writes environment variables to a .env file in the specified folder.
+CrewAI,src/crewai/cli/utils.py,,get_crews,258,0,0,0,0,0,0,0,0,0,"crew_path,require",,Get the crew instances from a file.
+CrewAI,src/crewai/cli/utils.py,,get_crew_instance,334,0,0,0,0,0,0,0,0,0,module_attr,,
+CrewAI,src/crewai/cli/utils.py,,fetch_crews,355,0,0,0,0,0,0,0,0,0,module_attr,,
+CrewAI,src/crewai/cli/utils.py,,is_valid_tool,370,0,0,0,0,0,1,1,0,0,obj,,
+CrewAI,src/crewai/cli/utils.py,,extract_available_exports,382,0,0,0,0,0,1,1,0,0,dir_path,,Extract available tool classes from the project's __init__.py files. Only includes classes that inherit from BaseTool or functions decorated with @tool.
+CrewAI,src/crewai/cli/shared/token_manager.py,TokenManager,save_tokens,37,0,0,0,0,0,0,0,0,0,"access_token,expires_at",,Save the access token and its expiration time.
+CrewAI,src/crewai/cli/shared/token_manager.py,TokenManager,get_token,52,0,0,0,0,0,0,0,0,0,,,Get the access token if it is valid and not expired.
+CrewAI,src/crewai/cli/shared/token_manager.py,TokenManager,clear_tokens,71,0,0,0,0,0,0,0,0,0,,,Clear the tokens.
+CrewAI,src/crewai/cli/shared/token_manager.py,TokenManager,get_secure_storage_path,77,0,0,0,0,0,0,0,0,0,,,Get the secure storage path based on the operating system.
+CrewAI,src/crewai/cli/shared/token_manager.py,TokenManager,save_secure_file,100,0,0,0,0,0,0,0,0,0,"filename,content",,Save the content to a secure file.
+CrewAI,src/crewai/cli/shared/token_manager.py,TokenManager,read_secure_file,116,0,0,0,0,0,0,0,0,0,filename,,Read the content of a secure file.
+CrewAI,src/crewai/cli/shared/token_manager.py,TokenManager,delete_secure_file,132,0,0,0,0,0,0,0,0,0,filename,,Delete the secure file.
+CrewAI,src/crewai/cli/enterprise/main.py,EnterpriseConfigureCommand,configure,18,0,0,0,0,0,0,0,0,0,enterprise_url,,
+CrewAI,src/crewai/cli/deploy/main.py,DeployCommand,deploy,62,0,0,0,0,0,0,0,0,0,uuid,,Deploy a crew using either UUID or project name.
+CrewAI,src/crewai/cli/deploy/main.py,DeployCommand,create_crew,82,0,0,0,0,0,0,0,0,0,confirm,,Create a new crew deployment.
+CrewAI,src/crewai/cli/deploy/main.py,DeployCommand,list_crews,169,0,0,0,0,0,0,0,0,0,,,List all available crews.
+CrewAI,src/crewai/cli/deploy/main.py,DeployCommand,get_crew_status,201,0,0,0,0,0,0,0,0,0,uuid,,Get the status of a crew.
+CrewAI,src/crewai/cli/deploy/main.py,DeployCommand,get_crew_logs,230,0,0,0,1,0,0,1,0,0,"uuid,log_type",,Get logs for a crew.
+CrewAI,src/crewai/cli/deploy/main.py,DeployCommand,remove_crew,252,0,0,0,0,0,0,0,0,0,uuid,,Remove a crew deployment.
+CrewAI,src/crewai/cli/templates/flow/crews/poem_crew/poem_crew.py,PoemCrew,poem_writer,27,0,0,0,0,0,0,0,0,0,,agent,
+CrewAI,src/crewai/cli/templates/flow/crews/poem_crew/poem_crew.py,PoemCrew,write_poem,36,0,0,0,0,0,0,0,0,0,,task,
+CrewAI,src/crewai/cli/templates/flow/crews/poem_crew/poem_crew.py,PoemCrew,crew,42,0,0,0,0,0,0,0,0,0,,crew,Creates the Research Crew
+CrewAI,src/crewai/cli/settings/main.py,SettingsCommand,list,18,0,0,0,0,0,0,0,0,0,,,List all CLI configuration parameters.
+CrewAI,src/crewai/cli/settings/main.py,SettingsCommand,set,41,0,0,0,0,0,0,0,0,0,"key,value",,Set a CLI configuration parameter.
+CrewAI,src/crewai/cli/settings/main.py,SettingsCommand,reset_all_settings,62,0,0,0,0,0,0,0,0,0,,,Reset all CLI configuration parameters to default values.
+CrewAI,src/crewai/cli/tools/main.py,ToolCommand,create,35,0,0,0,0,0,0,0,0,0,handle,,
+CrewAI,src/crewai/cli/tools/main.py,ToolCommand,publish,66,0,0,0,0,0,0,0,0,0,"is_public,force",,
+CrewAI,src/crewai/cli/tools/main.py,ToolCommand,install,139,0,0,0,0,0,0,0,0,0,handle,,
+CrewAI,src/crewai/cli/tools/main.py,ToolCommand,login,159,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/cli/authentication/main.py,Oauth2Settings,from_settings,33,0,0,0,0,0,0,0,0,0,,classmethod,
+CrewAI,src/crewai/cli/authentication/main.py,ProviderFactory,from_settings,46,0,0,0,0,0,0,0,0,0,settings,classmethod,
+CrewAI,src/crewai/cli/authentication/main.py,AuthenticationCommand,login,64,0,0,0,0,0,0,0,0,0,,,Sign up to CrewAI+
+CrewAI,src/crewai/cli/authentication/token.py,,get_auth_token,8,0,0,0,0,0,0,0,0,0,,,Get the authentication token.
+CrewAI,src/crewai/cli/authentication/utils.py,,validate_jwt_token,5,0,0,0,0,0,0,0,0,0,"jwt_token,jwks_url,issuer,audience",,Verify the token's signature and claims using PyJWT. :param jwt_token: The JWT (JWS) string to validate. :param jwks_url: The URL of the JWKS endpoint. :param i
+CrewAI,src/crewai/cli/authentication/providers/okta.py,OktaProvider,get_authorize_url,4,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/cli/authentication/providers/okta.py,OktaProvider,get_token_url,7,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/cli/authentication/providers/okta.py,OktaProvider,get_jwks_url,10,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/cli/authentication/providers/okta.py,OktaProvider,get_issuer,13,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/cli/authentication/providers/okta.py,OktaProvider,get_audience,16,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/cli/authentication/providers/okta.py,OktaProvider,get_client_id,20,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/cli/authentication/providers/workos.py,WorkosProvider,get_authorize_url,4,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/cli/authentication/providers/workos.py,WorkosProvider,get_token_url,7,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/cli/authentication/providers/workos.py,WorkosProvider,get_jwks_url,10,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/cli/authentication/providers/workos.py,WorkosProvider,get_issuer,13,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/cli/authentication/providers/workos.py,WorkosProvider,get_audience,16,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/cli/authentication/providers/workos.py,WorkosProvider,get_client_id,19,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/cli/authentication/providers/auth0.py,Auth0Provider,get_authorize_url,4,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/cli/authentication/providers/auth0.py,Auth0Provider,get_token_url,7,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/cli/authentication/providers/auth0.py,Auth0Provider,get_jwks_url,10,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/cli/authentication/providers/auth0.py,Auth0Provider,get_issuer,13,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/cli/authentication/providers/auth0.py,Auth0Provider,get_audience,16,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/cli/authentication/providers/auth0.py,Auth0Provider,get_client_id,20,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/cli/authentication/providers/base_provider.py,BaseProvider,get_authorize_url,9,0,0,0,0,0,0,0,0,0,,abstractmethod,
+CrewAI,src/crewai/cli/authentication/providers/base_provider.py,BaseProvider,get_token_url,13,0,0,0,0,0,0,0,0,0,,abstractmethod,
+CrewAI,src/crewai/cli/authentication/providers/base_provider.py,BaseProvider,get_jwks_url,17,0,0,0,0,0,0,0,0,0,,abstractmethod,
+CrewAI,src/crewai/cli/authentication/providers/base_provider.py,BaseProvider,get_issuer,21,0,0,0,0,0,0,0,0,0,,abstractmethod,
+CrewAI,src/crewai/cli/authentication/providers/base_provider.py,BaseProvider,get_audience,25,0,0,0,0,0,0,0,0,0,,abstractmethod,
+CrewAI,src/crewai/cli/authentication/providers/base_provider.py,BaseProvider,get_client_id,29,0,0,0,0,0,0,0,0,0,,abstractmethod,
+CrewAI,src/crewai/cli/organization/main.py,OrganizationCommand,list,15,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/cli/organization/main.py,OrganizationCommand,switch,42,0,0,0,0,0,0,0,0,0,org_id,,
+CrewAI,src/crewai/cli/organization/main.py,OrganizationCommand,current,69,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/llms/base_llm.py,BaseLLM,call,44,0,0,0,0,0,1,1,0,0,"messages,tools,callbacks,available_functions,from_task,from_agent",abstractmethod,Call the LLM with the given messages.
+CrewAI,src/crewai/llms/base_llm.py,BaseLLM,supports_stop_words,79,0,0,0,0,0,0,0,0,0,,,Check if the LLM supports stop words.
+CrewAI,src/crewai/llms/base_llm.py,BaseLLM,get_context_window_size,87,0,0,0,0,0,0,0,0,0,,,Get the context window size for the LLM.
+CrewAI,src/crewai/llms/third_party/ai_suite.py,AISuiteLLM,call,13,0,0,0,0,0,1,1,0,0,"messages,tools,callbacks,available_functions,from_task,from_agent",,
+CrewAI,src/crewai/llms/third_party/ai_suite.py,AISuiteLLM,supports_function_calling,39,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/tools/tool_usage.py,ToolUsage,parse_tool_calling,103,0,0,0,0,0,1,1,0,0,tool_string,,Parse the tool string and return the tool calling.
+CrewAI,src/crewai/tools/tool_usage.py,ToolUsage,use,107,0,0,0,0,0,1,1,0,0,"calling,tool_string",,
+CrewAI,src/crewai/tools/tool_usage.py,ToolUsage,on_tool_error,586,0,0,1,0,0,1,2,0,1,"tool,tool_calling,e",,
+CrewAI,src/crewai/tools/tool_usage.py,ToolUsage,on_tool_use_finished,595,0,0,1,0,0,1,2,0,1,"tool,tool_calling,from_cache,started_at,result",,
+CrewAI,src/crewai/tools/base_tool.py,BaseTool,validate_max_usage_count,72,0,0,0,0,0,0,0,0,0,v,field_validator;classmethod,
+CrewAI,src/crewai/tools/base_tool.py,BaseTool,model_post_init,77,0,0,0,0,0,0,0,0,0,__context,,
+CrewAI,src/crewai/tools/base_tool.py,BaseTool,run,82,0,0,1,0,0,0,1,0,0,,,
+CrewAI,src/crewai/tools/base_tool.py,BaseTool,reset_usage_count,98,0,0,0,0,0,0,0,0,0,,,Reset the current usage count to zero.
+CrewAI,src/crewai/tools/base_tool.py,BaseTool,to_structured_tool,110,0,0,0,0,0,1,1,0,0,,,Convert this tool to a CrewStructuredTool instance.
+CrewAI,src/crewai/tools/base_tool.py,BaseTool,from_langchain,126,0,0,0,0,0,1,1,0,0,tool,classmethod,Create a Tool instance from a CrewStructuredTool.
+CrewAI,src/crewai/tools/base_tool.py,Tool,from_langchain,225,0,0,0,0,0,1,1,0,0,tool,classmethod,Create a Tool instance from a CrewStructuredTool.
+CrewAI,src/crewai/tools/base_tool.py,,to_langchain,277,0,0,0,0,0,1,1,0,0,tools,,
+CrewAI,src/crewai/tools/base_tool.py,,tool,283,0,0,0,0,0,1,1,0,0,"result_as_answer,max_usage_count",,Decorator to create a tool from a function.
+CrewAI,src/crewai/tools/structured_tool.py,CrewStructuredTool,from_function,69,0,0,0,0,0,1,1,0,0,"func,name,description,return_direct,args_schema,infer_schema",classmethod,Create a tool from a function.
+CrewAI,src/crewai/tools/structured_tool.py,CrewStructuredTool,ainvoke,218,0,1,0,0,0,1,1,0,0,"input,config",,Asynchronously invoke the tool.
+CrewAI,src/crewai/tools/structured_tool.py,CrewStructuredTool,invoke,263,0,0,0,0,0,1,1,0,0,"input,config",,Main method for tool execution.
+CrewAI,src/crewai/tools/structured_tool.py,CrewStructuredTool,has_reached_max_usage_count,292,0,0,0,0,0,1,1,0,0,,,Check if the tool has reached its maximum usage count.
+CrewAI,src/crewai/tools/cache_tools/cache_tools.py,CacheTools,tool,16,0,0,0,0,0,1,1,0,0,,,
+CrewAI,src/crewai/tools/cache_tools/cache_tools.py,CacheTools,hit_cache,23,0,0,0,0,0,0,0,0,0,key,,
+CrewAI,src/crewai/tools/agent_tools/base_agent_tools.py,BaseAgentTool,sanitize_agent_name,22,0,0,0,0,0,1,1,0,0,name,,Sanitize agent role name by normalizing whitespace and setting to lowercase. Converts all whitespace (including newlines) to single spaces and removes quotes.
+CrewAI,src/crewai/tools/agent_tools/agent_tools.py,AgentTools,tools,16,0,0,0,0,0,1,1,0,0,,,Get all available agent tools
+CrewAI,src/crewai/knowledge/knowledge.py,Knowledge,query,45,0,0,0,0,0,0,0,0,0,"query,results_limit,score_threshold",,Query across all knowledge sources to find the most relevant information. Returns the top_k most relevant chunks.
+CrewAI,src/crewai/knowledge/knowledge.py,Knowledge,add_sources,65,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/knowledge/knowledge.py,Knowledge,reset,73,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/knowledge/source/crew_docling_source.py,CrewDoclingSource,model_post_init,58,0,0,0,0,0,0,0,0,0,_,,
+CrewAI,src/crewai/knowledge/source/crew_docling_source.py,CrewDoclingSource,add,83,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/knowledge/source/crew_docling_source.py,CrewDoclingSource,validate_content,100,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/knowledge/source/base_file_knowledge_source.py,BaseFileKnowledgeSource,validate_file_path,29,0,0,0,0,0,0,0,0,0,"v,info",field_validator,Validate that at least one of file_path or file_paths is provided.
+CrewAI,src/crewai/knowledge/source/base_file_knowledge_source.py,BaseFileKnowledgeSource,model_post_init,42,0,0,0,0,0,0,0,0,0,_,,Post-initialization method to load content.
+CrewAI,src/crewai/knowledge/source/base_file_knowledge_source.py,BaseFileKnowledgeSource,load_content,49,0,0,0,0,0,0,0,0,0,,abstractmethod,Load and preprocess file content. Should be overridden by subclasses. Assume that the file path is relative to the project root in the knowledge directory.
+CrewAI,src/crewai/knowledge/source/base_file_knowledge_source.py,BaseFileKnowledgeSource,validate_content,53,0,0,0,0,0,0,0,0,0,,,Validate the paths.
+CrewAI,src/crewai/knowledge/source/base_file_knowledge_source.py,BaseFileKnowledgeSource,convert_to_path,77,0,0,0,0,0,0,0,0,0,path,,Convert a path to a Path object.
+CrewAI,src/crewai/knowledge/source/string_knowledge_source.py,StringKnowledgeSource,model_post_init,14,0,0,0,0,0,0,0,0,0,_,,Post-initialization method to validate content.
+CrewAI,src/crewai/knowledge/source/string_knowledge_source.py,StringKnowledgeSource,validate_content,18,0,0,0,0,0,0,0,0,0,,,Validate string content.
+CrewAI,src/crewai/knowledge/source/string_knowledge_source.py,StringKnowledgeSource,add,23,0,0,0,0,0,0,0,0,0,,,"Add string content to the knowledge source, chunk it, compute embeddings, and save them."
+CrewAI,src/crewai/knowledge/source/excel_knowledge_source.py,ExcelKnowledgeSource,validate_file_path,31,0,0,0,0,0,0,0,0,0,"v,info",field_validator,Validate that at least one of file_path or file_paths is provided.
+CrewAI,src/crewai/knowledge/source/excel_knowledge_source.py,ExcelKnowledgeSource,validate_content,74,0,0,0,0,0,0,0,0,0,,,Validate the paths.
+CrewAI,src/crewai/knowledge/source/excel_knowledge_source.py,ExcelKnowledgeSource,model_post_init,91,0,0,0,0,0,0,0,0,0,_,,
+CrewAI,src/crewai/knowledge/source/excel_knowledge_source.py,ExcelKnowledgeSource,convert_to_path,129,0,0,0,0,0,0,0,0,0,path,,Convert a path to a Path object.
+CrewAI,src/crewai/knowledge/source/excel_knowledge_source.py,ExcelKnowledgeSource,add,145,0,0,0,0,0,0,0,0,0,,,"Add Excel file content to the knowledge source, chunk it, compute embeddings, and save the embeddings."
+CrewAI,src/crewai/knowledge/source/csv_knowledge_source.py,CSVKnowledgeSource,load_content,11,0,0,0,0,0,0,0,0,0,,,Load and preprocess CSV file content.
+CrewAI,src/crewai/knowledge/source/csv_knowledge_source.py,CSVKnowledgeSource,add,23,0,0,0,0,0,0,0,0,0,,,"Add CSV file content to the knowledge source, chunk it, compute embeddings, and save the embeddings."
+CrewAI,src/crewai/knowledge/source/base_knowledge_source.py,BaseKnowledgeSource,validate_content,24,0,0,0,0,0,0,0,0,0,,abstractmethod,Load and preprocess content from the source.
+CrewAI,src/crewai/knowledge/source/base_knowledge_source.py,BaseKnowledgeSource,add,29,0,0,0,0,0,0,0,0,0,,abstractmethod,"Process content, chunk it, compute embeddings, and save them."
+CrewAI,src/crewai/knowledge/source/base_knowledge_source.py,BaseKnowledgeSource,get_embeddings,33,0,0,0,0,0,0,0,0,0,,,Return the list of embeddings for the chunks.
+CrewAI,src/crewai/knowledge/source/text_file_knowledge_source.py,TextFileKnowledgeSource,load_content,10,0,0,0,0,0,0,0,0,0,,,Load and preprocess text file content.
+CrewAI,src/crewai/knowledge/source/text_file_knowledge_source.py,TextFileKnowledgeSource,add,19,0,0,0,0,0,0,0,0,0,,,"Add text file content to the knowledge source, chunk it, compute embeddings, and save the embeddings."
+CrewAI,src/crewai/knowledge/source/pdf_knowledge_source.py,PDFKnowledgeSource,load_content,10,0,0,0,0,0,0,0,0,0,,,Load and preprocess PDF file content.
+CrewAI,src/crewai/knowledge/source/pdf_knowledge_source.py,PDFKnowledgeSource,add,38,0,0,0,0,0,0,0,0,0,,,"Add PDF file content to the knowledge source, chunk it, compute embeddings, and save the embeddings."
+CrewAI,src/crewai/knowledge/source/json_knowledge_source.py,JSONKnowledgeSource,load_content,11,0,0,0,0,0,0,0,0,0,,,Load and preprocess JSON file content.
+CrewAI,src/crewai/knowledge/source/json_knowledge_source.py,JSONKnowledgeSource,add,35,0,0,0,0,0,0,0,0,0,,,"Add JSON file content to the knowledge source, chunk it, compute embeddings, and save the embeddings."
+CrewAI,src/crewai/knowledge/storage/knowledge_storage.py,KnowledgeStorage,search,42,0,0,0,0,0,0,0,0,0,"query,limit,filter,score_threshold",,
+CrewAI,src/crewai/knowledge/storage/knowledge_storage.py,KnowledgeStorage,initialize_knowledge_storage,72,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/knowledge/storage/knowledge_storage.py,KnowledgeStorage,reset,102,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/knowledge/storage/knowledge_storage.py,KnowledgeStorage,save,114,0,0,0,0,0,0,0,0,0,"documents,metadata",,
+CrewAI,src/crewai/knowledge/storage/base_knowledge_storage.py,BaseKnowledgeStorage,search,9,0,0,0,0,0,0,0,0,0,"query,limit,filter,score_threshold",abstractmethod,Search for documents in the knowledge base.
+CrewAI,src/crewai/knowledge/storage/base_knowledge_storage.py,BaseKnowledgeStorage,save,20,0,0,0,0,0,0,0,0,0,"documents,metadata",abstractmethod,Save documents to the knowledge base.
+CrewAI,src/crewai/knowledge/storage/base_knowledge_storage.py,BaseKnowledgeStorage,reset,27,0,0,0,0,0,0,0,0,0,,abstractmethod,Reset the knowledge base.
+CrewAI,src/crewai/knowledge/utils/knowledge_utils.py,,extract_knowledge_context,4,0,0,0,0,0,1,1,0,0,knowledge_snippets,,Extract knowledge from the task prompt.
+CrewAI,src/crewai/security/security_config.py,SecurityConfig,is_compatible,50,0,0,0,0,0,0,0,0,0,min_version,,Check if this security configuration is compatible with the minimum required version.
+CrewAI,src/crewai/security/security_config.py,SecurityConfig,validate_fingerprint,74,0,0,0,0,0,0,0,0,0,values,model_validator;classmethod,Ensure fingerprint is properly initialized.
+CrewAI,src/crewai/security/security_config.py,SecurityConfig,to_dict,87,0,0,0,0,0,0,0,0,0,,,Convert the security config to a dictionary.
+CrewAI,src/crewai/security/security_config.py,SecurityConfig,from_dict,100,0,0,0,0,0,0,0,0,0,data,classmethod,Create a SecurityConfig from a dictionary.
+CrewAI,src/crewai/security/fingerprint.py,Fingerprint,validate_metadata,37,0,0,0,0,0,0,0,0,0,v,field_validator;classmethod,Validate that metadata is a dictionary with string keys and valid values.
+CrewAI,src/crewai/security/fingerprint.py,Fingerprint,generate,103,0,0,0,0,0,0,0,0,0,"seed,metadata",classmethod,Static factory method to create a new Fingerprint.
+CrewAI,src/crewai/security/fingerprint.py,Fingerprint,to_dict,135,0,0,0,0,0,0,0,0,0,,,Convert the fingerprint to a dictionary representation.
+CrewAI,src/crewai/security/fingerprint.py,Fingerprint,from_dict,149,0,0,0,0,0,0,0,0,0,data,classmethod,Create a Fingerprint from a dictionary representation.
+CrewAI,src/crewai/memory/memory.py,Memory,task,31,0,0,0,0,0,1,1,0,0,task,task.setter,Set the current task associated with this memory.
+CrewAI,src/crewai/memory/memory.py,Memory,agent,41,0,0,0,0,0,1,1,0,0,agent,agent.setter,Set the current agent associated with this memory.
+CrewAI,src/crewai/memory/memory.py,Memory,save,45,0,0,0,0,0,0,0,0,0,"value,metadata",,
+CrewAI,src/crewai/memory/memory.py,Memory,search,54,0,0,0,0,0,0,0,0,0,"query,limit,score_threshold",,
+CrewAI,src/crewai/memory/memory.py,Memory,set_crew,64,0,0,0,0,0,0,0,0,0,crew,,
+CrewAI,src/crewai/memory/contextual/contextual_memory.py,ContextualMemory,build_context_for_task,45,0,0,0,0,0,0,0,0,0,"task,context",,"Automatically builds a minimal, highly relevant set of contextual information for a given task."
+CrewAI,src/crewai/memory/storage/kickoff_task_outputs_storage.py,KickoffTaskOutputsSQLiteStorage,add,62,0,0,0,0,0,0,0,0,0,"task,output,task_index,was_replayed,inputs",,Add a new task output record to the database.
+CrewAI,src/crewai/memory/storage/kickoff_task_outputs_storage.py,KickoffTaskOutputsSQLiteStorage,update,108,0,0,0,0,0,0,0,0,0,task_index,,Update an existing task output record in the database.
+CrewAI,src/crewai/memory/storage/kickoff_task_outputs_storage.py,KickoffTaskOutputsSQLiteStorage,load,156,0,0,0,0,0,0,0,0,0,,,Load all task output records from the database.
+CrewAI,src/crewai/memory/storage/kickoff_task_outputs_storage.py,KickoffTaskOutputsSQLiteStorage,delete_all,197,0,0,0,0,0,0,0,0,0,,,Delete all task output records from the database.
+CrewAI,src/crewai/memory/storage/ltm_sqlite_storage.py,LTMSQLiteStorage,save,53,0,0,0,0,0,0,0,0,0,"task_description,metadata,datetime,score",,Saves data to the LTM table with error handling.
+CrewAI,src/crewai/memory/storage/ltm_sqlite_storage.py,LTMSQLiteStorage,load,78,0,0,0,0,0,0,0,0,0,"task_description,latest_n",,Queries the LTM table by task description with error handling.
+CrewAI,src/crewai/memory/storage/ltm_sqlite_storage.py,LTMSQLiteStorage,reset,113,0,0,0,0,0,0,0,0,0,,,Resets the LTM table with error handling.
+CrewAI,src/crewai/memory/storage/rag_storage.py,RAGStorage,save,88,0,0,0,0,0,0,0,0,0,"value,metadata",,
+CrewAI,src/crewai/memory/storage/rag_storage.py,RAGStorage,search,96,0,0,0,0,0,0,0,0,0,"query,limit,filter,score_threshold",,
+CrewAI,src/crewai/memory/storage/rag_storage.py,RAGStorage,reset,138,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/memory/storage/interface.py,Storage,save,7,0,0,0,0,0,0,0,0,0,"value,metadata",,
+CrewAI,src/crewai/memory/storage/interface.py,Storage,search,10,0,0,0,0,0,0,0,0,0,"query,limit,score_threshold",,
+CrewAI,src/crewai/memory/storage/interface.py,Storage,reset,15,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/memory/storage/mem0_storage.py,Mem0Storage,save,89,0,0,0,0,0,0,0,0,0,"value,metadata",,
+CrewAI,src/crewai/memory/storage/mem0_storage.py,Mem0Storage,search,124,0,0,0,0,0,0,0,0,0,"query,limit,score_threshold",,
+CrewAI,src/crewai/memory/storage/mem0_storage.py,Mem0Storage,reset,166,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/memory/short_term/short_term_memory.py,ShortTermMemory,save,56,0,0,0,0,0,0,0,0,0,"value,metadata",,
+CrewAI,src/crewai/memory/short_term/short_term_memory.py,ShortTermMemory,search,112,0,0,0,0,0,0,0,0,0,"query,limit,score_threshold",,
+CrewAI,src/crewai/memory/short_term/short_term_memory.py,ShortTermMemory,reset,164,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/memory/long_term/long_term_memory.py,LongTermMemory,save,32,0,0,0,0,0,0,0,0,0,item,,
+CrewAI,src/crewai/memory/long_term/long_term_memory.py,LongTermMemory,search,83,0,0,0,0,0,0,0,0,0,"task,latest_n",,
+CrewAI,src/crewai/memory/long_term/long_term_memory.py,LongTermMemory,reset,129,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/memory/entity/entity_memory.py,EntityMemory,save,56,0,0,0,0,0,0,0,0,0,"value,metadata",,Saves one or more entity items into the SQLite storage.
+CrewAI,src/crewai/memory/entity/entity_memory.py,EntityMemory,search,153,0,0,0,0,0,0,0,0,0,"query,limit,score_threshold",,
+CrewAI,src/crewai/memory/entity/entity_memory.py,EntityMemory,reset,205,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/memory/external/external_memory.py,ExternalMemory,external_supported_storages,32,0,0,0,0,0,0,0,0,0,,staticmethod,
+CrewAI,src/crewai/memory/external/external_memory.py,ExternalMemory,create_storage,38,0,0,0,0,0,0,0,0,0,"crew,embedder_config",staticmethod,
+CrewAI,src/crewai/memory/external/external_memory.py,ExternalMemory,save,52,0,0,0,0,0,0,0,0,0,"value,metadata",,Saves a value into the external storage.
+CrewAI,src/crewai/memory/external/external_memory.py,ExternalMemory,search,103,0,0,0,0,0,0,0,0,0,"query,limit,score_threshold",,
+CrewAI,src/crewai/memory/external/external_memory.py,ExternalMemory,reset,155,0,0,0,0,0,0,0,0,0,,,
+CrewAI,src/crewai/memory/external/external_memory.py,ExternalMemory,set_crew,158,0,0,0,0,0,0,0,0,0,crew,,

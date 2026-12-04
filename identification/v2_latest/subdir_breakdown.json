@@ -1,0 +1,113 @@
+{
+ "LangChain": {
+  "pinned": {
+   "root": "langchain/libs",
+   "counts": {
+    "cli": 53,
+    "community": 0,
+    "core": 1135,
+    "experimental": 0,
+    "langchain": 640,
+    "langchain_v1": 53,
+    "partners": 223,
+    "standard-tests": 177,
+    "text-splitters": 35
+   }
+  },
+  "latest": {
+   "root": "langchain/libs",
+   "counts": {
+    "core": 1219,
+    "langchain": 639,
+    "langchain_v1": 152,
+    "model-profiles": 7,
+    "partners": 277,
+    "standard-tests": 276,
+    "text-splitters": 36
+   }
+  }
+ },
+ "LlamaIndex": {
+  "pinned": {
+   "root": "llama_index",
+   "counts": {
+    "_llama-index": 0,
+    "llama-datasets": 17,
+    "llama-dev": 20,
+    "llama-index-cli": 19,
+    "llama-index-core": 1710,
+    "llama-index-experimental": 22,
+    "llama-index-finetuning": 63,
+    "llama-index-instrumentation": 38,
+    "llama-index-integrations": 3993,
+    "llama-index-packs": 209,
+    "llama-index-utils": 33
+   }
+  },
+  "latest": {
+   "root": "llama_index",
+   "counts": {
+    "llama-dev": 23,
+    "llama-index-core": 1786,
+    "llama-index-instrumentation": 46,
+    "llama-index-integrations": 4115,
+    "llama-index-utils": 26
+   }
+  }
+ },
+ "SemanticKernel": {
+  "pinned": {
+   "root": "semantic-kernel/python",
+   "counts": {
+    "samples": 889,
+    "semantic_kernel": 1484
+   }
+  },
+  "latest": {
+   "root": "semantic-kernel/python",
+   "counts": {
+    "samples": 892,
+    "semantic_kernel": 1515
+   }
+  }
+ },
+ "AutoGPT": {
+  "pinned": {
+   "root": "Auto-GPT",
+   "counts": {
+    "assets": 0,
+    "autogpt_platform": 1650,
+    "classic": 636
+   }
+  },
+  "latest": {
+   "root": "Auto-GPT",
+   "counts": {
+    "assets": 0,
+    "autogpt_platform": 8664,
+    "classic": 869,
+    "experimental": 0,
+    "local_executor": 264
+   }
+  }
+ },
+ "CrewAI": {
+  "pinned": {
+   "root": "crewAI",
+   "counts": {
+    "src": 773
+   }
+  },
+  "latest": {
+   "root": "crewAI/lib",
+   "counts": {
+    "cli": 292,
+    "crewai": 1808,
+    "crewai-core": 164,
+    "crewai-files": 148,
+    "crewai-tools": 194,
+    "devtools": 38
+   }
+  }
+ }
+}
