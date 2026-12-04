@@ -27,8 +27,8 @@ analysis.
 | CrewAI | `1a96ed7` | `crewAI` |
 | AutoGPT (not in the per-framework analysis) | `b97f097` | `Auto-GPT` |
 
-The framework sources are the submodule-style pointers at the repository root; they are not copied
-into this repository.
+The framework sources themselves are not included in this repository; the table above states
+which commit of each was analysed.
 
 ## Layout
 
@@ -38,7 +38,6 @@ into this repository.
 | `pipeline/` | 4, 5 | Reconstructed measurement pipeline: identify, runtime-validate, probe, privilege verdict. Output in `pipeline/results/` (`REPRODUCTION.md` first). |
 | `hookguard/` | 6.1 | HookGuard prototype and its security, overhead and compatibility evaluation. Output in `hookguard/results/` (`SUMMARY.md` first). |
 | `hook_inventory/` | Table V context | Static re-collection of hooks at the pinned commits versus current main branches. |
-| `main.py`, `app.py`, `recall.py`, `os.py`, `statistics.py`, `event-trigger.py`, … | — | Original single-hook demo scripts, kept unchanged. `pipeline/` replaces them as the measurement code. Note that `os.py` and `statistics.py` shadow standard-library modules if this directory is on `sys.path`; run the code in the subdirectories from inside them. |
 
 ## What reproduces here
 
